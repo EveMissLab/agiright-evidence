@@ -1,0 +1,22 @@
+Source: https://committees-api.parliament.uk/api/Publications?CommitteeId=365&Take=10&SortOrder=PublicationDateDescending
+Corrected copy of p270: p270 says that the two files were compared with copies saved that morning. They were saved earlier that evening, between 19:56 and 19:58 (Taipei) on November 28. Apart from this note and those two phrases the body is the same as p270, which is kept.
+Fetched: 2026-11-28 21:44 (Taipei) by script. A record made for the Round 116 compile: the list's total was 2,422 entries; no entry newer than the letter and none that is a reply to it among these ten.
+Read for Episode 116 (v0.137.0). The text of the letter is p263 and of the report p264; METR's page is in sources/2026-11-06 and p266, the October 13 hearing record in sources/2026-10-19.
+
+Newest ten publications of the committee, as the API returned them (publication time as the record gives it | id | type | description):
+
+2026-11-27T12:15 | 56062 | Correspondence | Letter to Anthropic relating to the report from Model Evaluation & Threat Research (METR) on AI research and development at Anthropic, 27 November 2026
+2026-11-27T00:01 | 56046 | Report | 12th Report - Consumer protection: Black Friday
+2026-11-25T16:10 | 56038 | Correspondence | Letter to Gordon Brothers relating to the administration of Poundland, 25 November 2026
+2026-11-24T17:00 | 55974 | Correspondence | Letter from the John Lewis Partnership relating to the Committee's evidence session on 3 November regarding consumer protection, 9 November 2026
+2026-11-24T17:00 | 55975 | Correspondence | Letter from Ming Yang relating to the Committee's Tenth Report of Session relating to China and the UK economy, 9 November 2026
+2026-11-24T17:00 | 55976 | Correspondence | Letter from the Secretary of State relating to the Steel Trade Measure, 13 November 2026
+2026-11-24T17:00 | 55977 | Correspondence | Letter to BAE Systems relating to exports and end-use monitoring, 16 November 2026
+2026-11-24T17:00 | 55979 | Correspondence | Letter from the Minister of State for the Future of Work relating to the Department's current and forthcoming consultation on consumer protection and product safety, 16 November 2026
+2026-11-24T17:00 | 55981 | Correspondence | Letter from the Minister of State for Trade relating to Melt and Pour Reporting Requirement for Steel, 16 November 2026
+2026-11-24T17:00 | 55983 | Correspondence | Letter to the Secretary of State relating to further questions from the Committee following the evidence session on the 20 October on the work of the Department, 16 November 2026
+
+The two documents Episode 116 relies on, fetched again:
+
+The chair's letter to Anthropic of November 27 (publication 56062, document 316207): fetched 2026-11-28 21:44 (Taipei), 79,307 bytes, SHA-256 dbda39d5be70e83dfc79bed2d5087b900b88ee8048abca1d9141fbad8a491145; byte for byte the file saved earlier that evening.
+The committee's report HC 689 (publication 55827, document 315162): fetched 2026-11-28 21:44 (Taipei), 458,341 bytes, SHA-256 c59fcaf628268f9da3f68096574ba2601eba0d6b8acf3d26b16600afb06ad41e; byte for byte the file saved earlier that evening.
