@@ -1,0 +1,11 @@
+Sources: https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf (section 1.5) and https://www.anthropic.com/claude-fable-and-mythos-5-2
+Fetched: system card 2026-11-29 19:56 (Taipei), 17,795,106 bytes, SHA-256 7311c9c6bbb16d012f1c12c7418b05949fcf7ae3e30d2c40f22050074b2a7378; launch page 2026-11-29 19:56, 411,992 bytes of HTML, SHA-256 16b46ffb31638463cb18f85e679bd7f2cd6039cd9ebb18a355842098979914b8. Only the passages that topic 558 quotes.
+
+- a narrow set of capabilities related to developing frontier LLMs, such as kernel development on certain ML accelerators
+- They will not impact the vast majority of traditional AI or ML development, research, or general coding.
+- Blocks on these classifiers will fall back to Claude Opus 5.
+- traffic on our models via other platforms and providers may experience different behavior
+- All of our blocking safeguards operate with transparent blocks and do not covertly change model responses.
+- during the model’s training, we took steps to limit advances in the specific research capabilities that could most directly accelerate AI development
+- perform at about the level of Opus 5.5
+- We do not alter these capabilities as the model is being served to users (that is, at inference time).

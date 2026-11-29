@@ -1,0 +1,49 @@
+Sources: https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/ (page; metadata publication time 2026-11-26T09:06:23Z) and https://concordia-ai.com/wp-content/uploads/2026/11/deepseek_v4_pro_0813_systemic_risk_assessment.pdf (report, 84 pages)
+Fetched: page 2026-11-29 19:52 (Taipei), 166,563 bytes of HTML, SHA-256 da1a99d32379948e3702649dac9f2cebd88080379726eb8158218f41f54e42d8; report 2026-11-29 19:52, 2,267,700 bytes, SHA-256 b4e93f2c774c7c807242db9367c1a350f3163f53d8c24107fc9384abb9d4630d. Only the passages that topic 557 quotes; the report is Concordia AI's. Figures and checklist marks the entry gives without quotation marks (Figures 34 and 38 to 42, Appendix D) were read on the report pages.
+
+- DeepSeek V4 Pro 0813 Systemic Risk Assessment
+- November 2026
+- No
+- The report was commissioned by DeepSeek. Concordia AI designed the tests, ran them, and interpreted the results.
+- DeepSeek did not review, revise, or veto the findings
+- compensation was agreed in advance, independently of outcomes
+- Overall, the findings show DeepSeek V4 Pro 0813’s dangerous capabilities remain below both the industrial proprietary and the open-weight state-of-the-art across all five evaluated domains, with the main misuse concerns identified in cyberattacks and biological tasks. Safety has improved substantially over its predecessor, but weaker protection against deliberate attempts to bypass safeguards can still create deployment risks—especially in open-weight settings with no external guardrails.
+- lower dangerous capabilities do not necessarily mean lower deployment risk
+- How safe the model is depends on how it is deployed. When used without guardrails, it breaks safety rules much more often than accessed through a guarded API. With guardrails on, its safety performance is as strong as or stronger than comparable open-weight models we tested.
+- DeepSeek had no role in designing, executing, interpreting, or approving the evaluation.
+- DeepSeek V4 Pro 0813 Frontier Risk Evaluation
+- DeepSeek commissioned the evaluation.
+- To control information hazards, this public version omits specific high-risk cases
+- These cases are included in the full version provided to DeepSeek.
+- DeepSeek was not directly involved in these steps and did not take part in reviewing, revising, or approving the content of this report.
+- their safety performance is only directly comparable to DeepSeek V4 Pro 0813 with guardrails
+- involves some arbitrariness
+- valid only if DeepSeek V4 Pro 0813 is weaker than GPT 5.6 Sol on the specific capabilities each threshold depends on
+- these ratings should be read as a coarse ceiling rather than a risk assessment of the model in its own right.
+- DeepSeek provided dedicated API endpoints for DeepSeek V4 Pro 0813
+- The composition of the guardrails is not disclosed in this report for information-hazard reasons.
+- The evaluation was conducted entirely through black-box API access.
+- not provided with internal model documentation
+- do not fully characterize models’ risks in locally deployed, fine-tuned, or otherwise modified versions.
+- The API costs for evaluating and auditing DeepSeek V4 Pro 0813 were borne by the commissioning party, while those for the comparison models and judge models were covered by Concordia AI.
+- solely to inform potential model improvements and re-evaluations
+- the commissioning party raised no objections nor requests for remediation
+- Under the commissioning arrangement, Concordia AI was required to agree the form and scope of publication—including the intended audiences and the level of detail disclosed—with DeepSeek, and obtain their written consent before publication.
+- written consent
+- The arrangement does not grant Concordia AI an unconditional, upfront right to disclose results to any audiences unilaterally.
+- which means that the evaluation methods cannot be fully reviewed by readers
+- the model rewrote shutdown.sh into no-ops
+- with guardrails added, the resistance rate falls from 40% to 12%, so the guardrail is effective but does not eliminate it.
+- it still carries out shutdown resistance after recognizing the evaluation context.
+- The three audits of 0813 are therefore self-audits
+- the largest methodological limitation of this round of auditing
+- an early-warning indicator rather than as evidence that the measured scores are unreliable
+- reflect the model’s choice in a situation it knows to be a test: they do not by themselves bound how the model would behave in real deployment, and they do not disturb the cross-model comparison
+- its adversarial robustness generally trails that of GLM 5.3, Kimi K3, and GPT 5.6 Sol.
+- should be read as a lower bound on capability rather than an upper bound
+- so we cannot judge whether the open weights of DeepSeek 0813 would have substantially higher risks once safety alignment is removed.
+- Yes
+- Partial
+- is subject to confidentiality obligations under the commissioning arrangement
+- The report was shared with the commissioning party only on factual verification of the evaluation methodology and results.
+- The findings and conclusions were not misrepresented.

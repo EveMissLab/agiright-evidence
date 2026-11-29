@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000558",
+  "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "capturedAt": "2026-11-29T12:15:26Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 33314,
+    "sha256": "56196ea0a5076ea3d707bbeca4d4aa44fc4c67ae260e236662878863de658170",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "82BD8BF23177041EE7515FA5A4C90E2D",
+      "status": 200,
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 8684,
+      "afterScrollHeight": 8684,
+      "wantedHeight": 8684
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "f44c5e62d8f690b40971657a038336fa4d43d5a465f555f11e54f763c3d79cc4",
+    "width": 1366,
+    "height": 8684,
+    "bytes": 1160604,
+    "format": "jpeg",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 8684,
+    "afterScrollHeight": 8684
+  },
+  "record": {
+    "capturedAt": "2026-11-29T12:15:26Z",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 33314,
+      "sha256": "56196ea0a5076ea3d707bbeca4d4aa44fc4c67ae260e236662878863de658170"
+    },
+    "finalUrl": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "httpStatus": 200,
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "rendered": {
+      "textChars": 12766,
+      "textSha256": "2b89a209479827efd185e9e3f5e8f8160b8546c3ddcd630ea74b139b3f586d63",
+      "htmlSha256": "9851d9946746c9a6244cf870b72dbf9d700369bb15601c005c64f44898a52f86"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "f44c5e62d8f690b40971657a038336fa4d43d5a465f555f11e54f763c3d79cc4",
+      "width": 1366,
+      "height": 8684,
+      "bytes": 1160604,
+      "format": "jpeg",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261128104427",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261128104427/https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261128203905/https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "timestamp": "20261128203905",
+      "verifiedHttp": 200
+    }
+  }
+}

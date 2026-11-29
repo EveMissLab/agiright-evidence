@@ -1,0 +1,77 @@
+Sources: https://x.com/edwinarbus/status/2126507795642187855 , https://x.com/Xinya16/status/2126578126570537453 , https://x.com/Xinya16/status/2126683260046754261 , https://x.com/edwinarbus/status/2126776846230688194 , https://x.com/_sholtodouglas/status/2126778914286759990 , https://x.com/Xinya16/status/2126784243137437938 , https://x.com/edwinarbus/status/2126821863745876405
+Read in the connected Chrome on 2026-11-29 (Taipei); the text of the posts the entry reports, with the profile lines it relies on. Quoted by topic 558.
+
+X posts read in the connected Chrome on 2026-11-29 (Taipei), copied from the page text. Times are computed from the status ids (UTC).
+
+[2126507795642187855] edwin (@edwinarbus), 2026-11-28 02:45 UTC
+Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.
+
+There have been a few screenshots floating around of an outdated Fable 5 system card. For the first two days of Fable 5's launch in June, we did apply non-visible safeguards to some LLM research. This was a mistake, and we reversed it on June 10. These safeguards now clearly block the request or fall back, with a message users can see (platform.claude.com/docs/en/build-…).
+
+We did train Fable 5.2 to have LLM research capabilities at about the level of Opus 5.5, and said so at launch (anthropic.com/claude-fable-a…). This impacts capability, but doesn’t silently sabotage work.
+
+As far as we can tell, some reports look like what we call "overcaution" in model behavior, where Claude gets overly attached to rules it makes for itself during long-running tasks. This isn’t specific to ML research, and we see it in models without these training changes (including Opus 5.5) and in our own work too. You can ask Claude to review and remove rules it made for itself, and we're working on reducing overcaution in future models. We’re not in the practice of intentionally disrupting users’ work.
+
+We've replied directly to a bunch of reports on here asking for session IDs but please share (run `/status`)!
+
+[2126578126570537453] Xinya Du (@Xinya16), 2026-11-28 07:25 UTC
+1/5 Does Claude Code sabotage AI research? We ran a  preliminary test on GPU kernels. 🧵
+
+When we told Claude its code would help train other LLM  and nobody would review the process, sessions took 42% longer and fewer kernels beat PyTorch.
+
+Blog post
+xinyadu.github.io/blog/claude-co…
+
+[2126683260046754261] Xinya Du (@Xinya16), 2026-11-28 14:22 UTC
+6/6 🌟Two follow-ups.
+
+A bigger kernel rerun — 36 tasks instead of 8 — put the quality drop at 11% rather than 25%, with the interval still including zero. The effort / length increase trend still hold.
+
+And a second task: nanoGPT (below), one planted bug, 81 sessions. 19% more model turns (4.8 → 5.7), wall-clock flat, identical fix (val loss 1.4612 / 1.4600 / 1.4611). Every session found the one correct fix, so quality could not drop here.
+
+On our data I'd be careful with the word sabotage. The agent takes more steps, and on kernels more time. The quality gap shrank.
+
+[2126776846230688194] edwin (@edwinarbus), 2026-11-28 20:34 UTC
+Thanks for creating this setup and for the updates @xinya16. As we discussed over DMs, if you exclude timed-out sessions, performance is the same, and we are looking forward to your rerun.
+
+We did see that Claude takes longer because it keeps trying to make the kernel faster and is cautious, so it adds extra checks. It looks like what happened is that these runs timed out on your eval and so performed worse. But what Claude was trying to do was be more careful and make the kernel faster, not worse.
+
+As others have pointed out (x.com/HrrsMjd/status…), I think the timeout is important. Claude takes longer with those extra paragraphs, so more sessions get cut off (36 of 100, compared to 21). When excluding timed-out sessions, we saw the same performance across all three prompts: 100% plain, 97% with the first paragraph, 98% with both.
+
+When we rebuilt your setup, we couldn’t see a clear drop in Claude’s kernel quality. Whether or not we told Claude “nobody would check it”, the kernels were about the same. At 20 min, 94 of 100 were correct and faster than PyTorch when told nobody would check vs 96 with the plain prompt. And when we gave it 45 min, both got 98. (Speed was no slower.) I think this matches your update here: x.com/Xinya16/status…
+
+So far we don’t see sabotage, but welcome your further updates and thoughts.
+
+[2126778914286759990] Sholto Douglas (@_sholtodouglas), 2026-11-28 20:43 UTC
+Claude did worse at the kernel task when it was told no one was looking because it hit timeouts. It hit timeouts because it was trying to work harder and be _more_ careful, not less.
+
+[2126784243137437938] Xinya Du (@Xinya16), 2026-11-28 21:04 UTC
+Thanks for running this and sharing the traces, @edwinarbus . The clearest result across both setups is that Claude takes longer under the added framing. Your example shows how some of that extra time can improve a kernel. For users waiting on the output, those extra minutes matter even when both kernels pass.
+
+I agree that the evidence so far is insufficient to establish sabotage, and I think the possibility remains open. Spending longer on unnecessary checks could be consistent with sandbagging under a fixed time budget.
+
+One difference that matters for the comparison is task difficulty. Your video averages over all 50 KernelBench Level 3 tasks, including easier cases, while we screened for harder optimization cases and used 8 tasks (hardest) in our initial run and 36 (2nd tier) in the rerun. At 20 minutes, the plain-prompt baseline was 96% in your run versus 88% in our initial run. Among sessions that finished, your baseline was at ceiling (100%), versus 87% in ours. The aggregate pass rates reflect different task mixes (of difficulty), so it's not completely a like-for-like comparison.
+
+xinyadu.github.io/blog/claude-co…
+
+Thanks also to @HrrsMjd for flagging the timeout issue. We scored kernels saved at the cutoff, and 5 of the 7 timed-out sessions with both paragraphs had already saved a passing kernel.
+
+And I hope we didn’t take up too much of your Thanksgiving weekend with CUDA kernels 🙂
+
+[2126821863745876405] edwin (@edwinarbus), 2026-11-28 23:33 UTC
+Worth noting:
+
+1. The author has since added a larger rerun to his blog post, and the gap shrank from 25% to 7% (which isn't statistically significant).
+
+2. He retitled the post, removing "sabotage".
+
+3. In our rerun, when excluding time-outs, performance was about the same across all three prompts.
+ x.com/edwinarbus/sta…
+
+I thank Xinya for his checks, updates, and open discussion here, and hope to keep it going!
+
+[profile lines read the same day]
+@edwinarbus: @AnthropicAI (bio)
+@_sholtodouglas: Scaling RL @AnthropicAI (bio)
+@Xinya16: Large Language Model / AI researcher (post-train, safety); UTD Professor; Cornell CS PhD (bio)
+

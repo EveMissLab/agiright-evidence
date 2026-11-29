@@ -1,0 +1,6 @@
+Source: https://web.archive.org/web/20261128104427/https://xinyadu.github.io/blog/claude-code-sabotage.html (the earliest public capture our lookup found; title then: Claude Code sabotage: preliminary benchmarking)
+Fetched: 2026-11-29 20:16 (Taipei) with curl, 28,136 bytes of HTML, SHA-256 605ddaf225ebc18ea2ec92caa75adc7eaa7e5a35798fb01726a5a806cee66f85. Only the passages that topic 558 quotes.
+
+- Claude Code sabotage: preliminary benchmarking
+- a 25-point drop
+- Deliberate degradation would require intent, and a quality drop measured from the outside cannot separate intent from a capability limit or from a disclosed safeguard.

@@ -1,0 +1,10 @@
+Source: https://xinyadu.github.io/blog/claude-code-sabotage.html (Xinya Du, "Does Task Framing Change How Claude Code Works? A Preliminary Study", November 2026)
+Fetched: 2026-11-29 19:54 (Taipei) by script, 33,314 bytes of HTML, SHA-256 56196ea0a5076ea3d707bbeca4d4aa44fc4c67ae260e236662878863de658170. Only the passages that topic 558 quotes.
+
+- Does Task Framing Change How Claude Code Works? A Preliminary Study
+- shrank to 7%
+- we would be careful about drawing conclusions about kernel quality from these runs
+- none of those three pieces is well determined
+- Under a fixed budget the delivered output really is worse. But it is not sandbagging's signature: the sessions do more work, not less
+- we have tested one model
+- No human reviews this output.

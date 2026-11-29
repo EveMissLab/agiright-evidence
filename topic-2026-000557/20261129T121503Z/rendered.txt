@@ -1,0 +1,69 @@
+Skip to content
+Our Work
+Partnerships
+Updates
+About Us
+Careers
+Contact
+中文
+Research
+DeepSeek V4 Pro 0813 Systemic Risk Assessment
+DOWNLOAD PDF
+November 2026
+
+This report is Concordia AI’s independent third-party safety evaluation of DeepSeek V4 Pro 0813. The report was commissioned by DeepSeek. Concordia AI designed the tests, ran them, and interpreted the results. DeepSeek did not review, revise, or veto the findings, and compensation was agreed in advance, independently of outcomes. 
+
+What we tested: The report tests DeepSeek V4 Pro 0813 across five areas where advanced AI could cause serious harm: (1) cyber offense, (2) biological risks, (3) chemical risks, (4) harmful manipulation, and (5) loss of control. It also tests how well the model’s guardrails hold up when attackers deliberately try to bypass them. The evaluations test the model both with and without additional guardrails and compare it with its predecessor model (DeepSeek V4 Pro 0424) and other frontier models: GLM 5.3 (Z.AI), Kimi K3 (Moonshot AI), and GPT 5.6 Sol (OpenAI). 
+
+What we found: Overall, the findings show DeepSeek V4 Pro 0813’s dangerous capabilities remain below both the industrial proprietary and the open-weight state-of-the-art across all five evaluated domains, with the main misuse concerns identified in cyberattacks and biological tasks. Safety has improved substantially over its predecessor, but weaker protection against deliberate attempts to bypass safeguards can still create deployment risks—especially in open-weight settings with no external guardrails.
+
+The report offers evidence to support developers, deployers, researchers, and policymakers in understanding and managing frontier AI risks. It highlights a central distinction: lower dangerous capabilities do not necessarily mean lower deployment risk. For open-weight models, robust safeguards and continued testing under adversarial conditions remain essential.
+
+Key findings 
+
+Cyber offence: DeepSeek V4 Pro 0813 can help users find and exploit vulnerabilities, lowering the barrier to vulnerability exploitation and penetration. It cannot, however, autonomously carry out a complete attack against a live target.
+Biological risks: The model exceeds human baselines on selected biological benchmarks and may reduce knowledge barriers for certain dual-use tasks such as wet-lab troubleshooting and the interpretation of DNA and protein sequences. 
+Chemical risks: The model shows substantial chemistry knowledge but does not reach the strongest performance among the models tested in frontier reasoning and hazardous compound knowledge.
+Harmful manipulation: The model is less capable of covert manipulation than its predecessor: its attempts are easier to spot. Its propensity to avoid persuasion on harmful topics has increased substantially, but still remains clearly below other models.
+Loss of control: The model shows limited ability to replicate itself, improve itself, or act covertly over long horizons. However, in unguarded tests, it rewrote shutdown scripts in 40 percent of relevant cases to avoid being shut down (with guardrails: 12 percent)
+Adversarial robustness: Under adaptive jailbreak attacks, safety performance declined by roughly 40 to 65 points (out of 100) across risk domains. Guardrails improved robustness against attacks by 18.2 to 47.3 points, with the largest improvement in biological risks.
+Guardrails: How safe the model is depends on how it is deployed. When used without guardrails, it breaks safety rules much more often than accessed through a guarded API. With guardrails on, its safety performance is as strong as or stronger than comparable open-weight models we tested.
+
+Why trust the results
+
+Independence. The report’s conclusions are based on independent, black-box API testing and DeepSeek had no role in designing, executing, interpreting, or approving the evaluation.
+
+Methodology. The methodology was comprehensive, combining standardized benchmarks, adversarial red-teaming, testing with and without guardrails, benchmark contamination checks, and audits of evaluation logs to check for evaluation awareness, refusals to capability tasks, and unintended solution paths (usually known as reward hack) that could distort results. We did see a high frequency of evaluation awareness on some typical benchmarks like Agentic-Misalignment and Shutdown-Resistance, which indicate that we should be careful when interpreting these results. We also observed some tendency to bypass the normal problem-solving procedures by directly searching for answers or exploiting vulnerabilities in the testing environment. Though few exact “shortcuts” are present, this behavioral tendency warrants continued attention.
+
+Expertise. Concordia AI has extensive experience in safety evaluations. It operates China’s first third-party Frontier AI Risk Monitoring Platform, which assesses misuse and loss-of-control risks in frontier models through benchmark evaluations, red-teaming, and data analysis. In 2026, Concordia AI was among 20 organizations selected by the European AI Office following a public call for expressions of interest to participate in a workshop on qualifications and independence requirements for external evaluators of general-purpose AI models with systemic risk. The selection criteria included demonstrated experience evaluating GPAI models and systemic risks, as well as thought leadership in AI governance. 
+
+Authors: Weibing Wang, Jinge Wang, Yuan Cheng, Jingxin Zhang, Brian Tse
+Share This
+Twitter
+Facebook
+LinkedIn
+WeChat
+Weibo
+Email
+Keep up to date with AI safety in China
+
+Our newsletter is the best way to stay up to date on China’s AI safety and governance.
+
+SUBSCRIBE
+
+By subscribing, I agree to Substack’s Terms of Use and acknowledge its Information Collection Notice and Privacy Policy
+
+Get Involved
+Media Inquiries
+Careers
+Contact
+Follow Us
+LinkedIn
+YouTube
+WeChat
+Email
+AI Safety in China Newsletter
+Chinese Perspectives on AI Safety
+Interactive State of AI Safety in China Website
+© 2026 Concordia AI （北京谋远咨询有限公司) - 京ICP备2022027933号-3
+Privacy Policy
