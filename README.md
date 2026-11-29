@@ -8,7 +8,7 @@ AGIRight.org discusses AI power and AI rights. This repository is a **historical
 
 | Path | What it holds |
 | --- | --- |
-| `topic-2026-NNNNNN/`, `signal-2026-NNNNNN/` | Source snapshots written by `scripts/snapshot.mjs` in the site repository ([`kakon77777-commits/agiright-org`](https://github.com/kakon77777-commits/agiright-org)): `<entry-id>/<UTC capture time>/` with `raw.<ext>` (HTTP body as served), `rendered.html` and `rendered.txt` (what a browser showed after scripts ran), `screenshot.png` (full page, 1366 px wide) and `meta.json`. The SHA-256 of these files, the capture time and the Wayback links are published at <https://agiright.org/snapshots/index.json>. |
+| `topic-2026-NNNNNN/`, `signal-2026-NNNNNN/` | Source snapshots written by `scripts/snapshot.mjs` in the site repository (`EveMissLab/agiright-org`, private): `<entry-id>/<UTC capture time>/` with `raw.<ext>` (HTTP body as served), `rendered.html` and `rendered.txt` (what a browser showed after scripts ran), `screenshot.png` (full page, 1366 px wide) and `meta.json`. The SHA-256 of these files, the capture time and the Wayback links are published at <https://agiright.org/snapshots/index.json>. |
 | `_superseded/` | Earlier captures replaced by a redo; kept for the record. |
 | `sources/YYYY-MM-DD/` | The primary texts read for that day's entries (HTML as fetched, tag-stripped `.txt`, PDFs and their text, X post texts read in a browser). Begins 2026-10-06. |
 | `lead-desk/YYYY-MM-DD/` | Files from the Grok Bot lead desk (daily `.jsonl` and `.md` digests, `FOLLOWING.md`, INDEX/README versions) and `LEAD_DESK_INSTRUCTIONS_v2.md`. A lead is a lead, not a record. |
