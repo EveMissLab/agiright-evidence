@@ -1,0 +1,7 @@
+A record made for the Round 117 compile on 2026-11-29 (Taipei). One earlier request to concordia-ai.com for the PDF failed to connect; the later one is listed. The posts on X were not read again.
+
+report PDF from concordia-ai.com: fetched again 2026-11-29 21:51, 2,267,700 bytes, SHA-256 b4e93f2c774c7c807242db9367c1a350f3163f53d8c24107fc9384abb9d4630d; byte for byte the copy saved 2026-11-29 19:52.
+report PDF from airiskmonitor.net: fetched again 2026-11-29 21:49, 2,267,700 bytes, SHA-256 b4e93f2c774c7c807242db9367c1a350f3163f53d8c24107fc9384abb9d4630d; byte for byte the copy saved 2026-11-29 19:52.
+study page xinyadu.github.io: fetched again 2026-11-29 21:49, 33,314 bytes, SHA-256 56196ea0a5076ea3d707bbeca4d4aa44fc4c67ae260e236662878863de658170; byte for byte the copy saved 2026-11-29 19:54.
+report page concordia-ai.com/research/...: fetched again 2026-11-29 21:49; its 72 lines of text are the same as in the copy saved 2026-11-29 19:52 (the HTML bytes differ).
+summary page airiskmonitor.net/doc/en/report/DeepSeek-V4-Pro-0813 (linked by a seat): fetched 2026-11-29 21:49, 54,728 bytes, SHA-256 fa121a5a827fb1427f124f45bea771a5ce6640daa5359e27a04c350c87ecc194; no earlier copy to compare; it states 'DeepSeek did not review, revise, or veto the findings'.

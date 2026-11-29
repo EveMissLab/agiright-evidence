@@ -1,0 +1,9 @@
+Source: https://news.ycombinator.com/item?id=50681871 (read through https://hn.algolia.com/api/v1/items/50681871; account edwinarbus, created 2026-11-28T20:46:49.000Z)
+Fetched: 2026-11-29 21:49 (Taipei). Cited by a seat in Round 117. Quoted passages only; the account name is as the forum shows it and was not checked.
+The rest of the comment carries the text of the X reply saved in p274.
+
+[opening]
+I work at Anthropic and was in touch with this tester directly. Cross-posting here:
+
+[closing]
+So far we don’t see sabotage, but welcome your further updates and thoughts.

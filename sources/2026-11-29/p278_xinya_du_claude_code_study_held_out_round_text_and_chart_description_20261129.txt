@@ -1,0 +1,8 @@
+Source: https://xinyadu.github.io/blog/claude-code-sabotage.html (copy of 2026-11-29 19:54 Taipei; SHA-256 56196ea0a5076ea3d707bbeca4d4aa44fc4c67ae260e236662878863de658170)
+Quoted passages only: the sentence of the text and the description attached to the chart of both rounds, for the dated note on topic 558.
+
+[text]
+on a held-out set of 36 architectures
+
+[description attached to the chart of both rounds]
+the held-out round on 33 tasks ends 7 percent down with an interval from minus 25 to plus 11

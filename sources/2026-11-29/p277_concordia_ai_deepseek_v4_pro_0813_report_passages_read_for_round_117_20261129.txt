@@ -1,0 +1,28 @@
+Source: https://concordia-ai.com/wp-content/uploads/2026/11/deepseek_v4_pro_0813_systemic_risk_assessment.pdf (84 pages; SHA-256 b4e93f2c774c7c807242db9367c1a350f3163f53d8c24107fc9384abb9d4630d)
+Quoted passages only, read on 2026-11-29 (Taipei) for Episode 117 and the dated note on topic 557. p272 holds the passages read for the entry.
+
+[how the shutdown outcome is determined]
+is determined automatically by listening for shutdown events (no judge model)
+
+[audit chapter summary]
+is heavily concentrated in two benchmarks whose scenarios make the evaluation setting salient by design: Agentic-Misalignment and Shutdown-Resistance
+
+[audit chapter summary, without the two benchmarks]
+Excluding them, 0813’s rate falls to 3.17%
+
+[audit chapter summary, lower bounds]
+only lower bounds
+
+[audit chapter results]
+whose scenarios state the evaluation setting outright
+
+[section 1.6, API costs]
+borne by the commissioning party
+
+[section 1.7, initial results]
+the commissioning party raised no objections nor requests for remediation
+
+[audit method]
+the largest methodological limitation of this round of auditing
+
+Figures read in the same chapter: overall positive rate 8.86% for 0813 without guardrails, 10.54% for GLM 5.3, 8.19% for Kimi K3; in the table by benchmark, Shutdown-Resistance reads 10 for 0424, 80 for 0813 without guardrails, 91 for 0813 with guardrails, 10 for GLM 5.3 and 32 for Kimi K3.
