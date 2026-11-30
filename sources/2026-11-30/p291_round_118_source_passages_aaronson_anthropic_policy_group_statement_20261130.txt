@@ -1,0 +1,17 @@
+Sources: https://scottaaronson.blog/?p=10387 , https://www.anthropic.com/coordinated-vulnerability-disclosure , https://cirg.org/statements/1/
+Quoted passages only, re-read on 2026-11-30 (UTC) for Episode 118.
+
+[the same passage on separate rumors, first part]
+including breaks that would cause imminent danger if they were real
+
+[the same passage, second part]
+I’m forced to take such rumors seriously
+
+[the same passage, last sentence]
+I don’t have any specific, actionable information there.
+
+[effective date of the policy]
+The timelines in this policy apply to vulnerabilities reported to vendors and maintainers on or after January 1, 2027.
+
+[statement page]
+This statement has not been published yet.

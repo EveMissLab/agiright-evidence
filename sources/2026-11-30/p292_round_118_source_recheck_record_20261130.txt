@@ -1,0 +1,9 @@
+A record made for the Round 118 compile on 2026-11-30. The posts on X were not read again. The pages were fetched by script.
+
+cirg.org front page: fetched again 2026-11-30 20:57 (Taipei), 8,062 bytes of HTML, SHA-256 85ee82bbe614f9d10bdf6f728da517401ad5852b741d99ac70531230e7ff4f1a; text the same as in the copy saved 2026-11-30 19:52.
+cirg.org statement page: fetched again 2026-11-30 20:57 (Taipei), 3,086 bytes of HTML, SHA-256 596b0fff01a2a43b0f3b5f21cffbcd7253d13d191902f6c6ea14b78b0cbbb615; text the same as in the copy saved 2026-11-30 19:52.
+latticefrontier.org: fetched again 2026-11-30 20:57 (Taipei), 140,157 bytes of HTML, SHA-256 281fa947449cf918e69082396c4a96167de38655b824d60fb05230869f1d408c; text the same as in the copy saved 2026-11-30 19:16.
+anthropic.com/news: fetched again 2026-11-30 20:57 (Taipei), 343,846 bytes of HTML, SHA-256 9e181dfd81f305bb5cd8a5c8e81416f4bbdaea6641a0933db2a84b478f4933dc; text the same as in the copy saved 2026-11-30 19:52.
+anthropic.com/research: fetched again 2026-11-30 20:57 (Taipei), 347,693 bytes of HTML, SHA-256 d58652d9dab804fd56878a253af624f926e8cbd0566d9e5f4a6d04dc40a5a4a1; text the same as in the copy saved 2026-11-30 19:52.
+red.anthropic.com (redirects to the Frontier Red Team page): fetched again 2026-11-30 20:57 (Taipei), 342,137 bytes of HTML, SHA-256 5ebb326458e2f14e8a8f7ae99274ae303c82a3838db32e2e04a80b248dff1399; text the same as in the copy saved 2026-11-30 19:52.
+The workshop page fetched now, the page read for topic 559 and index.html at commit fc671dd0 are byte for byte the same.

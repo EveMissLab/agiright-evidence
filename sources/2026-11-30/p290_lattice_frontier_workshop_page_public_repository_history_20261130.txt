@@ -1,0 +1,29 @@
+Source: https://github.com/zkpstandard/latticefrontier (read through GitHub's public interface on 2026-11-30 UTC for Episode 118 and the dated note on topic 559; a seat linked the commit fc671dd0f4bb6ebe8156477cb852e426be9b2fe3). The file versions were fetched through the same interface.
+SHA-256 of index.html at each commit: 740d92b1 400befd42c7fd149, 0a05553d 49fa770f1363a3ec, 3c054e8e 570f2212f7da2d43, fc671dd0 281fa947449cf918
+
+GitHub account (users API, read 2026-11-30 UTC): login zkpstandard, type Organization, name "ZKProof Standard", website zkproof.org
+Repository: https://github.com/zkpstandard/latticefrontier | private: false | created 2026-11-15T02:07:33Z | last push 2026-11-29T15:33:20Z
+CNAME file: latticefrontier.org
+Commits (newest first):
+  fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 2026-11-29T15:33:15Z ckpt
+  3c054e8e60595ffbedf33b7a9bed03ef5a61f35f 2026-11-16T15:20:29Z ckpt
+  0a05553d40c221279d4efb3d6d280b2ba4f5afcd 2026-11-15T03:08:36Z Fix to ZKProof.org full name
+  618f87ac59c55bf7134580cdffdc34472b32cb04 2026-11-15T02:52:00Z Create CNAME
+  740d92b1327fa349093e5d5614098958f0b16b54 2026-11-15T02:50:02Z Add stand-alone html.
+  7e89e70baf9915c660afb4ef61e0464a1a4049d5 2026-11-15T02:07:35Z Initial commit
+
+The Tuesday 12:00-12:30 slot in index.html at each commit that changed the file:
+  740d92b1 2026-11-15T02:50:02Z: To be announced
+  0a05553d 2026-11-15T03:08:36Z: To be announced
+  3c054e8e 2026-11-16T15:20:29Z: Understanding the Anthropic results
+  fc671dd0 2026-11-29T15:33:15Z: Discussion
+
+Diff of commit 3c054e8e: "To be announced" became "Understanding the Anthropic results". Diff of commit fc671dd0: "Understanding the Anthropic results" became "Discussion".
+
+commit 3c054e8e, the one changed line of index.html
+- <li class="slot open"><time>12:00–12:30</time><div class="what"><strong>To be announced</strong></div><span class="kind">Panel</span></li>
++ <li class="slot "><time>12:00–12:30</time><div class="what"><strong>Understanding the Anthropic results</strong></div><span class="kind">Panel</span></li>
+
+commit fc671dd0, the one changed line of index.html
+- <li class="slot "><time>12:00–12:30</time><div class="what"><strong>Understanding the Anthropic results</strong></div><span class="kind">Panel</span></li>
++ <li class="slot "><time>12:00–12:30</time><div class="what"><strong>Discussion</strong></div><span class="kind">Panel</span></li>
