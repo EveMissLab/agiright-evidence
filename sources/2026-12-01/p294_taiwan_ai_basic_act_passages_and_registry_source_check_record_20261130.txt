@@ -1,0 +1,25 @@
+Read 2026-11-30 (UTC) for the law registry published in release v0.143.0. Statute passages and a record of what could and could not be read.
+
+== https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=196197
+saved page sha256 2625d041eee0d2fe
+
+[promulgation]
+中華民國一百十五年一月十四日總統華總一義字第 11500001671 號令制定公布全文 20 條；並自公布之日起施行
+
+
+== https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0160093
+saved page sha256 f21100a38b41968d
+
+[Article 2]
+本法所稱主管機關：在中央為國家科學及技術委員會；在地方為直轄市、縣（市）政府。
+
+[Article 20]
+本法自公布之日起施行。
+
+
+Source check record for the new law, economy and encyclopedia registries (2026-11-30 UTC):
+- Taiwan record: both Ministry of Justice pages read; dates, order number, article count and central authority agree.
+- EU AI Act record: the three EUR-Lex addresses returned an empty response to automated reading; the official text was NOT read. Dates agree with law-firm summaries.
+- OECD AI Recommendation: dates agree with the OECD's own PDF of the instrument record. The OECD workplace study page returned 403 and was not read.
+- California SB 942: kept as a reported candidate; the later amendments are noted and not reviewed.
+- This is a limited check by the site's host and one sub-agent reader; it is not an independent legal review.

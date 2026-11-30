@@ -1,0 +1,54 @@
+Read 2026-11-30 (UTC) for the dated notes on topics 088, 089, 131 and 151 and the law registry (release v0.143.0).
+Quoted passages only. The text of SB 1000 and AB 2713 was not read.
+
+== https://www.morganlewis.com/pubs/2026/08/new-california-ai-disclosure-rules-become-operative
+page metadata datePublished 2026-08-03; saved page sha256 04a432dd0a7ec405
+
+[operative date]
+California’s initial wave of requirements became operative on August 2.
+
+
+== https://www.ailawsbystate.com/blog/california-ai-transparency-act-sb-942
+page metadata datePublished 2026-04-28, dateModified 2026-10-20; saved page sha256 4298e78a767b5361
+
+[review line]
+Last reviewed October 20, 2026
+
+[amendment]
+SB 1000 (Chapter 861) was signed and took effect immediately as an urgency statute.
+
+
+== https://www.mofo.com/resources/insights/261001-california-revamps-ai-transparency-requirements
+alert dated 01 Oct 2026; saved page sha256 2b313643f9510ecb
+
+[enactment]
+Enacted on September 30, 2026, SB 1000
+
+[effect]
+This law takes effect immediately.
+
+[threshold]
+Eliminates one-million-user threshold.
+
+[manifest disclosure]
+SB 1000 eliminates CATA’s requirement that covered providers offer users the option to include a manifest disclosure in qualifying content created or altered by their GenAI systems.
+
+
+== https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/
+saved page sha256 a23665c3cbc6389e
+
+[signing list]
+AB 2713 by Assemblymember Buffy Wicks (D-Oakland) — California AI Transparency Act: system provenance data.
+
+[signing list]
+SB 1000 by Senator Josh Becker (D‑Menlo Park) — California AI Transparency Act.
+
+
+== https://www.cooley.com/news/insight/2026/2026-08-06-ninth-circuit-rules-on-ai-agent-access-to-third-party-websites-under-cfaa
+saved page sha256 4c4510b9793862d4
+
+[posture]
+Because this appeal arose from a preliminary injunction, the panel’s findings reflect a likelihood-of-success assessment on the current record, not a final merits ruling.
+
+[limit]
+The court made clear that different facts regarding how the agent operated may have changed the outcome.
