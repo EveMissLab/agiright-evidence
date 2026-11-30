@@ -1,0 +1,26 @@
+Source: https://x.com/Vinod_MIT/status/2127039884200468856 (a thread; each post's address is in the text)
+Read in the connected Chrome on 2026-11-30 (Taipei). The thread's posts as read, with the profile line. Quoted by topic 559.
+
+Vinod Vaikuntanathan (@Vinod_MIT), thread on X read in the connected Chrome on November 30, 2026; the thread starts 2026-11-29 14:00 UTC.
+Profile text at the same reading: Cryptographer, Professor at @MITEECS, Co-founder of @DualityTech, Co-founder of @RESI_org. Opinions are my own.
+
+[1] https://x.com/Vinod_MIT/status/2127039884200468856
+There’s lately been a steady stream of speculation on social media about AI labs breaking cryptography. Some are blown up, others flat out wrong. Let's instead step back and think about what we should do now to put cryptography on firm foundations in the age of AI. (1/n)
+
+[2] https://x.com/Vinod_MIT/status/2127039884624040322
+1. Cryptanalysis by AI models is a must. Cryptography relies on the assumption that some mathematical problems, such as factoring large numbers, are computationally very hard. Since we had no way to prove that statement, we instead relied on the failure of human attempts to break cryptosystems as a major part of the evidence for their security. In the new world we live in, we must put our strongest AI models to work trying to break the primitives we rely on: these models exclusively live in the frontier labs. (2/n)
+
+[3] https://x.com/Vinod_MIT/status/2127039885064425578
+Why do it? (1) If AI can break our schemes, it’s better to find out before our adversaries do. (2) If AI cannot break them, that in itself will give us the strongest evidence to date of their security and (3) waiting is not an option: we have to assume that capabilities will spread to open-weight models sooner than later. Thousands of agents. Many millions of dollars, if that’s what it takes. (3/n)
+
+[4] https://x.com/Vinod_MIT/status/2127039885517459845
+2. Cryptography is a public good. Think of the internet, the power grid, the water supply. Collapse of any of these will cause considerable societal chaos. So will the collapse of cryptography, which is at the very heart of our communication and financial systems. The public has an enormous stake in keeping these systems secure. Governments should fund this work, require public accountability, and publish the results as widely as responsible disclosure allows. (4/n)
+
+[5] https://x.com/Vinod_MIT/status/2127039885962104888
+3. Use AI to Build New Cryptography. AIs can make, not just break, cryptography. Invest in using AI models to help solve long-standing open questions in cryptography: construct public-key cryptosystems from secret-key systems; construct unconditionally secure cryptosystems; push for novel conceptual ideas to make information-theoretic security practical. (5/n)
+
+[6] https://x.com/Vinod_MIT/status/2127039886368919744
+4. Prioritize resilience and agility. We have often favored efficiency over conservative security assumptions. Too many examples to mention. Where the stakes are high, be willing to pay that price and look elsewhere for speed. Have Plan B and Plan C ready before Plan A breaks. Build resilience and agility into the systems; build and rehearse migration plans. (6/n)
+
+[7] https://x.com/Vinod_MIT/status/2127039886700192163
+The future of cryptography cannot depend solely on the hope that our existing assumptions survive AI. We must throw considerable resources in attacking today's assumptions and in discovering more robust foundations of cryptography. The time is now.

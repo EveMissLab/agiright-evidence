@@ -1,0 +1,5 @@
+Source: https://www.anthropic.com/research/discovering-cryptographic-weaknesses (July 28, 2026)
+Fetched: 2026-11-30 19:24 (Taipei) by script, 222,908 bytes of HTML, SHA-256 232e646fcc000bd8b3762efcde0e0533adae7ed1eaa07bfad6035b9bcf878db3. Only the passages that topic 559 quotes.
+
+- Discovering cryptographic weaknesses with Claude
+- neither of these results has a practical impact on today’s computer systems

@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000559",
+  "url": "https://cirg.org/",
+  "capturedAt": "2026-11-30T11:33:59Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 8062,
+    "sha256": "85ee82bbe614f9d10bdf6f728da517401ad5852b741d99ac70531230e7ff4f1a",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "6FFF8F65AEA03AEC49A219957C8191C2",
+      "status": 200,
+      "url": "https://cirg.org/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 1120,
+      "afterScrollHeight": 1120,
+      "wantedHeight": 1120
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "1065d3b8307fed84833e7376e18412708bfb787a6b09d669927ba42410766718",
+    "width": 1366,
+    "height": 1120,
+    "bytes": 92250,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 1120,
+    "afterScrollHeight": 1120
+  },
+  "record": {
+    "capturedAt": "2026-11-30T11:33:59Z",
+    "url": "https://cirg.org/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 8062,
+      "sha256": "85ee82bbe614f9d10bdf6f728da517401ad5852b741d99ac70531230e7ff4f1a"
+    },
+    "finalUrl": "https://cirg.org/",
+    "httpStatus": 200,
+    "title": "Cryptography Incident Review Group",
+    "rendered": {
+      "textChars": 1200,
+      "textSha256": "36b18111c1b9bc2737fdedbfaca38a40c28a66006c896e442f1f534507c1dd3b",
+      "htmlSha256": "4b079f881bd4b3dcb64945e083f2ad26d04611ec306979182d700735f28ddb98"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "1065d3b8307fed84833e7376e18412708bfb787a6b09d669927ba42410766718",
+      "width": 1366,
+      "height": 1120,
+      "bytes": 92250,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20020511115318",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20020511115318/https://cirg.org/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261129161929/https://cirg.org/",
+      "timestamp": "20261129161929",
+      "verifiedHttp": 200
+    }
+  }
+}

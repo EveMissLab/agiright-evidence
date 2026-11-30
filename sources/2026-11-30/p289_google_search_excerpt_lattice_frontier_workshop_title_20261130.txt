@@ -1,0 +1,8 @@
+Source: a Google search (https://www.google.com/search) restricted to latticefrontier.org for the title; the search and the excerpt shown, as read. Quoted by topic 559.
+
+Google search run in the connected Chrome on 2026-11-30 at 11:43 UTC (also about a minute earlier, with the same result).
+Query: site:latticefrontier.org "Understanding the Anthropic results"
+One result, linking to the site's front page, headed:
+Lattice Frontier Workshop
+Excerpt shown:
+Nov 17, 2026 — Understanding the Anthropic results. Panel; 12:30–14:30. Lunch break. Afternoon session 14:30–17:00. 14:30–15:00. Cryptography via Publicly ...

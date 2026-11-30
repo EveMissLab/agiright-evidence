@@ -1,0 +1,18 @@
+Sources: https://x.com/AndrewCurran_/status/2127127873802911864 (2026-11-29 19:49 UTC) and https://x.com/AndrewCurran_/status/2127294173158219835 (2026-11-30 06:50 UTC)
+Read in the connected Chrome on 2026-11-30 (Taipei). Only the passages that topic 559 quotes, including the profile line.
+
+- Anthropic has made a major breakthrough in theoretical cryptanalysis.
+- Lattice Frontier Workshop
+- Understanding the Anthropic results
+- Discussion
+- Forthcoming statement
+- 14 of 14
+- a founding member
+- What this implies to me is that Claude has found an advance in lattice or related cryptanalysis that shifts the state of the art without yet yielding a practical attack upon deployed systems.
+- I'm sure OpenAI has similar findings as well. Perhaps it will even be a joint announcement.
+- I think crypto, for now, is safe - but this upcoming announcement, which I expect will arrive as early as Monday, will be intended as a warning that this safety is ephemeral.
+- will be the first announcement from this new group
+- investigative partner
+- Gemini 4 Neon
+- detective work
+- I write about AI, mostly. Expect some strange sights.

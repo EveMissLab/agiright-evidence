@@ -1,0 +1,20 @@
+Sources: https://x.com/sweis/status/2126956656768799014 , https://x.com/sweis/status/2127075406188888541 , https://x.com/sweis/status/2127076530337747130
+Read in the connected Chrome on 2026-11-30 (Taipei). The short posts the entry reports, with the profile line it relies on. Quoted by topic 559.
+
+Steve Weis (@sweis), posts on X read in the connected Chrome on November 30, 2026 (UTC times from the pages).
+Profile text at the same reading: Software engineer at @anthropicai interested in cryptography, security, privacy, and machine learning.
+
+[2026-11-29 08:29:18 UTC] https://x.com/sweis/status/2126956656768799014
+Cryptography Incident Review Group
+
+cirg.org
+
+[2026-11-29 16:21:10 UTC] https://x.com/sweis/status/2127075406188888541
+I’m just posting the link to the new group of cryptographers volunteering to review and help navigate cryptanalytic advances.
+
+I think we’ll need bodies like this and new publishing venues going into the future.
+
+[2026-11-29 16:25:38 UTC] https://x.com/sweis/status/2127076530337747130
+To be clear, this is an independent review group for cryptography work, not an Anthropic group. My post should not be taken as any sort of announcement or intentional vague post.
+
+I like the group’s goal and shared it. I should have added this context.

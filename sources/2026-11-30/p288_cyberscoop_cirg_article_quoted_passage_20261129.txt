@@ -1,0 +1,4 @@
+Source: https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/ (November 29, 2026)
+Fetched: 2026-11-30 19:24 (Taipei) by script, 117,381 bytes of HTML, SHA-256 ea66ece33e13dd36afd29affaf90e5e31b9100b01194278ca6172831a7a2bf70. Only the sentence topic 559 reports.
+
+- Anthropic did not return CyberScoop’s request for comment on the group or the rumors.

@@ -1,0 +1,5 @@
+Source: https://latticefrontier.org/ ; Internet Archive captures https://web.archive.org/web/20261115020848/http://latticefrontier.org/ (a redirect script only) and https://web.archive.org/web/20261129185700/https://latticefrontier.org/ (same text as the page read)
+Fetched: 2026-11-30 19:16 (Taipei) by script, 140,157 bytes of HTML, SHA-256 281fa947449cf918e69082396c4a96167de38655b824d60fb05230869f1d408c. Only the passages that topic 559 quotes.
+
+- MIT CSAIL · Invitation-only workshop
+- Public Perception and Responsible (Non)Disclosure

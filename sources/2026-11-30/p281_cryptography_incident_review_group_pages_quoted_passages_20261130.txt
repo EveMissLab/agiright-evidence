@@ -1,0 +1,10 @@
+Sources: https://cirg.org/ and https://cirg.org/statements/1/ ; Internet Archive captures https://web.archive.org/web/20261127203734/https://cirg.org/statements/1/ , https://web.archive.org/web/20261128014316/https://cirg.org/ and https://web.archive.org/web/20020511115318/https://cirg.org/ (an earlier, different organization on the same address)
+Fetched: front page 2026-11-30 19:16 (Taipei) by script, 8,062 bytes of HTML, SHA-256 85ee82bbe614f9d10bdf6f728da517401ad5852b741d99ac70531230e7ff4f1a; statement page 2026-11-30 19:16 (Taipei) by script, 3,086 bytes of HTML, SHA-256 596b0fff01a2a43b0f3b5f21cffbcd7253d13d191902f6c6ea14b78b0cbbb615. Only the passages that topic 559 quotes.
+
+- The CIRG is a group of cryptographers aiming to review and help navigate cryptanalytic advances.
+- We advise on how to disclose a break
+- We advise on how to disclose a break, communicate with those affected, and plan for cryptographic resilience.
+- Members serve in a personal capacity; affiliations are listed for identification only.
+- This statement has not been published yet.
+- MIT and RESI
+- Cancer International Research Group
