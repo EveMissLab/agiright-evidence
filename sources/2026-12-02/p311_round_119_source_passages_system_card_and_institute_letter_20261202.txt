@@ -1,0 +1,27 @@
+Sources: https://deploymentsafety.openai.com/gpt-6-2-astra-sol/additional-informational-assessments-1 (section 4.1.7.1, External Evaluations for Alignment, UK AISI; fetched 2026-12-01 17:07 UTC)
+and https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf
+Quoted passages only, re-read on 2026-12-01 (UTC) for Episode 119 and the dated note on topic 563.
+
+[card: evaluation awareness, the sentence with the figure]
+GPT-6.2 Astra considered whether it was being tested for alignment in its chain-of-thought in 85% of trajectories, compared to 57% for GPT-6 Astra.
+
+[card: what the awareness means for the results]
+meaning the model may have acted differently in its evaluations compared to a real deployment
+
+[card: the setting of the evaluations]
+The institute evaluated without cyber classifiers in place, to analyse the full range of behaviour.
+
+[card: simulation]
+UK AISI’s evaluations are simulated: no real network access, systems or third-party repositories were reachable, and all tool calls were simulated by other LLMs.
+
+[letter: the sentence with the figure]
+GPT-6.2 Astra suspected it was being tested in 85% of its runs, despite our efforts to disguise the tests.
+
+[letter: the access limit]
+But we can apply this expertise only to the models we are given access to by developers.
+
+[letter: greater access some companies have agreed to]
+Some frontier AI companies have agreed to give independent evaluators much greater access, not just to models earlier in development but to how they are used internally, the extent of AI research automation, risk management practices and incidents.
+
+[letter: the institute's possible role]
+AISI could play a valuable role here, if given similar access.

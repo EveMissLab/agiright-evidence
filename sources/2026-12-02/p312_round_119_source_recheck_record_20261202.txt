@@ -1,0 +1,11 @@
+A record made for the Round 119 compile on 2026-12-01 (UTC). The posts on X were not read again. The pages were fetched by script.
+
+darioamodei.com essay: fetched again 2026-12-02 01:07 (Taipei), 107,166 bytes of HTML, SHA-256 7e3c9969678c8967adf5f0de03d8e73486fc0d60f70aa33ccbdcc893f1ef9d5f; text the same as in the copy saved 2026-12-01 22:07.
+GOV.UK news story: fetched again 2026-12-02 01:07 (Taipei), 76,611 bytes of HTML, SHA-256 f0a757abb1afed8e09794e04418bcc2d82e5e89f36df8a07840f7b4e57592d28; text the same as in the copy saved 2026-12-01 22:07.
+ised-isde.canada.ca guidelines: fetched again 2026-12-02 01:07 (Taipei), 131,902 bytes of HTML, SHA-256 9b598ace83345cb23a24a624a69416a0ed8607c9e8a981693afc71895fe525c5; text the same as in the copy saved 2026-12-01 22:07.
+cirg.org statement: fetched again 2026-12-02 01:07 (Taipei), 11,053 bytes of HTML, SHA-256 778ea625971b4ceaa59a18072444ffb51cb2b8be9d392f3a7887330b84177246; text the same as in the copy saved 2026-12-01 22:04.
+cirg.org front page: fetched again 2026-12-02 01:07 (Taipei), 8,298 bytes of HTML, SHA-256 e432980a2e440fbe2bd838ab2bf270c9743d0ed2d61f24995f7dcf11687e777f; text the same as in the copy saved 2026-12-01 22:04.
+openai.com statement: fetched again 2026-12-02 01:07 (Taipei), SHA-256 e8e896687ef232790c2bd78a9880e4709e8f9458e2b38be9ec0a707559b92dc3; the text differs from the copy saved 2026-12-01 22:07 only in the list of related links (added: OpenAI and AWS expand partnership at re:Invent; Company Dec 1, 2026 | removed: LVMH’s Media Division announces partnership with OpenAI; Company Nov 16, 2026).
+AI Security Institute letter (PDF): fetched again 2026-12-02 01:07 (Taipei), SHA-256 47e19b7cae90fde319c7af29da6fbe32be9df0e48036afa1d4c6707be82b0621; byte for byte the file read on December 1.
+Prime Minister's letter (PDF): fetched again 2026-12-02 01:07 (Taipei), SHA-256 3aa838f74952489cb98ee1ddc0494631be1adb5dd681c883ad1066bd408cb5f6; byte for byte the file read on December 1.
+OpenAI system card page with the institute's results: fetched 2026-12-02 01:07 (Taipei), 1,158,304 bytes of HTML, SHA-256 3a2f659941e893a1749f1f9f95194bed1a02edf899b6ff775f2eaaae473ab637; not compared with an earlier copy.
