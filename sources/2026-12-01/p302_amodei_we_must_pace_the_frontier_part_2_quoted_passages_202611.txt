@@ -1,0 +1,23 @@
+Source: https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2 ; the author's post https://x.com/DarioAmodei/status/2127395811915145423 (2026-11-30 13:34 UTC)
+Internet Archive captures https://web.archive.org/web/20261130133754/https://darioamodei.com/post/we-must-pace-the-frontier-part-2 , .../20261130144322/... , .../20261130175723/...
+Fetched: 2026-12-01 22:07 (Taipei) by script, 107,209 bytes, SHA-256 dfacd6920b8183a79ce12f39a83ac98ee519a03b0aa8e91c0aea4abefc5c9231.
+Only the passages that topic 561 quotes.
+
+- We Must Pace the Frontier, Part 2
+- risk assessment requirements
+- Risk Assessment Requirements
+- roughly employee-like access
+- cannot be used to enhance the capabilities of future frontier AI models
+- no one should trust self-regulation by large tech companies
+- transparency
+- as well as
+- For the first 14 days after training
+- by at least six weeks
+- This delay was not due to any safety or security incidents
+
+Dario Amodei (@DarioAmodei), post on X read in the connected Chrome on December 1, 2026. The post shows 9:34 p.m. on November 30, 2026 Taipei time (November 30, 13:34 UTC).
+https://x.com/DarioAmodei/status/2127395811915145423
+
+In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.
+
+I also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.

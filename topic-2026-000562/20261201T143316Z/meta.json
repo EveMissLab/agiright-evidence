@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000562",
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+  "capturedAt": "2026-12-01T14:33:16Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 338277,
+    "sha256": "efd9ae3b01d85010b8d20b2ee280e9a1e02d21a3025d8eeaa106bc4c5770d486",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "C21EF94019A0B832730EE8A1FD9C8AA1",
+      "status": 403,
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "d1d70518332660c0665f41466f116db67aaabadf2ffa7449aea8a8b1bc548e56",
+    "width": 1366,
+    "height": 900,
+    "bytes": 13017,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-01T14:33:16Z",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 338277,
+      "sha256": "efd9ae3b01d85010b8d20b2ee280e9a1e02d21a3025d8eeaa106bc4c5770d486"
+    },
+    "finalUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "httpStatus": 403,
+    "title": "Just a moment...",
+    "rendered": {
+      "textChars": 0,
+      "textSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "htmlSha256": "03ad7e2757570f19c04dc76c41c6bdbb5213268b1d1927b9e2843ba05f983665"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "d1d70518332660c0665f41466f116db67aaabadf2ffa7449aea8a8b1bc548e56",
+      "width": 1366,
+      "height": 900,
+      "bytes": 13017,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261130184920",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261130184920/https://openai.com/index/people-must-remain-in-control-of-the-future/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261201143332/https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "timestamp": "20261201143332",
+      "verifiedHttp": 200
+    }
+  }
+}

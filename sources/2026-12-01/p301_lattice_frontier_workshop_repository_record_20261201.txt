@@ -1,0 +1,19 @@
+Sources: https://github.com/zkpstandard/latticefrontier (GitHub API) and https://latticefrontier.org/
+Only the passages that topic 560 and the note on 559 quotes.
+
+- undo 'ckpt'
+- Understanding the Anthropic results
+
+Public repository zkpstandard/latticefrontier, read through the GitHub API on 2026-12-01 14:12 UTC.
+
+Commits since 2026-11-29 (hash, author date, first message line):
+9efce90b386ab9871ce630d4cb0ceec1d9959cb7 2026-12-01T08:30:08Z | undo 'ckpt'
+fc671dd0f4bb6ebe8156477cb852e426be9b2fe3 2026-11-29T15:33:15Z | ckpt
+
+Commit 9efce90b38, changed files (name, additions, deletions):
+index.html 1 2
+
+Commit 9efce90b38, changed lines with the HTML tags removed:
+- 11:30–12:00 AI for Code-Based Cryptanalysis Aayush Jain, CMU Prompt talk 
+- 12:00–12:30 Discussion Panel 
++ 11:30–12:30 Understanding the Anthropic results Panel 

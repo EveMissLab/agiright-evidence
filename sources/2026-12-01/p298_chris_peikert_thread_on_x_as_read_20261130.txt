@@ -1,0 +1,58 @@
+Source: https://x.com/ChrisPeikert/status/2127543051232907656 (a thread, 2026-11-30 23:19 UTC), read in the connected Chrome on 2026-12-01 (Taipei). The short posts as read; reported by topic 560.
+
+Chris Peikert (@ChrisPeikert), thread on X read in the connected Chrome on December 1, 2026. The first post shows 7:19 on December 1, 2026 Taipei time (November 30, 23:19 UTC).
+https://x.com/ChrisPeikert/status/2127543051232907656
+
+[1]
+Now that Anthropic's papers on lattice cryptography are finally public, let's shed some light on them -- including a few less-obvious points and new questions they raise...
+
+[2]
+Q1: Does the headline quantum attack break all of lattice cryptography?
+
+A1: No -- it applies to "module" lattices with a certain kind of algebraic "structure" used in PQC standards like ML-KEM and ML-DSA (and FHE).
+
+[3]
+Anthropic said it did not make any advance in attacking mainstream "unstructured" lattice proposals like FrodoKEM.
+
+It even improved the theoretical foundation for unstructured-lattice systems.
+
+Both are reason for increased confidence in unstructured lattices.
+
+[4]
+Q2: How does the attack do on those "structured" module lattices?
+
+A2: it's "quasi-polynomial" in the structure degree n -- wow!
+
+But also: much worse than exponential in the module *rank* k. (See those powers of k in the exponent.)
+
+These are asymptotics; concrete numbers below.
+
+[5]
+This matters because ML-KEM/DSA actually keep n=256 fixed, and scale up to higher security levels by increasing k (slightly).
+
+Can the dependence on k be improved? So far our attempts with (public) models haven't succeeded, but it's a good question to keep investigating.
+
+[6]
+Q3: what is the *concrete* (not asymptotic) cost of this attack on ML-KEM/DSA?
+
+A3: it's "(ultra-)galactic" -- far more than 2¹⁰⁰⁰ quantum ops, even with very attacker-favorable assumptions and counting only one main subroutine.
+
+This is much costlier than prior known attacks.
+
+[7]
+Q4: what makes it so concretely expensive?
+
+A4: one big reason: the attack blows up the public-key lattice to galactic dimensions, by taking high "wedge" and "tensor" products.
+
+Even writing down a vector of this dimension is infeasible. Can this blowup be avoided? Good question!
+
+[8]
+So, we currently have a vast difference of "meaning" between the asymptotic (quasi-polynomial!) and the concrete (ultra-galactic!).
+
+Will it persist? Good question -- new ideas would be needed to close the gap.
+
+This is uncomfortable, largely new territory for cryptography.
+
+[9]
+See CIRG's statement about the results for more thoughts.
+cirg.org/statements/1/

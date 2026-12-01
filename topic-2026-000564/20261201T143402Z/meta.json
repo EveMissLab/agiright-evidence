@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000564",
+  "url": "https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment",
+  "capturedAt": "2026-12-01T14:34:02Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 131902,
+    "sha256": "721dca729dfacc46ce5c141ebf52d0d498d61e8c60ab2eb70027445ba756a1c8",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "C950D5AD6ADD237F27B06C8F6AC3281C",
+      "status": 500,
+      "url": "https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "49f479e7473491e74a5637ab54a92e78ae3b00b83f4fd83472ed07cbc3f64fcf",
+    "width": 1366,
+    "height": 900,
+    "bytes": 23889,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-01T14:34:02Z",
+    "url": "https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 131902,
+      "sha256": "721dca729dfacc46ce5c141ebf52d0d498d61e8c60ab2eb70027445ba756a1c8"
+    },
+    "finalUrl": "https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment",
+    "httpStatus": 500,
+    "title": "The URL you requested has been blocked",
+    "rendered": {
+      "textChars": 269,
+      "textSha256": "e141186efb9523795161499d6bc9ca19906241e2c19e124072e746ee9f46bef6",
+      "htmlSha256": "1d94d312f542915f4b0ae64623b49013bdd55f7677e5181f887035029c612100"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "49f479e7473491e74a5637ab54a92e78ae3b00b83f4fd83472ed07cbc3f64fcf",
+      "width": 1366,
+      "height": 900,
+      "bytes": 23889,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261201061219",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261201061219/https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261201061219/https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment",
+      "timestamp": "20261201061219",
+      "verifiedHttp": 200
+    }
+  }
+}

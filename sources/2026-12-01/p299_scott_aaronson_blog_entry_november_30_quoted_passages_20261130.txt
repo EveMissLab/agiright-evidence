@@ -1,0 +1,5 @@
+Source: the entry "Now It Can Be Told" on https://scottaaronson.blog/ (November 30, 2026, with a later update), read on the blog's front page
+Fetched: 2026-12-01 22:10 (Taipei) by script, 155,375 bytes, SHA-256 2c832d11dc880941faf9a56df972f16609732ce52c715aea1476e3aa66bc552e.
+Only the passages that topic 560 quotes.
+
+- an open secret in a whole research community for weeks

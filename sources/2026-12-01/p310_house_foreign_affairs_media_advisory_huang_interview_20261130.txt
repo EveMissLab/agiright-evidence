@@ -1,0 +1,4 @@
+Source: https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp
+Fetched: 2026-12-01 22:07 (Taipei) by script, 48,913 bytes, SHA-256 d97d6955ccb52a50a8c022120f34f0dbe978c96b5599fbd93d4dca58fd2367ac. The advisory's wording that the note on topic 535 reports.
+
+- The Chairman and Ranking Member of the Foreign Affairs Committee, along with the Chairman and Ranking Member of the Select Committee on China, will hold a closed-door, transcribed interview with NVIDIA CEO Jensen Huang.

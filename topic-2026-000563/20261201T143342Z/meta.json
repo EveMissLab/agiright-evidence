@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000563",
+  "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+  "capturedAt": "2026-12-01T14:33:42Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 76611,
+    "sha256": "461b0b8c6fb61d2043afd5233da545cfae2d9a4e4b842b69fd36941b1b859f63",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "1CC07CD4AFB5C8C9516FAD1232B55630",
+      "status": 200,
+      "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 4945,
+      "afterScrollHeight": 4945,
+      "wantedHeight": 4945
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "1128eec5798294203e6bfa841d3164e52a9815ae82d924b863c65c276d7c772e",
+    "width": 1366,
+    "height": 4945,
+    "bytes": 786954,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 4945,
+    "afterScrollHeight": 4945
+  },
+  "record": {
+    "capturedAt": "2026-12-01T14:33:42Z",
+    "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 76611,
+      "sha256": "461b0b8c6fb61d2043afd5233da545cfae2d9a4e4b842b69fd36941b1b859f63"
+    },
+    "finalUrl": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+    "httpStatus": 200,
+    "title": "Prime Minister Andy Burnham: We need to draw a line in the sand - humans must remain in control of AI - GOV.UK",
+    "rendered": {
+      "textChars": 7091,
+      "textSha256": "b37b35ad17ee78d9234750cd45324d5fce5a5a2786f7d5dcb9adf2adc0e27ebc",
+      "htmlSha256": "bae113243c0a802d129b557d91e475d9b35c0b8d9d3fa5a5dde3618c396f1231"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "1128eec5798294203e6bfa841d3164e52a9815ae82d924b863c65c276d7c772e",
+      "width": 1366,
+      "height": 4945,
+      "bytes": 786954,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261130154639",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261130154639/https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261201080534/https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+      "timestamp": "20261201080534",
+      "verifiedHttp": 200
+    }
+  }
+}

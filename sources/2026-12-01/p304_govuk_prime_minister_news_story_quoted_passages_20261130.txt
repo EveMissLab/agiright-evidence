@@ -1,0 +1,6 @@
+Source: https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai
+Fetched: 2026-12-01 22:07 (Taipei) by script, 76,611 bytes, SHA-256 5b71533fea60e39d09c37c376b6181c128d44908d15fb4c5252d62d337bac592.
+Only the passages that topic 563 quotes.
+
+- humans must always retain control over AI systems.
+- Manchester Compact

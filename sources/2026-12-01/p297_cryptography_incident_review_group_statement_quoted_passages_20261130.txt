@@ -1,0 +1,6 @@
+Source: https://cirg.org/statements/1/ ; Internet Archive capture https://web.archive.org/web/20261130233158/https://cirg.org/statements/1/ (same body text)
+Fetched: 2026-12-01 22:04 (Taipei) by script, 11,053 bytes, SHA-256 778ea625971b4ceaa59a18072444ffb51cb2b8be9d392f3a7887330b84177246.
+Only the passages that topic 560 and the note on 559 quotes.
+
+- On November 16th, Anthropic shared with several of us
+- vastly more computation than the best previously known attacks

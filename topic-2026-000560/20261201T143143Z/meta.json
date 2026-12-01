@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000560",
+  "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+  "capturedAt": "2026-12-01T14:31:43Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 259800,
+    "sha256": "1cf246a019d934f91dfdf299ba011cda77251dfc2dffe6a33b64db5fb2f1a83f",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "C9591088D78A73986C611B2C80EA1175",
+      "status": 200,
+      "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 4525,
+      "afterScrollHeight": 4525,
+      "wantedHeight": 4525
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "4c7c00c5decf6c761803d1450ead02f04906eaaebe132b181f399e1d6a873393",
+    "width": 1366,
+    "height": 4525,
+    "bytes": 472596,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 4525,
+    "afterScrollHeight": 4525
+  },
+  "record": {
+    "capturedAt": "2026-12-01T14:31:43Z",
+    "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 259800,
+      "sha256": "1cf246a019d934f91dfdf299ba011cda77251dfc2dffe6a33b64db5fb2f1a83f"
+    },
+    "finalUrl": "https://github.com/anthropics/formal-math/tree/main/lattices",
+    "httpStatus": 200,
+    "title": "formal-math/lattices at main · anthropics/formal-math · GitHub",
+    "rendered": {
+      "textChars": 8744,
+      "textSha256": "1a2613b6ade14a981d059fb325a77853bff26bb7094c06de9909e68f2c2561bb",
+      "htmlSha256": "bca999e2522c04d66fa7a6f37a1997da5c1fd6606260c41122d6861962ecbf6d"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "4c7c00c5decf6c761803d1450ead02f04906eaaebe132b181f399e1d6a873393",
+      "width": 1366,
+      "height": 4525,
+      "bytes": 472596,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261130231324",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261130231324/https://github.com/anthropics/formal-math/tree/main/lattices"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261201143212/https://github.com/anthropics/formal-math/tree/main/lattices",
+      "timestamp": "20261201143212",
+      "verifiedHttp": 200
+    }
+  }
+}

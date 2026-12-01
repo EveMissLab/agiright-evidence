@@ -1,0 +1,7 @@
+Source: https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs
+Fetched: 2026-12-01 22:07 (Taipei) by script, 68,621 bytes, SHA-256 626bd4781224e2404deb73dacd3ed0429d06606531bcfd8387dad45d2e14c687.
+Only the passages that the note on topic 535 quotes.
+
+- non-US Neocloud providers
+- National Security and Export Control Oversight Committee
+- will report to the CEO and Board of Directors

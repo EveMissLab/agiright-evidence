@@ -1,0 +1,9 @@
+Source: https://openai.com/index/people-must-remain-in-control-of-the-future/ ; Internet Archive capture https://web.archive.org/web/20261130184920/https://openai.com/index/people-must-remain-in-control-of-the-future/ (same body text)
+Fetched: 2026-12-01 22:07 (Taipei) by script, 338,277 bytes, SHA-256 bf00cec2b26d3ab4583238397cd0db3ad4cad7e627a4052759e3700d9a245559.
+Only the passages that topic 562 quotes.
+
+- People must remain in control of the future
+- vastly beyond our understanding
+- our closest approximation of model IQ
+- that society must answer.
+- paused training and evaluation of our most capable models

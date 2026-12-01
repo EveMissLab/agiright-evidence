@@ -1,0 +1,3 @@
+Redaction note (2026-12-01)
+
+The page captured by the headless browser here is a block page ("Web Page Blocked!") that it received instead of the guidelines. The page's text shows the IP address of the capturing machine. Before this folder was published, that address was replaced in rendered.html and rendered.txt by the placeholder "[IP address redacted]", and screenshot.png, a picture of the same block page, was left out. rendered.html and rendered.txt therefore no longer match their hashes in meta.json, and the screenshot that meta.json lists is absent (those hashes are of the page as captured). raw.html (HTTP 200, the real page, fetched by script) was checked for the address, does not contain it, and is unchanged.

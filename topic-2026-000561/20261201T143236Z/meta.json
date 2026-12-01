@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000561",
+  "url": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
+  "capturedAt": "2026-12-01T14:32:36Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 107209,
+    "sha256": "dfacd6920b8183a79ce12f39a83ac98ee519a03b0aa8e91c0aea4abefc5c9231",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "47F0EFAECD2FE51A140A16966057CD26",
+      "status": 200,
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 15030,
+      "afterScrollHeight": 15030,
+      "wantedHeight": 12000
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "fd31a0f03f949089577ced45bde2b21741f0ddbcf4d5ae592ca5a4057702505e",
+    "width": 1366,
+    "height": 12000,
+    "bytes": 1928953,
+    "format": "jpeg",
+    "truncated": true,
+    "feedClipped": false,
+    "firstLoadHeight": 15030,
+    "afterScrollHeight": 15030
+  },
+  "record": {
+    "capturedAt": "2026-12-01T14:32:36Z",
+    "url": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 107209,
+      "sha256": "dfacd6920b8183a79ce12f39a83ac98ee519a03b0aa8e91c0aea4abefc5c9231"
+    },
+    "finalUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "httpStatus": 200,
+    "title": "Dario Amodei — We Must Pace the Frontier, Part 2",
+    "rendered": {
+      "textChars": 26816,
+      "textSha256": "cdad3ff7cb4697ca1cbfec5c4c089b6131e34f5e52870e196e0fe2523c7bc37e",
+      "htmlSha256": "71cde3561cbee2161a7d70d5c6007f60e50a3471f0bf78cc4437b1698d67990e"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "fd31a0f03f949089577ced45bde2b21741f0ddbcf4d5ae592ca5a4057702505e",
+      "width": 1366,
+      "height": 12000,
+      "bytes": 1928953,
+      "format": "jpeg",
+      "truncated": true,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261130133754",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261130133754/https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261201143257/https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "timestamp": "20261201143257",
+      "verifiedHttp": 200
+    }
+  }
+}

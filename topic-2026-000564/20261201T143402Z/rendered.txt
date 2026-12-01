@@ -1,0 +1,10 @@
+block
+Web Page Blocked!
+
+The page cannot be displayed. Please contact the administrator for additional information.
+
+URL: ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment
+
+Client IP: [IP address redacted]
+Attack ID: 20000051
+Message ID: 010514137730
