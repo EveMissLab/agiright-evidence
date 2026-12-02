@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000567",
+  "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+  "capturedAt": "2026-12-02T13:49:21Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 51944,
+    "sha256": "cf914957b28d666f1c9b7fc93a4b2b1744658dd6ce14ca97e2f0e631e8c676c9",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "6227096E03385F1F5C3C52B8FE4C442B",
+      "status": 200,
+      "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 2362,
+      "afterScrollHeight": 2362,
+      "wantedHeight": 2362
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "1c2b48d65c43c981e75d6587999072c50644db3d9e4e6e7909d36ee36be640bc",
+    "width": 1366,
+    "height": 2362,
+    "bytes": 935081,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 2362,
+    "afterScrollHeight": 2362
+  },
+  "record": {
+    "capturedAt": "2026-12-02T13:49:21Z",
+    "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 51944,
+      "sha256": "cf914957b28d666f1c9b7fc93a4b2b1744658dd6ce14ca97e2f0e631e8c676c9"
+    },
+    "finalUrl": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+    "httpStatus": 200,
+    "title": "Top Five Takeaways From Jensen Huang's Transcribed Interview With The House Foreign Affairs Committee | Republican Foreign Affairs Committee",
+    "rendered": {
+      "textChars": 4043,
+      "textSha256": "c1abf4f508720e0c4ff779355b2670fab5ffb0bdad6493cd834289eca1ac9b57",
+      "htmlSha256": "70ad23f1dc7782e98212d574221bc06b539b009a77d30316e5727784372d5522"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "1c2b48d65c43c981e75d6587999072c50644db3d9e4e6e7909d36ee36be640bc",
+      "width": 1366,
+      "height": 2362,
+      "bytes": 935081,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261202045934",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261202045934/https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261202045934/https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+      "timestamp": "20261202045934",
+      "verifiedHttp": 200
+    }
+  }
+}

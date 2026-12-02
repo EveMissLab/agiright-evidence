@@ -1,0 +1,6 @@
+Hmmm… can't reach this page
+
+It looks like the webpage at https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930 might be having issues, or it may have moved permanently to a new web address.
+
+ERR_HTTP2_PROTOCOL_ERROR
+Microsoft Edge

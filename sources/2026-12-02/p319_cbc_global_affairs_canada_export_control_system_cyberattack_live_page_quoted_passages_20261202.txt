@@ -1,0 +1,17 @@
+Source: https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930 (a live page with updates of December 1 and 2, 2026)
+Fetched: 2026-12-02 21:26 (Taipei) by script, 336,835 bytes, SHA-256 18fea942eb22a3bc3382a20a26d0ef72adb45e9ac2603fd5ca3a2866b1c1f8ae.
+Only the passages that topic 568 quotes.
+
+- At least 125,000 files stolen from Global Affairs Canada system in cyberattack
+- stolen
+- AI-enabled
+- dealing with an immediate situation
+- unauthorized activity
+- impacted by the breach
+- additional steps in order to tighten the defences
+- more prevalent
+- could have used the Artex framework
+- a map for spies
+- military and commercial information
+- the criminals may not be fully contained
+- may not be fully exited from the system

@@ -1,0 +1,27 @@
+Source: https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism (posted November 26, 2026, updated December 1, 2026)
+Fetched: 2026-12-02 21:22 (Taipei) by script, 54,066 bytes, SHA-256 892bd92100de90af07e0d2431e8a3df994c8498264e66829a6c962b48b705df7.
+Only the passages that topic 569 quotes.
+
+- A Letter to My Former Colleagues
+- I no longer felt confident that the world was better off because Anthropic existed
+- confident that Dario is, deep down, driven by an immense care for the world
+- becomes easier to justify compromising on safety principles
+- ZDR
+- meaningful unilateral sacrifices
+- significantly accelerated the AI race
+- dogmatic and hawkish views
+- an important step in the interest of establishing a shared pacing mechanism
+- a true olive branch
+- only a very rough indicator of the harm models can cause
+- Dario published a 4000-word essay on pacing the frontier
+- amounts to a single sentence
+- We applaud the release of a perplexity-based measure by OpenAI
+- as one step towards a capabilities yardstick
+- remarkably dismissive
+- Perhaps Dario has legitimate concerns
+- Sam and Greg
+- doubling down on perplexity
+- talk past each other
+- if they came jointly from Anthropic, OpenAI, and Google
+- extend some degree of trust
+- tremendous respect for the people I worked with at Anthropic

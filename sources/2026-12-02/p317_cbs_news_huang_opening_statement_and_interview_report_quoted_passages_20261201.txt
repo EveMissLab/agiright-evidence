@@ -1,0 +1,23 @@
+Sources: https://www.cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing/ (the statement as CBS reproduces it) and https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/ (CBS's report of the interview), both updated December 1, 2026
+Fetched: 2026-12-02 21:22 (Taipei) by script, 645,677 bytes, SHA-256 ec9a1653fde5707daca48872859ec6a13af0001257bc6fe2ad1ecfcaa4b6acfb; 2026-12-02 21:25 (Taipei) by script, 657,500 bytes, SHA-256 b9055ebeb446cf6eec2c8998703d6b187132b426d66ecd04f95bd313c22f6d06.
+Only the passages that topics 566 and 567 quotes.
+
+- has not sold restricted chips
+- was diverting or would divert chips to China
+- in part
+- America must win the global AI competition
+- That does not mean every sale should be permitted
+- more of them than any other country
+- with rigorous evaluation and appropriate safeguards
+- the U.S. government sets policy, and NVIDIA's responsibility is to comply fully
+- possible chip diversion by Megaspeed
+- my belief
+- has complied with all applicable export control and national security laws
+- complied with all applicable export control and national security laws
+- did not divert chips to China, to the best of my knowledge
+- sensitive or confidential information about NVIDIA or anything else
+- did not believe she was a Chinese intelligence asset or a spy
+- a defensive intelligence briefing about her from the U.S. government
+- I made serious mistakes in my personal life
+- big statement
+- may delay getting to the truth

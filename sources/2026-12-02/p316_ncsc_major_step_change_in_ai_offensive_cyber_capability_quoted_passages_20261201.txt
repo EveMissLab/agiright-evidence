@@ -1,0 +1,13 @@
+Source: https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response (Peter Haigh, 1 December 2026)
+Fetched: 2026-12-02 21:23 (Taipei) by script, 240,364 bytes, SHA-256 a964cda9e4c80a165fa9710c6d27da2ff09fc1dbea5f7d7d7df7175a16388efb.
+Only the passages that topic 565 quotes.
+
+- a significant step up in cyber capability
+- was not designed to be a perfect attack simulation of a live enterprise network
+- did not have the cyber guardrails that the public models have in place
+- possible – perhaps likely –
+- could independently compromise a proportion of the UK’s enterprise networks
+- the security practices the NCSC often sees
+- Astra-comparable cyber capabilities will likely become available in open models during 2027
+- a cyber risk analysis from 2025 or earlier is now likely out of date
+- AI-assisted

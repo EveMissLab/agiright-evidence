@@ -1,0 +1,75 @@
+{
+  "id": "topic-2026-000568",
+  "url": "https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930",
+  "capturedAt": "2026-12-02T13:52:41Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "error": "The operation was aborted due to timeout"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": "net::ERR_HTTP2_PROTOCOL_ERROR",
+    "document": null,
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "604f851d54ff1111047dcc7e0e683d1cec59f5c4d9752a50a4d580408e85ee53",
+    "width": 1366,
+    "height": 900,
+    "bytes": 34473,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-02T13:52:41Z",
+    "url": "https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930",
+    "raw": {
+      "error": "The operation was aborted due to timeout"
+    },
+    "title": "www.cbc.ca",
+    "finalUrl": "chrome-error://chromewebdata/",
+    "rendered": {
+      "textChars": 294,
+      "textSha256": "4cfacb5ccaf76f6cbe388d9093b16fbc917f1fdc1ef127443d9ec5fd4f9592f3",
+      "htmlSha256": "3e9a6ca02beb15f6450a7a503949ceb52fef8da7a7b8b0c7936850b2e1ee0cb1"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "604f851d54ff1111047dcc7e0e683d1cec59f5c4d9752a50a4d580408e85ee53",
+      "width": 1366,
+      "height": 900,
+      "bytes": 34473,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "navError": "net::ERR_HTTP2_PROTOCOL_ERROR",
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261201150525",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261201150525/https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261202135047/https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930",
+      "timestamp": "20261202135047",
+      "verifiedHttp": 200
+    }
+  }
+}

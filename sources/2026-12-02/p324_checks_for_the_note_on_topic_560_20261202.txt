@@ -1,0 +1,26 @@
+Sources: https://cirg.org/ (front page), the GitHub API listing of commits touching the lattices folder of anthropics/formal-math, and https://openai.com/news/ (first page), fetched on 2026-12-02 (Taipei). The passages and records that the note on topic 560 reports.
+
+- Cryptography Incident Review Group
+- Cryptography Incident Review Group
+- The CIRG is a group of cryptographers aiming to review and help navigate cryptanalytic advances.
+- We advise on how to disclose a break, communicate with those affected, and plan for cryptographic resilience.
+- If you would like to contribute, we would be glad to hear from you .
+- Statements
+- Initial Assessment of Anthropic’s Findings on Lattice Cryptography November 30, 2026
+
+GitHub API listing of commits touching the path lattices in anthropics/formal-math, fetched December 2, 2026 (first page, up to 20 per page):
+2026-11-30T20:54:18Z 44431b0b Add lattices: four papers and their Lean formalization
+Number of commits returned: 1
+
+- Research
+- Product
+- Safety
+- Engineering
+- Science
+- Security
+- Intelligence Age
+- Global Affairs
+- AI Adoption
+- Applied AI
+- All
+- Filter

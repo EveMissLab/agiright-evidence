@@ -1,0 +1,18 @@
+Sources: https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date and https://www.aisi.gov.uk/research/cyber-testing-of-gpt-6-2-astra-and-gpt-6-astra (both December 1, 2026)
+Fetched: blog post 2026-12-02 21:22 (Taipei) by script, 33,707 bytes, SHA-256 584e687b7fc56b78fb71e1f337a72ed93866a383fa8d3ac5b287bb3fa0eb35ce.
+Only the passages that topic 565 quotes.
+
+- GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date
+- Zero Energy
+- The Last Ones
+- has no planted attack path
+- could solve this range given more tokens, time or different elicitation
+- a behaviour we have not seen models exhibit before in our ranges
+- Critical
+- avoid detection, maintain access or cause harm in a live network
+- a conservative estimate
+- should be read as a floor, not a ceiling
+- took 5 months to design, build, and secure
+- it was solved the first time we used it
+- new ranges may already be saturated by the time we have developed them
+- Cyber Testing of GPT-6.2 Astra and GPT-6 Astra
