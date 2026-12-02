@@ -1,0 +1,39 @@
+Sources: https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html ; https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html ;
+https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930 ; https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china
+Quoted passages only, fetched on 2026-12-02 (UTC) for Episode 120 and the dated note on topic 568.
+
+[foreign minister's statement of November 30: awareness]
+On November 25, Global Affairs Canada [GAC] became aware of a cyber security breach involving the New Export Controls Online [NEXCOL] web-based system.
+
+[foreign minister's statement: how the breach was uncovered]
+This breach was uncovered following the detection of unauthorized activity within Government of Canada networks that appears to be the result of malicious cyber threat actors using AI-enabled tools.
+
+[foreign minister's statement: restoration]
+All services were safely restored on November 28.
+
+[foreign minister's statement: the instruction to contact]
+Earlier today, I directed my officials to contact the impacted users as we continue to investigate the incident and mitigate any impacts.
+
+[Office of the Chief Information Officer, statement of November 30: the activity]
+Over the course of the past several weeks, the Government of Canada has detected unauthorized activity within its networks that appears to be the result of malicious cyber threat actors using AI-enabled tools.
+
+[Office of the Chief Information Officer: notification]
+the responsible department will notify them as quickly as possible.
+
+[CBC live page, box headed The Latest]
+Ottawa confirmed hackers stole at least 125,000 files from Global Affairs Canada's export control system, affecting around 4,600 people or organizations.
+
+[CBC live page, update: the foreign minister's figures, in the reporter's words]
+Foreign Minister Anita Anand told CBC News on Tuesday evening that about 125,000 documents from NEXCOL
+
+[CBC live page, update: the same sentence, continued]
+were impacted by the breach, affecting around 4,600 people or organizations.
+
+[CBC live page, update: the sentence in quotation marks]
+Global Affairs Canada directly contacted all affected individuals and organizations to notify them of the data breach
+
+[CBC live page, update: the anonymous source]
+A source has confirmed with CBC News that Global Affairs Canada believes at least 125,000 files containing military and commercial information were stolen from the department
+
+[China Select Committee press release: the sentence before the chairman's quoted statement]
+The transcript of the transcribed interview is expected to be released midweek.
