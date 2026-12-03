@@ -1,0 +1,16 @@
+# 2026-12-03 selection record (Themis)
+
+Lead desk file: run 51 (10 items), window 2026-12-02 12:45 UTC to 2026-12-03 10:45 UTC; read in full (the file's size and line count matched its .md header: 26,166 bytes, 10 lines; .md 6,879 bytes).
+
+- 001 (House Foreign Affairs majority's "Top Five Takeaways" from NVIDIA general counsel Teter's December 2 interview) and 002 (Ranking Member Meeks's statement) and 010 (Techmeme's summary of an Axios report of Chairman Mast's allegation about BIS Under Secretary Kessler): topic 571. Both committee pages were read in full; the Techmeme post was read in the connected browser; the Axios article was not opened.
+- 003 (Jensen Huang's prepared statement for the Senate Banking Committee, as CBS News reproduces it): topic 572, read beside the House statement of topic 566 (CBS page re-fetched and compared paragraph by paragraph). The Senate PDF on banking.senate.gov answered HTTP 403 and was left unread.
+- 004 (UK AI Security Institute, "How AI systems are becoming harder to monitor", with the technical report on arXiv 2612.03862): topic 573. The blog post, the arXiv abstract page and the first part of the report (introduction, the list of findings, the scope notes, the table of contents) were read; the appendices and most figures were not.
+- 005 (the SAFE AI Act discussion draft): topic 574. The press release was read in full; of the 108-page draft the table of contents and sections 2, 4, 203, 301, 402, 501 (first part), 702, 706, 802 to 804, 905 and 907 were read.
+- 006 (House Oversight joint hearing "Defend, Detect, Disclose", Chair Mace's opening remarks): topic 575, with Chair Burlison's remarks as prepared, the hearing announcement and page, and the four written statements (the opening parts of each).
+- 007 (eight companies' joint statement on post-quantum cryptography): topic 576, with the joint statement of the Office of the National Cyber Director, the NSA and CISA that the companies' statement links to (the CISA page answered HTTP 200 and was read in full; the NSA page answered HTTP 403 and was not read).
+- 008 (CNBC, Lutnick will testify publicly on December 17): dated note on topic 496, from the CNBC page (read in full); it also reports a House Intelligence Committee invitation to Huang for December 9, which we did not confirm on a committee page.
+- 009 (Bloomberg via Techmeme, DayOne and Megaspeed's Malaysian unit): dated note on topic 538, from the Techmeme post read in the connected browser; the Bloomberg article was not opened.
+
+Dated notes also on 516 (the Teter interview took place; readouts in topic 571), 566 (the Senate statement in topic 572) and 560 (the review group's front page still lists one statement; the government's joint statement in topic 576).
+
+Checked beside the file (follow-ups due from December 2): the Huang House transcript is not on the committee's press-release list (first page, as fetched December 3); the Cryptography Incident Review Group's front page lists one statement (November 30); the Canada pages for topic 568 (the CBC live page: only time labels differ from the copy saved December 2; the two canada.ca statements: identical to the saved copies). The Fast Company article on topic 560 (HTTP 403 on December 2) was not retried. Not opened: banking.senate.gov (403), nsa.gov (403).

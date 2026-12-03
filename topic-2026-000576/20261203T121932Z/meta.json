@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000576",
+  "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+  "capturedAt": "2026-12-03T12:19:32Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 58346,
+    "sha256": "013ebec797443457936c522d69548d7637e91c816214372b84ff3c653c4bcb6d",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "3E437D3FAF6357D50C2377CC9F8DE673",
+      "status": 200,
+      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 3300,
+      "afterScrollHeight": 3300,
+      "wantedHeight": 3300
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "ebe63744c7fa0ba2b98e5bc6a4dcabf51d8fa885344420273fa04f0333517995",
+    "width": 1366,
+    "height": 3300,
+    "bytes": 509522,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 3300,
+    "afterScrollHeight": 3300
+  },
+  "record": {
+    "capturedAt": "2026-12-03T12:19:32Z",
+    "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 58346,
+      "sha256": "013ebec797443457936c522d69548d7637e91c816214372b84ff3c653c4bcb6d"
+    },
+    "finalUrl": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+    "httpStatus": 200,
+    "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities | CISA",
+    "rendered": {
+      "textChars": 6180,
+      "textSha256": "4f9424c07083d0b76ae9066413319734abf5f1fca7b09bbf0338e66afee20196",
+      "htmlSha256": "040a09d437089fc667b069469db24276eee0b25dff3ae45df7a31ac9a0683e87"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "ebe63744c7fa0ba2b98e5bc6a4dcabf51d8fa885344420273fa04f0333517995",
+      "width": 1366,
+      "height": 3300,
+      "bytes": 509522,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261202230208",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261202230208/https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 403 -- Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;cisa&#46;gov&#47;news&#45;events&#47;news&#47;joint&#45;statement&#4"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000575",
+  "url": "https://oversight.house.gov/release/mace-opens-hearing-on-detecting-and-preventing-ai-enabled-cyber-incidents/",
+  "capturedAt": "2026-12-03T12:18:50Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 71068,
+    "sha256": "37150bcf44ee3d52e383f537debbeb76ed030b911e78c31cdbb475ea2d0efa44",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "3B06D609F29D55AFD1B803D417CA9263",
+      "status": 200,
+      "url": "https://oversight.house.gov/release/mace-opens-hearing-on-detecting-and-preventing-ai-enabled-cyber-incidents/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 3640,
+      "afterScrollHeight": 3640,
+      "wantedHeight": 3640
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "55f4f253350c8449d842ed4c40eb6433c05faed6e6d682d7499b810646e8fc42",
+    "width": 1366,
+    "height": 3640,
+    "bytes": 742662,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 3640,
+    "afterScrollHeight": 3640
+  },
+  "record": {
+    "capturedAt": "2026-12-03T12:18:50Z",
+    "url": "https://oversight.house.gov/release/mace-opens-hearing-on-detecting-and-preventing-ai-enabled-cyber-incidents/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 71068,
+      "sha256": "37150bcf44ee3d52e383f537debbeb76ed030b911e78c31cdbb475ea2d0efa44"
+    },
+    "finalUrl": "https://oversight.house.gov/release/mace-opens-hearing-on-detecting-and-preventing-ai-enabled-cyber-incidents/",
+    "httpStatus": 200,
+    "title": "Mace Opens Hearing on Detecting and Preventing AI-Enabled Cyber Incidents - United States House Committee on Oversight and Government Reform",
+    "rendered": {
+      "textChars": 6005,
+      "textSha256": "20ef8e934c462f012823e4f497637ed3a01c6be60282f475f20651ccd4d74679",
+      "htmlSha256": "417695978228e08464513d71f0eaa916504265f19f38bf498caca50aeb4a2660"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "55f4f253350c8449d842ed4c40eb6433c05faed6e6d682d7499b810646e8fc42",
+      "width": 1366,
+      "height": 3640,
+      "bytes": 742662,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261203033707",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261203033707/https://oversight.house.gov/release/mace-opens-hearing-on-detecting-and-preventing-ai-enabled-cyber-incidents/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261203033707/https://oversight.house.gov/release/mace-opens-hearing-on-detecting-and-preventing-ai-enabled-cyber-incidents/",
+      "timestamp": "20261203033707",
+      "verifiedHttp": 200
+    }
+  }
+}

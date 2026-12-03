@@ -1,0 +1,59 @@
+Sources: https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319 (press release, December 2, 2026) and https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf (the 108-page discussion draft; text extracted with pdftotext and joined across line breaks)
+Fetched: 2026-12-03 19:41 (Taipei) by script, 39,603 bytes, SHA-256 95955a1f8b7e8ff45512fbec379c41f8b45f293af6ddf82f99e672adfb463060; the draft PDF 2026-12-03 19:42 (Taipei) by script, 787,238 bytes, SHA-256 5f3b7d44aa7e2bd7aea572c2a88c0f3cb94e5878b545f15b9853192ed29c3f6f.
+Only the passages that topic 574 quotes.
+
+- Reps. Sara Jacobs, Celeste Maloy, Don Beyer Release Discussion Draft Text of Bold, Bipartisan AI Safety Legislation
+- the boldest, most comprehensive legislation to date that establishes safety requirements for frontier artificial intelligence
+- Congress needs to stop abdicating our responsibility and put strong, enforceable guardrails on the companies building the most powerful AI.
+- sets a federal baseline and leaves Utah and other states room to build on it
+- would create
+- Recent safety incidents and the Jensen Huang scandal make it clear that 'just trust us' is no longer an acceptable policy for leading AI companies
+- We are releasing this discussion draft text in the hopes of advancing conversation with experts, safety leaders, committees of jurisdiction, and other stakeholders ahead of anticipated legislative action on AI.
+- cannot be unilaterally loosened
+- Government teams evaluate each developer
+- Developers do not pay evaluators directly
+- narrow emergency authority with judicial review
+- Clarifies liability of developers for injuries to third parties caused by AI systems that were reasonably foreseeable
+- Whistleblower protection
+- A BILL
+- Safe and Accountable Federal Evaluations on Artificial Intelligence Act (SAFE AI Act)
+- examination of the reasoning traces, internal states, or other internal information of the model
+- not less than 10^26 integer or floating-point operations, as adjusted
+- has trained, or has begun training, a frontier model
+- during the preceding 12-month period, spent not less than $100,000,000 in the aggregate on the training of artificial intelligence models
+- not less than $100,000,000
+- remains deployed
+- substantial evidence
+- may prescribe, by rule, requirements concerning how automated AI R&D relates to the rate of growth in the capabilities of frontier models
+- specify in its framework, and adhere to, bounds on the rate of growth in capabilities or on inputs to the development of frontier models
+- bounds on the rate of growth in capabilities
+- maintain specified levels of meaningful human oversight
+- evaluate the capability and propensity of a model or covered system to sabotage or degrade covered activities before using it in automated AI research and development
+- notify CAISI in advance when it reasonably anticipates approaching any bound, level, or condition
+- specified by covered developers subject to minimum requirements, bounds or levels specified by the Director, or any combination
+- not later than 14 days after receipt of a complete submission
+- A failure to decide within that period does not establish that the conditions are satisfied.
+- A forecast of capability growth, standing alone, does not satisfy section 202(c)(2) or establish that a restriction is warranted
+- not less than 60 days before the rule takes effect
+- without a human substantively reviewing and deciding upon each action before the next is taken
+- would use the model in automated AI research and development
+- more than 50 such individuals
+- access to model weights and to versions of the model before the application of mitigations
+- not fewer than 2 separate full examinations
+- at intervals not exceeding 3 years
+- shall station members of each team on the premises of the covered developer on a continuous basis, in such number as the Director determines necessary, consistent with the approved access plan
+- not later than 45 days after the end of each calendar quarter
+- Performance does not cease to be substantially autonomous because a human periodically audits the process
+- $100,000 for each day
+- $1,000,000 for each day
+- $10,000,000 for each day
+- a present or imminent risk of severe harm
+- residual
+- lapses 72 hours after issuance unless
+- The Government bears the burden of justifying continuation.
+- may not exceed 90 days, and may be renewed on a further petition and finding
+- a developer of a frontier model shall be liable, regardless of the degree of care exercised, for all reasonably foreseeable injuries to a third party
+- regardless of the degree of care exercised
+- was not intended by the user
+- shall not constitute a defense or create a presumption against liability
+- shall cease to have effect on the date that is 10 years after the date of enactment of this Act, unless reauthorized by Act of Congress

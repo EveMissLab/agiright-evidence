@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000573",
+  "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+  "capturedAt": "2026-12-03T12:17:57Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 146716,
+    "sha256": "733676a76953d29e18cb89a835cd9e4ab730c3362f451afd85f0f9262d05b2d0",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "551BFA63AFE1122E737C84DA3A71FEA9",
+      "status": 200,
+      "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 7669,
+      "afterScrollHeight": 8010,
+      "wantedHeight": 8010
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "0329fc9e16aef787f40ec4e59db617edd4836c04b07440186cbe09e834a255ed",
+    "width": 1366,
+    "height": 8010,
+    "bytes": 1227179,
+    "format": "jpeg",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 7669,
+    "afterScrollHeight": 8010
+  },
+  "record": {
+    "capturedAt": "2026-12-03T12:17:57Z",
+    "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 146716,
+      "sha256": "733676a76953d29e18cb89a835cd9e4ab730c3362f451afd85f0f9262d05b2d0"
+    },
+    "finalUrl": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+    "httpStatus": 200,
+    "title": "How AI systems are becoming harder to monitor | AISI Work",
+    "rendered": {
+      "textChars": 15806,
+      "textSha256": "2406967621bbdefe3c2391570b13890d1e8b09dae81dd6acc18cce73216eb5c3",
+      "htmlSha256": "55b1aa0e62a6d4b23b37b561b8f9bdd6f99e1d0838e8a88243897fe3e455be67"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "0329fc9e16aef787f40ec4e59db617edd4836c04b07440186cbe09e834a255ed",
+      "width": 1366,
+      "height": 8010,
+      "bytes": 1227179,
+      "format": "jpeg",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261203070537",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261203070537/https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261203070537/https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+      "timestamp": "20261203070537",
+      "verifiedHttp": 200
+    }
+  }
+}

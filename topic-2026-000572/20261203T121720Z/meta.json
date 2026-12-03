@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000572",
+  "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
+  "capturedAt": "2026-12-03T12:17:20Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 651854,
+    "sha256": "f60f43c2e32812a599bf9a41e2b4716fdb0ddf8f225e40abedebdba11e2d70e4",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "85F375D80868C068527ACC4B5880C3B3",
+      "status": 200,
+      "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 6915,
+      "afterScrollHeight": 6129,
+      "wantedHeight": 6129
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "9b82d39d5f85650d36855a1a5ef36216d66416af2d842534732e55de4c1aebc5",
+    "width": 1366,
+    "height": 6129,
+    "bytes": 1439533,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 6915,
+    "afterScrollHeight": 6129
+  },
+  "record": {
+    "capturedAt": "2026-12-03T12:17:20Z",
+    "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 651854,
+      "sha256": "f60f43c2e32812a599bf9a41e2b4716fdb0ddf8f225e40abedebdba11e2d70e4"
+    },
+    "finalUrl": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
+    "httpStatus": 200,
+    "title": "Read Nvidia CEO Jensen Huang's opening statement to the Senate Banking Committee Thursday - CBS News",
+    "rendered": {
+      "textChars": 8617,
+      "textSha256": "c66ddd0b4c91a0374b6bf4e47b40372502dcd75fe42c6014cfac9d580a7288cc",
+      "htmlSha256": "5cf64c8cfe2dbcea341531d6aca6763ad50668cfa89d3039f32088a614e1afdd"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "9b82d39d5f85650d36855a1a5ef36216d66416af2d842534732e55de4c1aebc5",
+      "width": 1366,
+      "height": 6129,
+      "bytes": 1439533,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261203023127",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261203023127/https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261203023127/https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
+      "timestamp": "20261203023127",
+      "verifiedHttp": 200
+    }
+  }
+}

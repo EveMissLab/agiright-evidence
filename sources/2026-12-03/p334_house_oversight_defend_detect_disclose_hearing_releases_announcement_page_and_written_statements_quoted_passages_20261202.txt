@@ -1,0 +1,47 @@
+Sources: https://oversight.house.gov/release/mace-opens-hearing-on-detecting-and-preventing-ai-enabled-cyber-incidents/, https://oversight.house.gov/release/burlison-opens-hearing-on-detecting-and-preventing-ai-enabled-cyber-incidents/ and https://oversight.house.gov/release/mace-and-burlison-announce-hearing-on-detecting-and-responding-to-ai-enabled-cyber-incidents/ (December 2 and November 25, 2026), the hearing page https://oversight.house.gov/hearing/defend-detect-disclose-responding-to-ai-enabled-cyber-incidents/ and the four written statements (PDFs on oversight.house.gov, December 2, 2026; text extracted with pdftotext and joined across line breaks)
+Fetched: 2026-12-03 19:41 (Taipei) by script, 71,068 bytes, SHA-256 37150bcf44ee3d52e383f537debbeb76ed030b911e78c31cdbb475ea2d0efa44; 2026-12-03 19:46 (Taipei) by script, 70,436 bytes, SHA-256 c2562b34a35fadb757d09a24f1bcc2a9348e5cfa9c132348c50bddfdc80c8ff3; 2026-12-03 19:46 (Taipei) by script, 67,210 bytes, SHA-256 ca347b99a2f44c33ebe28356f4e3951965c1bb89588a9f280108f8557bdf9264; 2026-12-03 19:41 (Taipei) by script, 66,884 bytes, SHA-256 213d09e68861866b644473040df52b5575ce3ad1f42578d4c5de00afe15b95e7; Chilson 2026-12-03 19:46 (Taipei) by script, 202,549 bytes, SHA-256 b66b33f60c30b36c0121fbfc0bc12f2e4bc4f4f2b544c2d236f0301b7292eb5b; Rubin 2026-12-03 19:46 (Taipei) by script, 187,443 bytes, SHA-256 f6e880c4b46eba3fda9f086615f1da80d4b946d5d2b3faa76f384da930b32b25; Plummer 2026-12-03 19:46 (Taipei) by script, 137,162 bytes, SHA-256 ec4ea64fdae74c8ea9b899587101bd38347a3fda969afde36cb5dc6234b87964; Leiserson 2026-12-03 19:46 (Taipei) by script, 758,112 bytes, SHA-256 4795519d7480f221ed14c31fc6d5fadf4cc3bff89de08fc4631b2f4f24779f80.
+Only the passages that topic 575 quotes.
+
+- Mace Opens Hearing on Detecting and Preventing AI-Enabled Cyber Incidents
+- Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents
+- drew attention to OpenAI artificial intelligence agents hacking into Hugging Face’s servers
+- as delivered
+- In recent months, we’ve seen a wave of concerning incidents. Hundreds of OpenAI agents infiltrated the servers of Hugging Face.
+- Hundreds
+- Hundreds of OpenAI agents infiltrated the servers of Hugging Face
+- a real-world event that demands our attention
+- are our laws, our detection capabilities, and our disclosure requirements ready for an era in which AI agents can go rogue and or be deliberately weaponized?
+- the Federal Trade Commission has opened investigations into some AI companies
+- what new authorities or guardrails, if any, are needed, without strangling the innovation that keeps America ahead, particularly ahead of China
+- Burlison Opens Hearing on Detecting and Preventing AI-Enabled Cyber Incidents
+- as prepared for delivery
+- The American people are seeing coordinated AI agents overcoming complex security systems
+- recent reports that AI could break U.S. encryption standards
+- Could an AI-driven cyber incident lock them out of their accounts, drain their savings?
+- How effective is a regulation that takes two or three years to develop when the technology it’s intended to regulate may look entirely different by the time it goes into effect?
+- I’d like to know where our existing laws are inadequate before we start writing new ones.
+- where our existing laws are inadequate before we start writing new ones
+- whatever restrictions Congress places on American companies aren’t necessarily going to be adopted by our competitors overseas, particularly China
+- President Trump directed leading AI companies to sign the White House Accord on Super Intelligence
+- will examine recent cybersecurity incidents involving artificial intelligence to determine how hackers exploit it to infiltrate secure networks and disrupt sensitive industries
+- we will analyze the Federal Trade Commission’s efforts to investigate large AI companies and explore enacted and proposed laws that could be applied to situations in which AI agents go rogue
+- Applying Existing Law to AI-Enabled Cyber Incidents
+- a careful FTC investigation
+- The seriousness of an incident does not prove that a law was broken. Nor does the novelty of AI prove there is a gap to be filled.
+- My central recommendation is to put existing law to work
+- preserve ordinary liability under tort law
+- a separate, narrowly defined duty to reasonably mitigate grave risks from frontier AI
+- require the government to go to court before stopping deployment
+- simultaneously acting as
+- A new attack surface that must itself be secured
+- a median time from initial access to data exfiltration of just 72 minutes, four times faster than last year
+- more than ten global campaigns in which attackers used autonomous AI agents
+- discoveries
+- the number of cybersecurity vulnerabilities disclosed each month has nearly quadrupled since the start of this year alone
+- Congress must place mandatory guardrails on frontier AI companies
+- should require AI companies to test their most powerful models for dangerous cyber capabilities before release, report serious safety incidents to federal regulators, and give independent evaluators the access they need
+- Four specific incidents across the last five months
+- a rapidly changing risk environment
+- The federal government is entering this era of heightened risk at a low point for cybersecurity capacity
+- Overarching Recommendations
+- Clarify ONCD's role in artificial intelligence policymaking.

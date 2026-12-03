@@ -1,0 +1,41 @@
+Sources: https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee and https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-following-transcribed-interview-with-nvidia-general-counsel-tim-teter/ (both December 2, 2026), and the majority's press-release list (https://foreignaffairs.house.gov/news/press-releases)
+Fetched: 2026-12-03 19:41 (Taipei) by script, 52,437 bytes, SHA-256 d34cd1f75baf59b6198071818f02ee0601fb08a866f980ab05ad61e3ae516e33; 2026-12-03 19:41 (Taipei) by script, 134,760 bytes, SHA-256 bdb7d03fea9bf525b0b9d002821c2ba8380d247895b2eafc8de71602ee40a723; 2026-12-03 19:41 (Taipei) by script, 65,590 bytes, SHA-256 d0c1d161a57450c4930c520b2bfb68e85064d87df99c08d07515106cca3bb2bb.
+Only the passages that topic 571 and the note on topic 516 quotes.
+
+- Top Five Takeaways
+- Top Five Takeaways From NVIDIA General Counsel Tim Teter’s Transcribed Interview With the House Foreign Affairs Committee
+- December 2, 2026
+- admitted that he has questions over Mr. Huang’s motives on Megaspeed
+- must consider the possibility
+- personal feelings
+- believes Jensen Huang withheld from him
+- Chinese Military Companies Helped Write U.S. National Security Conditions for H200 Sales to China
+- including Alibaba and ByteDance and perhaps Tencent and Baidu
+- a U.S. government interagency call
+- confirmed Chinese companies requested that NVIDIA use reported Chinese front companies Maginfra and New Matrix as facilitators for sales of H200s to China
+- Teter questioned whether preventing diversion within China mattered
+- a Megaspeed lawyer
+- find out what’s going on
+- probably
+- strange issue
+- highly unusual
+- ongoing investigation
+- may not have communicated the sales block to NVIDIA’s original equipment manufacturers
+- did not get the job
+- Meeks Issues Statement Following Transcribed Interview with NVIDIA General Counsel Tim Teter
+- Dec 2, 2026
+- NVIDIA’s top lawyer told us today that the president personally negotiated with Jensen Huang over a government cut of H200 chip sales to China
+- warned the company there was no legal or constitutional way to simply hand over company profits to the U.S. government
+- the administration then concocted a workaround to collect a 25% tariff on H200 chip exports
+- I believe this shows this administration has put our national security up for sale.
+- was not aware of NVIDIA conducting post-shipment verification on any of the H200s shipped to China so far
+- no confirmation that those chips were not diverted to Chinese entities
+- even though concerns about diversion have been raised, including through a hotline inside the company
+- subsequently contacted Commerce Department Under Secretary Jeffrey Kessler about her
+- about her
+- the White House told Mr. Teter to be ‘thoughtful’ in his testimony
+- thoughtful
+- I believe that was an effort to influence it
+- including in the 120th Congress
+- We must hear from NVIDIA’s board, executive and compliance teams, and from administration officials who negotiated and approved these sales, including Secretary Lutnick and Under Secretary Kessler.
+- closed-door, transcribed interview

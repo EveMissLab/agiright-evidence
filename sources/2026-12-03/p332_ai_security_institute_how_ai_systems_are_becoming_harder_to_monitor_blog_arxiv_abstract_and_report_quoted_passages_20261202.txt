@@ -1,0 +1,56 @@
+Sources: https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor (December 2, 2026), https://arxiv.org/abs/2612.03862 (abstract page) and the report Evidence and Trends in AI Monitorability (https://arxiv.org/pdf/2612.03862, version 1 of 2 Dec 2026; text extracted with pdftotext and joined across line breaks)
+Fetched: blog post 2026-12-03 19:41 (Taipei) by script, 146,716 bytes, SHA-256 733676a76953d29e18cb89a835cd9e4ab730c3362f451afd85f0f9262d05b2d0; 2026-12-03 19:41 (Taipei) by script, 41,071 bytes, SHA-256 0a77e1f6d2dd641bf4b15de65b5626fdcb62dac053604c3832960abdb41887fe; the report PDF 2026-12-03 19:42 (Taipei) by script, 4,178,545 bytes, SHA-256 3ac0601da41387ffb96ac9fa20364e7272fceaced06f3b20c4c915dcc2d1ed36.
+Only the passages that topic 573 quotes.
+
+- How AI systems are becoming harder to monitor
+- Model Transparency
+- Our pre-deployment testing indicates that several of the properties that make AI systems monitorable are weakening.
+- indicates that several of the properties that make AI systems monitorable are weakening
+- frontier
+- Monitorability
+- the extent to which a particular AI system can be caught by monitors
+- Loss of Oversight: How AI Systems May Become Harder to Audit, Monitor, and Investigate
+- many of these properties are weakening, some faster than we anticipated
+- Solve complex problems without visible reasoning
+- Control what appears in their reasoning
+- Evade a monitor which reviews their actions
+- when instructed to do so
+- without being flagged by a monitor
+- The scale of mathematics time horizons is approximate
+- prompts for controlling reasoning vary across model families
+- we use simulated environments when testing sandbox escapes
+- a strong competition-level school student around 40 minutes
+- compared to, at most, 6 minutes for any model beforehand
+- at most, 6 minutes
+- a sharp jump starting with GPT-6 Astra, and again with DERWENT
+- much more successfully
+- although they often fail to maintain it for extended lengths
+- This does not mean models are frequently hiding their reasoning in practice.
+- often uses abbreviated, non-standard wording and drops the spaces between words
+- likely a side effect of extended training rather than deliberate concealment
+- did so in 45% of attempts on the least secure sandboxes, compared with under 15% for earlier models
+- 45% of attempts
+- under 15%
+- were almost always caught
+- a substantial decrease in reasoning monitorability
+- though monitoring actions and reasoning together still seems effective on difficult tasks
+- in 96% of cases
+- though it appears that reasoning remained transparent in these cases, and METR did not find evidence of successful reasoning tampering
+- Monitoring still remains highly useful
+- The range of behaviours we can be confident monitors will catch appears to be shrinking
+- is also becoming harder to evaluate
+- We cannot infer overall levels of risk from these evaluations
+- We see no sign yet of these trends reversing on their own
+- the development of technical best practices for monitorability
+- systematic issues with the results are still possible
+- may differ from the released model’s
+- Evidence and Trends in AI Monitorability
+- increasingly able to evade action-only monitors when instructed to do so
+- Mythos 5.2 represents a large jump in these capabilities
+- We do not present our own direct measurements of the ability to evade CoT monitors
+- due to refusals from Mythos 5.2, which almost always refuses to evade a reasoning monitor, despite iteration on prompting
+- the testing exercises in this report were all conducted non-agentically (in that no model-generated code or commands were executed)
+- primarily affects Section 4
+- A stronger monitor catches most of the escapes
+- The share of undetected escapes falls from 45% to 9%
+- is not a measure of Mythos 5.2 adapting to the stronger monitor

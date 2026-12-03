@@ -1,0 +1,38 @@
+Sources: https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/ (updated December 2, 2026, 10:41 PM EST) and https://www.cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing/ (the House statement as CBS reproduces it, updated December 1, 2026)
+Fetched: 2026-12-03 19:41 (Taipei) by script, 651,854 bytes, SHA-256 f60f43c2e32812a599bf9a41e2b4716fdb0ddf8f225e40abedebdba11e2d70e4; 2026-12-03 19:44 (Taipei) by script, 645,687 bytes, SHA-256 2a06eafc2a89698304eba8de5fdf7e319121cd5c6340ce551547afe0b7738758.
+Only the passages that topic 572 and the note on topic 566 quotes.
+
+- Read Nvidia CEO Jensen Huang's opening statement to the Senate Banking Committee Thursday
+- planning to tell senators Thursday that the firm didn't knowingly sell advanced AI chips to any companies that diverted them to China, including Singapore-based Megaspeed
+- didn't knowingly sell
+- will sit for a public hearing at 10 a.m. Thursday
+- is similar to his testimony to a pair of House committees two days earlier
+- unlike in Tuesday's prepared remarks, Huang is expected to preview further action on Megaspeed
+- I want to get to the bottom of this
+- I want to get to the bottom of this.
+- willful blindness
+- stands out to me that he adjusted his opening statement.
+- Chairman Scott and Ranking Member Warren
+- America must win the global AI competition
+- more of them than any other country
+- Whatever the policy outcome, the U.S. government sets policy, and NVIDIA's responsibility is to comply fully
+- America's national security comes first
+- created the new roles of Chief Compliance Officer and Vice President of Global Intelligence
+- has established a new National Security and Export Control Oversight Committee
+- new technology called Fleet Intelligence to help detect and prevent chip smuggling
+- no company alone can stop smuggling
+- It is my belief that NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China.
+- I did not believe Megaspeed was diverting chips to China
+- Like all of you, I have seen recent media reports raising additional questions about Megaspeed and possible diversion. I want to get to the bottom of this. NVIDIA will continue to investigate and cooperate with any government inquiries regarding Megaspeed. NVIDIA has teams of people looking at this issue.
+- I never provided sensitive or confidential information to her
+- During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received a defensive intelligence briefing about her from the U.S. government.
+- I made serious mistakes in my personal life
+- I am elevating our Chief Security Officer to report directly to me.
+- it is my firm belief that we comply with all U.S. national security and export control laws. Our obligation to comply is unconditional.
+- Our obligation to comply is unconditional.
+- NVIDIA has complied with all applicable export control and national security laws
+- Megaspeed did not divert chips to China, to the best of my knowledge
+- did not divert chips to China, to the best of my knowledge
+- I do not believe
+- I do not believe that I ever provided sensitive or confidential information about NVIDIA or anything else to Alice Huang
+- about NVIDIA or anything else

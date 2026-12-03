@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000574",
+  "url": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319",
+  "capturedAt": "2026-12-03T12:18:22Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 39603,
+    "sha256": "95955a1f8b7e8ff45512fbec379c41f8b45f293af6ddf82f99e672adfb463060",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "8EEBF3CC370A2F84B4B9305EA3135C8A",
+      "status": 200,
+      "url": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 4527,
+      "afterScrollHeight": 4527,
+      "wantedHeight": 4527
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "8489299ef5b16d3de8cb52393ba9deb13b474242f255f8f93da7b62d0ebd1832",
+    "width": 1366,
+    "height": 4527,
+    "bytes": 807404,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 4527,
+    "afterScrollHeight": 4527
+  },
+  "record": {
+    "capturedAt": "2026-12-03T12:18:22Z",
+    "url": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 39603,
+      "sha256": "95955a1f8b7e8ff45512fbec379c41f8b45f293af6ddf82f99e672adfb463060"
+    },
+    "finalUrl": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319",
+    "httpStatus": 200,
+    "title": "Reps. Sara Jacobs, Celeste Maloy, Don Beyer Release Discussion Draft Text of Bold, Bipartisan AI Safety Legislation | U.S. Representative Don Beyer",
+    "rendered": {
+      "textChars": 11485,
+      "textSha256": "6342340177860adafd86fa5eae633ed8c9d7d03bcbf0a38b76a7e7a8a0636220",
+      "htmlSha256": "38ce7fff63ef291a40a3d031792c65c390c0ce419ce03cbfed6f16ec4c2d792b"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "8489299ef5b16d3de8cb52393ba9deb13b474242f255f8f93da7b62d0ebd1832",
+      "width": 1366,
+      "height": 4527,
+      "bytes": 807404,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261203004307",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261203004307/https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261203004307/https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9319",
+      "timestamp": "20261203004307",
+      "verifiedHttp": 200
+    }
+  }
+}
