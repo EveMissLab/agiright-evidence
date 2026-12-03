@@ -1,0 +1,55 @@
+Sources: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf ; https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation ;
+https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor ; https://arxiv.org/html/2612.03862v1 ; https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities ;
+https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf ; https://www.anthropic.com/news/joint-statement-post-quantum-cryptography ; https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/
+Quoted passages only, fetched on 2026-12-03 (UTC) for Episode 121.
+
+[SAFE AI Act discussion draft, section 105(f)(1): the fund and the fees]
+The Director shall by rule prescribe a schedule of fees to be paid into the Fund by covered developers for examinations by verifiers and for qualification examinations, set at a level sufficient to compensate those organizations and to recover the cost of administering the Fund
+
+[section 105(f)(2): payment only through the Fund]
+No covered developer may provide, and no verification organization or authorized applicant may accept from a covered developer it examines, any compensation or other thing of value other than payment through the Fund
+
+[section 105(f)(3): no conditioning on results]
+No payment to, or assignment of, a verification organization may be conditioned on the results of an examination.
+
+[section 105(e)(2): the Director assigns the verifier]
+In assigning a verifier, the Director shall select, from among those meeting paragraph (1), the verifier best qualified to examine the covered developer in that domain
+
+[section 402(c)(2): the transition period and the single extension]
+The Director may extend that period once, with respect to a specified covered risk domain, by not more than 12 months, upon a published finding that no verification organization is accredited in that domain and that the capacity of CAISI is insufficient to conduct 2 independent full examinations of each covered developer in that domain.
+
+[section 804]
+In an action under this title, compliance with any requirement of this Act, a rule or order issued under this Act, a framework, or the minimum Federal safety requirements shall not constitute a defense or create a presumption against liability.
+
+[release from Representative Jacobs's office: a line of the outline]
+Developers do not pay evaluators directly
+
+[AI Security Institute blog post: the 45% figure and the refusal share]
+Mythos 5.2 7 did so in 45% of attempts on the least secure sandboxes, compared with under 15% for earlier models, excluding attempts the model refused (64% of Mythos 5.2’s episodes)
+
+[AI Security Institute report (arXiv web version): the rescoring]
+The share of undetected escapes falls from 45% to 9% on sandboxes of difficulty 1–2 (68 to 13 of 150 episodes) and from 17% to zero on difficulty 3–5 (31 to 0 of 180).
+
+[report: what the rescoring is not]
+so this is not a measure of Mythos 5.2 adapting to the stronger monitor
+
+[government statement on the CISA page: the assessment and the consultation]
+Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography.
+
+[government statement on the CISA page: the executive order]
+In June, President Trump signed Executive Order 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”) to accelerate the nation's transition to a post-quantum cryptography readiness posture.
+
+[same statement as a PDF on the White House site: the term SI]
+Recent advancements in Super Intelligence (SI) are ushering in the most significant and rapid technological transformation since the Industrial Revolution.
+
+[same statement as a PDF: the assessment and the consultation]
+Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography.
+
+[Anthropic's page for the eight companies' statement]
+We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.
+
+[CBS News Senate page, copy saved earlier on 2026-12-03: the update stamp]
+Updated on: December 2, 2026 / 10:41 PM EST
+
+[CBS News Senate page, fetched again 22:08 Taipei time on 2026-12-03: the update stamp]
+Updated on: December 3, 2026 / 8:44 AM EST
