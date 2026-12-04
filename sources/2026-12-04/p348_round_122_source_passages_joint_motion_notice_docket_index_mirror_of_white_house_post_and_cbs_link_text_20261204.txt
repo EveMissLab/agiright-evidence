@@ -1,0 +1,67 @@
+Sources: https://cases.stretto.com/public/x936/14939/PLEADINGS/1493912032680000000055.pdf (Docket No. 298) ; https://cases.stretto.com/public/x936/14939/PLEADINGS/1493912032680000000076.pdf (Docket No. 304) ;
+https://www.courtlistener.com/docket/74951888/character-technologies-inc/?page=4 ; https://www.teapawt.org/RapidResponse47/status/2128666188636942365 ;
+https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/ ; https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/
+Quoted passages only, fetched on 2026-12-04 (22:39 to 22:40 Taipei time) for Episode 122 and the dated notes on topics 581 and 551.
+
+[Joint motion, Docket No. 298: what it asks]
+or to a later date that is convenient for the Court.
+
+[Joint motion, Docket No. 298: the number of days, first mention]
+They ask for 7 days, which does not prejudice the sale closings.
+
+[Joint motion, Docket No. 298: the number of days, second mention]
+A continuance of 12 days is a modest price for that opportunity.
+
+[Joint motion, Docket No. 298: the closing date]
+Disney's outside date for closing a sale is December 17, 2026, and December 14, 2026, is before that date.
+
+[Joint motion, Docket No. 298: who supports and who opposes]
+Counsel for Disney answered the email and opposes the relief in this motion. The UCC supports this motion, and counsel for Smirks and Pangs has not responded.
+
+[Joint motion, Docket No. 298: the new expert]
+The email only included the name of the witness, that the debtor "may" call him at the hearing, and a request that he appear remotely.
+
+[Joint motion, Docket No. 298: the proposed order's spelling of the judge's name]
+BRENDON L. SHANNON
+
+[Notice of Rescheduled Zoom Hearing, Docket No. 304: the new time]
+has been rescheduled to December 4, 2026 at 10:30 a.m. (ET), via Zoom.
+
+[Notice, Docket No. 304: what the Court will also hear]
+the Court will also hear the Joint Motion of the Coalition of States and the Consumer Privacy Ombudsman for Entry of an Order Continuing the Sale Hearing [Docket No. 298] at the Hearing.
+
+[CourtListener docket index, page 4: entry 298]
+Joint Motion to Extend or Continue the December 7-8 Sale Hearing
+
+[docket index: entry 299]
+Joint Motion to Shorten Hearing on Joint Motion to Continue Sale Hearing
+
+[docket index: entry 303]
+Letter from Court to Counsel Regarding Adjournment of Hearing Scheduled for December 3, 2026.
+
+[docket index: entry 304]
+Notice of Hearing //Notice of Rescheduled Zoom Hearing
+
+[docket index: entry 313]
+Objection to the Joint Motion of the Coalition of States and the Consumer Privacy Ombudsman for Entry of an Order Continuing the Sale Hearing
+
+[public mirror of the White House post: its time]
+Dec 4, 2026 · 1:42 AM UTC
+
+[public mirror: the post's heading]
+SI FORCE MEETING
+
+[CBS page on the subpoena vote, copy saved 2026-12-04 morning: link text]
+5 major takeaways from Jensen Huang's Senate testimony today
+
+[same copy: a link text that is gone in the new copy]
+Huang's testimony contrasts with past remarks on China and chips
+
+[CBS page on the subpoena vote, fetched again 22:39-22:40 Taipei time on 2026-12-04: link text]
+5 major takeaways from Jensen Huang's Senate testimony
+
+[same new copy: a link text that was not in the earlier copy]
+Would filling space with orbital data centers ruin the night sky?
+
+[CBS page with Huang's Senate statement, fetched again: the link text that replaced the earlier one]
+5 key takeaways from Nvidia CEO Jensen Huang's Senate testimony
