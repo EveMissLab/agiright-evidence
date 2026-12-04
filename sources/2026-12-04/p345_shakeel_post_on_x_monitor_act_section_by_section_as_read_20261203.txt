@@ -1,0 +1,11 @@
+Source: a post by Shakeel (@ShakeelHashim) on X (December 3, 2026, 10:40 PM Taipei time), read in the connected Chrome on 2026-12-04 (Taipei). The short post as read. Reported by topic 580.
+
+Shakeel (@ShakeelHashim), post of 2026-12-03 10:40 PM Taipei time, read in a connected browser on December 4, 2026.
+
+More AI bills! @SenAdamSchiff is out with a section by section summary of the MONITOR Act.
+
+- Creates a licensing regime for frontier AI models (including models already on the market)
+
+- Tells Commerce to set federal safety + security standards, which companies must meet
+
+- Relies on Commerce-assigned/licensed IVOs assessing models (as opposed to SAFE, which has CAISI do the evals directly). Must be continously embedded with employee-like access.

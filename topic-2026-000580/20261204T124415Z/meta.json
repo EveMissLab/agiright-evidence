@@ -1,0 +1,84 @@
+{
+  "id": "topic-2026-000580",
+  "url": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/",
+  "capturedAt": "2026-12-04T12:44:15Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 403,
+    "contentType": "text/html",
+    "bytes": 600,
+    "sha256": "05b256d50b457fb9af4b01335d27a3beaec9e532b9a23ee11ebd3b882a3a4904",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "DE14BE00D7F906CD6BFF584B83ED3557",
+      "status": 403,
+      "url": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "972dfb92532fb5560af03f74ab89fc5056a18d12b8743308ef45a1f8a6afe52c",
+    "width": 1366,
+    "height": 900,
+    "bytes": 19356,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-04T12:44:15Z",
+    "url": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/",
+    "raw": {
+      "status": 403,
+      "contentType": "text/html",
+      "bytes": 600,
+      "sha256": "05b256d50b457fb9af4b01335d27a3beaec9e532b9a23ee11ebd3b882a3a4904"
+    },
+    "finalUrl": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/",
+    "httpStatus": 403,
+    "title": "Access Denied",
+    "rendered": {
+      "textChars": 330,
+      "textSha256": "4889496a7a2c6f46364d532d5337d6e82fa1d83de0c40b951f72ff500690172c",
+      "htmlSha256": "8ee02876eab92c3c4f1f391f068317f944be5d54dbb0b2e56625791729a83d22"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "972dfb92532fb5560af03f74ab89fc5056a18d12b8743308ef45a1f8a6afe52c",
+      "width": 1366,
+      "height": 900,
+      "bytes": 19356,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261204124425/https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/",
+      "timestamp": "20261204124425",
+      "verifiedHttp": 200
+    }
+  }
+}

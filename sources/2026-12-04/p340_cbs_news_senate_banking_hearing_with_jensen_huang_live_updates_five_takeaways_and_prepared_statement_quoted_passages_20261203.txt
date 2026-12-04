@@ -1,0 +1,48 @@
+Sources: https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/ (live-updates page, last update stamped 2:40 PM EST, December 3, 2026), https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/ ("5 key takeaways from Nvidia CEO Jensen Huang's Senate testimony", updated 7:19 AM EST, December 4, 2026) and https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/ (the prepared statement as CBS reproduces it)
+Fetched: 2026-12-04 20:30 (Taipei) by script, 1,006,833 bytes, SHA-256 0e1eb5fee897a77dc52def0271287d4fc783dc9a4b6cfac338c4d3a1a9b0e80b; 2026-12-04 20:30 (Taipei) by script, 654,010 bytes, SHA-256 01060db61d84fe1db438158740b4f4c372aa798eb9a0e9d6591c5fd03f0aba45; 2026-12-04 20:29 (Taipei) by script, 652,133 bytes, SHA-256 ee79dab952f3b19629a284743980f106706367f002ebf43bbbd9227cd33b8230.
+Only the passages that topic 577 and the notes on topics 539 and 572 quotes.
+
+- diverted
+- great confidence
+- nearly four-hour
+- nearly four-hour hearing
+- Over the last 24 hours, or roughly that, we had Mr. Lutnick indicate that he wasn't going to come to the hearing
+- The fact of the matter is that cost him two more holds for Commerce positions.
+- Mr. Lutnick needs to show this body some respect
+- See you on the 17th means I will be at the public hearing on the 17th. I WILL see you then!
+- Not that I recall
+- There are investigations that we are part of, that we are supporting, and that we are doing ourselves as it relates to smuggling
+- which we don't disagree with
+- would
+- My attorneys gave me that advice, ma'am
+- got no deal to get my job back
+- no sell
+- no ship
+- We got the impression they did not want us to look at some of the boxes for whatever reason. So when Tim Teter learned about that, he put them on the no-ship list,
+- And I learned about that later.
+- no evidence that the concerns were substantiated
+- there are still leakages in this network
+- The leakages did not happen from Nvidia shipping our chips that were diverted to China
+- It's somewhere down the road from our customers' customers' customer.
+- I made statements that were truthful
+- I do not believe MegaSpeed diverted chips to China
+- I do not believe MegaSpeed diverted chips to China. However, all the recent media reports and the affiliated companies — we want to get to the bottom of it ourselves,
+- complicated and vast
+- Regretfully, I do believe that computers are being smuggled with our chips in it
+- sources of leakages
+- was initially supposed to testify publicly before the Banking Committee next week, but he then shifted to a closed-door transcribed interview set for Dec. 17
+- You guys want a public hearing? I have nothing to hide. See you on the 17th! LFG!!!
+- I'd like to eliminate the speculation among the press as to whether or not he will show up
+- I'll take him at his word
+- I take him at his word, and I do not know that it's necessary
+- I fell short of the standards expected of everyone at Nvidia
+- I take full responsibility for these mistakes, and I am deeply sorry
+- You can be part of the clean-up crew or the cover-up crew.
+- 5 key takeaways from Nvidia CEO Jensen Huang's Senate testimony
+- Over the course of the day, Jensen made clear Nvidia's compliance with export control laws and its new measures to further strengthen our national security safeguards
+- Huang admits Nvidia's chips were smuggled into China
+- computers are being smuggled [into China] with our chips in it
+- appeared to contradict himself, saying he did not believe Megaspeed diverted chips to China, even as he acknowledged the data center company may have been smuggling chips to China in 2025
+- if he does not voluntarily appear
+- committed to
+- I did not believe Megaspeed was diverting chips to China

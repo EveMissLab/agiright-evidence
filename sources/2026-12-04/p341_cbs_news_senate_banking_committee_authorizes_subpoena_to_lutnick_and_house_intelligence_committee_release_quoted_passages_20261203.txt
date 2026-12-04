@@ -1,0 +1,13 @@
+Sources: https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/ (by Caitlin Yilek, updated December 3, 2026) and the House Intelligence Committee's release of December 2, 2026 (https://intelligence.house.gov/2026/12/02/crawford-requests-nvidias-jensen-huang-appear-for-classified-hearing-before-house-intel-committee/)
+Fetched: 2026-12-04 20:28 (Taipei) by script, 636,409 bytes, SHA-256 da7c5799b8107b6620afa0b5fe6d52c38effcbaec612185e3ba6b2249cd39f56; 2026-12-04 20:31 (Taipei) by script, 64,973 bytes, SHA-256 8c90b9db7b12699d552ca743236d07b83f018a6811682ad14525a938d96320d4.
+Only the passages that topic 578 and the note on topic 496 quotes.
+
+- Senate Banking Committee authorizes subpoena to Commerce Secretary Howard Lutnick
+- voted to subpoena Commerce Secretary Howard Lutnick , if he does not voluntarily appear for questioning later this month
+- if he does not voluntarily appear for questioning later this month
+- Lutnick is expected to appear before the committee on Dec. 17 to answer questions about Nvidia.
+- The subpoena was authored by Democratic Sen. Ruben Gallego of Arizona.
+- The motion was approved by a voice vote after the committee finished questioning Nvidia CEO Jensen Huang
+- whose department is charged with enforcing export controls on advanced semiconductor chips, has been accused of failing to prevent China from obtaining Nvidia's most advanced chips.
+- Crawford Requests NVIDIA’s Jensen Huang Appear for Classified Hearing Before House Intel Committee
+- in a classified setting before the Committee on December 9, 2026

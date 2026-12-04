@@ -1,0 +1,28 @@
+Source: https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/ (December 3, 2026), read in the connected Chrome on 2026-12-04 (Taipei); a script's fetch answered HTTP 403
+The two PDFs the release links to were not read; their addresses are listed at the end.
+Only the passages that topic 580 quotes.
+
+- NEWS: Sen. Schiff Introduces Major AI Safety Package to Place Guardrails on Frontier Development
+- would set national safety standards for companies building the most powerful AI systems, place independent, government-assigned monitors inside their labs, ensure rigorous oversight of how AI is used within those labs to accelerate research, and require federal government approval when the most advanced systems are released to the public.
+- rogue AI agents
+- Americans deserve a commonsense and enforceable federal framework
+- not voluntary commitments from an industry under increasing pressure to increase profits
+- the conditions under which companies will pause development, internal use, or deployment
+- Embed licensed, independent monitors inside frontier AI companies with continuous access to internal systems
+- inside frontier AI companies with continuous access to internal systems
+- through a federal fund paid for by industry
+- a federal fund paid for by industry
+- a required cooling off period
+- limited to severe risks
+- Director-level approval
+- Director-level approval with firm decision deadlines and right to expedited review in federal court
+- within 24 to 72 hours
+- civil penalties of up to $1 million per violation per day
+- to halt training or recall a deployed model
+- expire after 90 days unless renewed
+- EMBARGOED-Monitor-Act-Section-by-Section.pdf
+- MONITOR-Act_Text.pdf
+
+Links on the release page (addresses only):
+https://www.schiff.senate.gov/wp-content/uploads/2026/12/EMBARGOED-Monitor-Act-Section-by-Section.pdf
+https://www.schiff.senate.gov/wp-content/uploads/2026/12/MONITOR-Act_Text.pdf

@@ -1,0 +1,84 @@
+{
+  "id": "topic-2026-000581",
+  "url": "https://ppc.land/40-states-ask-court-to-push-character-ais-sale-hearing-back-a-week/",
+  "capturedAt": "2026-12-04T12:44:45Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 197667,
+    "sha256": "dcdd9cc23efd6030d83b7c030604b1697723410137b2f4ebd3bfbbd8223c6ae2",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "A7F2279B411BC21778E82148F5E468CA",
+      "status": 403,
+      "url": "https://ppc.land/40-states-ask-court-to-push-character-ais-sale-hearing-back-a-week/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "fe76c90d6704321dcbf973b5383701d7303cc04b09b71846377823b0b6e5dd00",
+    "width": 1366,
+    "height": 900,
+    "bytes": 28067,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-04T12:44:45Z",
+    "url": "https://ppc.land/40-states-ask-court-to-push-character-ais-sale-hearing-back-a-week/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 197667,
+      "sha256": "dcdd9cc23efd6030d83b7c030604b1697723410137b2f4ebd3bfbbd8223c6ae2"
+    },
+    "finalUrl": "https://ppc.land/40-states-ask-court-to-push-character-ais-sale-hearing-back-a-week/",
+    "httpStatus": 403,
+    "title": "Just a moment...",
+    "rendered": {
+      "textChars": 256,
+      "textSha256": "7008bc94f51146460817075967becc20d395c1e0492566347b27a79161f211a5",
+      "htmlSha256": "5a32d7cdfa3fab6973cc15a9240dde166acf7be25eff56f155fbb99aa24e1c6b"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "fe76c90d6704321dcbf973b5383701d7303cc04b09b71846377823b0b6e5dd00",
+      "width": 1366,
+      "height": 900,
+      "bytes": 28067,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261204124504/https://ppc.land/40-states-ask-court-to-push-character-ais-sale-hearing-back-a-week/",
+      "timestamp": "20261204124504",
+      "verifiedHttp": 200
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000577",
+  "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+  "capturedAt": "2026-12-04T12:42:07Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 1006833,
+    "sha256": "0e1eb5fee897a77dc52def0271287d4fc783dc9a4b6cfac338c4d3a1a9b0e80b",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.45",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "15670D9D9A6624D6D8073516B582E1E4",
+      "status": 200,
+      "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 46274,
+      "afterScrollHeight": 46274,
+      "wantedHeight": 12000
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "341a63a0fd6cf84b7824a71cf0a0ad371f826b118e57d2a273e0b5c3acf29573",
+    "width": 1366,
+    "height": 12000,
+    "bytes": 1426738,
+    "format": "jpeg",
+    "truncated": true,
+    "feedClipped": false,
+    "firstLoadHeight": 46274,
+    "afterScrollHeight": 46274
+  },
+  "record": {
+    "capturedAt": "2026-12-04T12:42:07Z",
+    "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 1006833,
+      "sha256": "0e1eb5fee897a77dc52def0271287d4fc783dc9a4b6cfac338c4d3a1a9b0e80b"
+    },
+    "finalUrl": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+    "httpStatus": 200,
+    "title": "Nvidia CEO Jensen Huang faces blistering questions on chip scandal from skeptical senators",
+    "rendered": {
+      "textChars": 51857,
+      "textSha256": "e0631732cb93c970a7cbbeffd544f8f2c8d54c9cc63d7a554587532cc7077d9a",
+      "htmlSha256": "8840a29c2898789c5e59bc2b2fad1cfb5e86a53f761ba85cad608ddc039d0862"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "341a63a0fd6cf84b7824a71cf0a0ad371f826b118e57d2a273e0b5c3acf29573",
+      "width": 1366,
+      "height": 12000,
+      "bytes": 1426738,
+      "format": "jpeg",
+      "truncated": true,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.45)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261203115119",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261203115119/https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261204124234/https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+      "timestamp": "20261204124234",
+      "verifiedHttp": 200
+    }
+  }
+}
