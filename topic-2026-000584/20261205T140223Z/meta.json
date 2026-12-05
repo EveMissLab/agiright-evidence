@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000584",
+  "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+  "capturedAt": "2026-12-05T14:02:23Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html",
+    "bytes": 43763,
+    "sha256": "452655cd27be72253b45b8f000494a831216252e7321d926ad37cfd068e0d5da",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "E0D43B8AAFDE3DBE22A7FBDF628BF69F",
+      "status": 403,
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 1286,
+      "afterScrollHeight": 1286,
+      "wantedHeight": 1286
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "b232836a533e40a6df33134069e01e8a1f18f355851f44c4a10d40b6bda892fc",
+    "width": 1366,
+    "height": 1286,
+    "bytes": 96423,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 1286,
+    "afterScrollHeight": 1286
+  },
+  "record": {
+    "capturedAt": "2026-12-05T14:02:23Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 43763,
+      "sha256": "452655cd27be72253b45b8f000494a831216252e7321d926ad37cfd068e0d5da"
+    },
+    "finalUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+    "httpStatus": 403,
+    "title": "SEC.gov | Your Request Originates from an Undeclared Automated Tool",
+    "rendered": {
+      "textChars": 2932,
+      "textSha256": "1017c4b686ee43eb9886a9acd9df1b27cd15ddebe691348fe57bebcb59823c9d",
+      "htmlSha256": "d999315beebb4ef9fb2b8b38cfea1611d6aa0e9952d12e8468bb1b6c95492df0"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "b232836a533e40a6df33134069e01e8a1f18f355851f44c4a10d40b6bda892fc",
+      "width": 1366,
+      "height": 1286,
+      "bytes": 96423,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261204231059",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261204231059/https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261205131128/https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "timestamp": "20261205131128",
+      "verifiedHttp": 200
+    }
+  }
+}

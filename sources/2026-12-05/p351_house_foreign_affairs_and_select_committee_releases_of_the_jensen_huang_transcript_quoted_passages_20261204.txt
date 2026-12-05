@@ -1,0 +1,26 @@
+Sources: https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview (the majority's release, December 4, 2026) and https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-jensen-huang-transcribed-interview (the Select Committee's release)
+Fetched: 2026-12-05 21:46 (Taipei) by script, 51,708 bytes, SHA-256 bb16dc976f1c2f1f487486a6d617c62bf9c1df4e8a23c95a7f68383cbe8d94a8; 2026-12-05 21:56 (Taipei) by script, 51,763 bytes, SHA-256 676a2e2278794e44163a6f8c14fc5c825356939b57accccd5fa201087c3e8301.
+Only the passages that topic 583 and the note on topic 567 quotes.
+
+- Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview
+- conducted under oath before the chairmen of both committees
+- the chairmen of both committees
+- You will see in the transcript that Mr. Huang had a willful blindness to his role in our national security, and we have serious concerns about his inability to recall basic facts as the CEO of NVIDIA
+- recall
+- Congress must act to pass export control legislation before the end of the year
+- selected highlighted excerpts
+- I do not recall
+- I don't know
+- After repeated follow-ups, Jensen Huang refuses to repeat previous denials of AI chip smuggling and finally stops admits there is evidence of AI chip smuggling
+- admits
+- evidence
+- claims to lack basic knowledge of Megaspeed
+- claims to not recall whether he actively holds a U.S. security clearance
+- p. 238, line 11 – line 25
+- does not know whether Nvidia is helping China train AI models on Blackwells
+- discussed Megaspeed with General Counsel Tim Teter but does not recall the details
+- routinely deletes his messages
+- Chairmen Moolenaar and Mast Release Complete Transcript of Jensen Huang Transcribed Interview
+- conducted under oath before the Chairmen and Ranking Members of both committees
+- would still sell chips to a company involved in a genocide, if it is legal to do so
+- admits there is a need to combat smuggling and have strong licensing rules for advanced chip sales

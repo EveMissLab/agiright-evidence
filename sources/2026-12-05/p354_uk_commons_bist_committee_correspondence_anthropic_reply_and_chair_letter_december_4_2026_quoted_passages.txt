@@ -1,0 +1,30 @@
+Sources: https://api.parliament.uk/committees/publications/56190 and https://api.parliament.uk/committees/publications/56191 (the committee's catalogue pages; HTTP 200), and the two letters they list, read in the connected Chrome's PDF viewer on 2026-12-05 (Taipei) and copied by hand: https://committees.parliament.uk/publications/56190/documents/316849/default/ (Anthropic's reply, 2 pages) and https://committees.parliament.uk/publications/56191/documents/316863/default/ (the chair's letter, 1 page); a script's fetch of both PDFs answered HTTP 403
+Catalogue pages fetched: 2026-12-05 21:46 (Taipei) by script, 5,477 bytes, SHA-256 f2a3532ff8a1fd0dc72d9de7d4def0af479a6f2f0d87ca9bdd4887ee21bd0b4d; 2026-12-05 21:46 (Taipei) by script, 5,539 bytes, SHA-256 7d742acb13a8667bca5b08a15fea103e133f3bda8e3e4f067670768d6aa34d57.
+Only the passages that topic 585 and the note on topic 555 quotes.
+
+- pace the frontier
+- further essay
+- We provided METR access to internal data and documents so that an independent organisation could assess the extent to which AI is accelerating our own research
+- is likely improving its models on well-specified tasks at “around twice the rate” seen from March 2024 to October 2025
+- We broadly agree with the report’s conclusions
+- These redactions removed confidential information, which is highly commercially sensitive, and which could accelerate other AI developers
+- we are not able to provide the Committee with the unredacted report
+- we are not able to provide the Committee with the unredacted report or with the omitted information
+- We accept that this makes it hard for others to verify METR’s work
+- This is a trade-off, and one that we continue to assess
+- METR’s findings are serious, and it is right that the Committee is examining these developments
+- publicly called in September for companies to “pace the frontier”
+- Earlier this week, Mr Amodei published a further essay outlining five principles for AI safety legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development
+- Anthropic has begun taking voluntary steps towards these principles
+- 4 December response to my request for a full and unredacted version of METR's Report on AI Research and Development Acceleration at Anthropic in October 2026
+- I write to request, on a confidential basis, a copy of the unredacted report.
+- the redacted material contains commercially sensitive information which, if disclosed publicly, could accelerate the work of other AI developers
+- I understand the commercial considerations you have outlined
+- the report raises issues of significant public interest, including the pace of progress in frontier AI development and the extent to which AI systems may be contributing to their own improvement
+- Anthropic has stated that it broadly agrees with METR's conclusions and has described the findings as serious
+- Your reasoning also reinforces concerns that frontier AI companies are prioritising competition with their peers over public safety
+- My Committee has a responsibility to scrutinise AI developments and must have access to evidence that allows us to judge the risks faced by our country and constituents
+- While I recognise the case for withholding commercially sensitive material from publication, that does not preclude its confidential disclosure to a parliamentary committee undertaking essential scrutiny
+- by Friday 11 December
+- Letter from Anthropic relating to the letter of 27 November from the Committee on the METR report into AI Research and Development at Anthropic, 4 December 2026
+- Letter to Anthropic relating to the confidential disclosure to the Committee of the full unredacted METR report on AI research and development at Anthropic, 4 December 2026

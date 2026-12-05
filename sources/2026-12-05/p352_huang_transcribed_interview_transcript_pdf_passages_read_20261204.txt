@@ -1,0 +1,43 @@
+Source: the transcript PDF linked from the Select Committee's release (HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf; the majority's release links the transcript on Scribd instead, not opened), fetched 2026-12-05 (Taipei) by script, 27,035,335 bytes, 253 pages, SHA-256 b9a3bc2133990fa19581e9087c138b1bc2fafb29d1ce0ea3ab0be2ac73c4e676. The PDF itself is not staged (27 MB). The passages that topic 583 quotes, copied by hand from the pages named (read as text where the PDF has a text layer, as images for pages 17 and 240), and our own script counts. Reported by topic 583.
+
+File name: HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf (linked from the Select Committee's release). The majority's release links the transcript on Scribd, under the title Jensen-Huang-Full-Transcribed-Interview-Redacted (not opened). Passages of the transcript PDF "HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf" (253 pages, fetched December 5, 2026), copied by hand from the pages named. The page numbers are the numbers printed at the top and bottom of each PDF page. Pages 14 to 16, 19, 31, 44, 75, 76, 87 and 220 were read as text (pages 30, 42, 43, 73, 74, 86, 126, 238 and 239 were also read as text to locate passages) (the text layer drops some letter pairs such as ti and tt, restored here); pages 17 and 240 were read as images.
+
+PDF page 1: INTERVIEW OF: JENSEN HUANG. Tuesday, December 1, 2026. Washington, D.C. The interview in the above matter was held in room 2172, Rayburn House Office Building, commencing at 8:59 a.m. Present: Representatives Mast, Moolenaar, Meeks, and Khanna.
+
+PDF page 14, lines 3-8: Let me address the concerns about possible chip diversion by Megaspeed and my relationship with Alice Huang. It is my belief that Nvidia has complied with all applicable export control and national security laws. Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China. Megaspeed did not divert chips to China, to the best of my knowledge, and I do not believe I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang.
+
+PDF page 15, lines 6-11: Chairman Mast. The first time that we spoke on April 1, 2025, you stated that illicit diversion of Nvidia products was, quote, "fake news and Huawei propaganda." You repeated this statement at a roundtable at this very table on May 1, 2025, probably sitting right about there. Your company has said publicly and to U.S. Government officials multiple times smuggling of AI chips to China is not real. And my question for you right now is: Do you still say today, under oath, that there is no evidence of any AI chip diversion?
+
+PDF page 15, lines 12-16: Mr. Huang. We take export controls seriously. Our company does. I do. When issues are brought to our attention, we have a strong team in export control, we have a strong team in legal and finance, and they investigate the issues brought before us, and they work with law enforcement to do so.
+
+PDF page 15, lines 20-23: Chairman Mast. Do you believe that there is any evidence of AI chip diversion? Mr. Levy. Mr. Chairman, can you be more specific? Chairman Mast. Do you believe that Nvidia AI chips have been diverted in any situation to China?
+
+PDF page 16, lines 12-14: Mr. Huang. I've seen reports. And, when we see reports in the news or if the intelligence community were to bring it to our attention, it is my understanding that Nvidia's legal and finance team investigate those situations.
+
+PDF page 16, lines 19-23: And so I'm asking you today: Do you still believe that it is not real, that it is fake news, and that it is Huawei propaganda that Nvidia chips are being smuggled to China? Mr. Huang. It is my personal belief that Nvidia has strong export controls that, when issues are brought to our attention -- that we do investigate them Chairman Mast. "Yes" or "no" would be perfect.
+
+PDF page 17, lines 1-2: Chairman Mast. Do you believe Nvidia chips are being smuggled to China? Yes or no? Mr. Huang. I believe that I -- I see reports of it. I see reports of it. And I'm not denying it.
+
+PDF page 17, lines 9-19: To begin, is it correct that Megaspeed had a network of operating subsidiaries and affiliated entities across Southeast Asia, including, among others, the Malaysian company Speedmatrix? A I don't know. Q You don't know if Megaspeed had a network of subsidiary and affiliate companies across Southeast Asia? A I don't know. Q Are you aware of any subsidiary or affiliate companies of Megaspeed? A Not to my knowledge. Q Are you aware of any diligence that Nvidia did on Megaspeed before approving Megaspeed as a preferred cloud access partner? A Yes, we did.
+
+PDF page 19, lines 5-7: Q Mr. Huang, to the best of your knowledge, how many GPUs have Megaspeed and Megaspeed's affiliates purchased from Nvidia or Nvidia's original equipment manufacturers? A I don't know.
+
+PDF page 19, lines 17-18: A Our company has a process that is executed by legal and finance for screening customers. Megaspeed is one of the many customers that they have screened and onboarded.
+
+PDF page 19, lines 21-24: Chairman Mast. You are the CEO of Nvidia? Mr. Huang. Yes, sir. Chairman Mast. And so the buck stops with you? Mr. Huang. I guess so. Yes, sir.
+
+PDF page 31, lines 7-9: Chairman Moolenaar. Well, okay. So let me ask you this: Do you have a national security clearance? Mr. Huang. From time to time, sir.
+
+PDF page 31, lines 14-24: Chairman Mast. Which clearance do you hold? Mr. Levy. Today or in the past? Chairman Mast. "Hold" refers to the present. Which clearance do you hold? Mr. Huang. I'm not certain, sir. Chairman Mast. You don't know what clearance you hold? Mr. Huang. I don't know, sir. Chairman Mast. You don't know if you hold a TS? Mr. Huang. I don't know, sir.
+
+PDF page 44, lines 1-16: in the years 2023 or 2024? A Not in 2023. Maybe in 2024. Q With whom? A I'm sorry? Q With whom did those conversations take place? A Tim Teter, my GC. Q Why would you have been discussing the ownership structure and ownership history of Megaspeed with Tim Teter in 2024? Mr. Levy. And I'd just be careful. These are attorney-client privilege communications, and I know you're going to be respectful of that. Mr. Huang. I don't recall exactly the moment that we -- that I learned about it, but at some point, I learned that this is a Singaporean company with a Singaporean owner and headquartered in Singapore, building data centers in Southeast Asia. And why would that have caused you to discuss their structure and ownership history with Mr. Teter? Mr. Huang. I don't recall the reason for the conversation.
+
+PDF page 75, lines 9-23: Q Do you still have those texts and records? A I don't know. Q But you didn't take any action to delete them? A I don't keep messages routinely. Q So you have a system in place that automatically deletes your text messages? A Either automatically or -- I don't. But I just don't keep messages. Q But you're aware that the default setting is that messages are retained. So you have changed the default setting to delete your messages? A For some. For some. Q So for the President? A I don't recall. But I don't keep messages -- I don't retain -- I don't keep messages. Q So you have changed the settings to delete messages? A Or sometimes I'll just remove them. Q Like specific messages you'll just delete? A On a routine basis, I remove messages.
+
+PDF page 75, line 24 to page 76, line 3: Q Did you delete messages that you have with the President? A I don't recall. Q Did you delete messages that you have with the Secretary? A I don't recall.
+
+PDF page 87, lines 13-19: Mr. Meeks. So in many of your public statements you've made the case that chip smuggling is not a serious concern. Now, you've changed that somewhat in the testimony today, but your prior statements were basically that chip smuggling is not a serious concern, specifically because the servers themselves are large and easy to keep track of. Is that still your position today? Mr. Huang. That was my state of mind before, sir. Mr. Meeks. Say it again? Mr. Huang. That was my state of mind before.
+
+PDF page 220, lines 6-9: Q Does Nvidia provide support to Chinese AI labs conducting AI training runs on Blackwells? A You're giving me a hypothetical question. I don't know. I don't know for a fact. I have no direct knowledge.
+
+Counts by script (tx_counts2.js) over the text of the 140 pages that have some, after removing the line numbers (113 pages have no text at all; page 96 has only a few lines): the string "I don't recall" 42 times, "Not that I recall" 40 times, "I don't know" 70 times, "I do not recall" 0 times, "I do not know" 0 times, and the word "recall" 111 times in all.

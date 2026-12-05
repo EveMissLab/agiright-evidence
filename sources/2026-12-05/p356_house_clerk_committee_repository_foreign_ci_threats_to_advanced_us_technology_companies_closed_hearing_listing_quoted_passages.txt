@@ -1,0 +1,7 @@
+Source: https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632 (U.S. House of Representatives, Office of the Clerk, Committee Repository; first published December 2, 2026 at 05:18 PM, last updated December 4, 2026 at 05:11 PM)
+Fetched: 2026-12-05 21:46 (Taipei) by script, 20,234 bytes, SHA-256 04c82d0c0a71dbbbbebf8ebdfc42c1293a81e051c5b34099e57ca0c69ed41979.
+Only the passages that the note on topic 496 quotes.
+
+- Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED)
+- Meeting was rescheduled to the time and date listed above
+- Corporation President, Chief Executive Officer and Board Director, NVIDIA

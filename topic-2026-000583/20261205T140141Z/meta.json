@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000583",
+  "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+  "capturedAt": "2026-12-05T14:01:41Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 51708,
+    "sha256": "bb16dc976f1c2f1f487486a6d617c62bf9c1df4e8a23c95a7f68383cbe8d94a8",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "B3DF5B48ABAC0C253BC37B0094674E97",
+      "status": 200,
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 2341,
+      "afterScrollHeight": 2341,
+      "wantedHeight": 2341
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "11668f44c90dc89669b2bcbf4885271a5615013f787d4580b484bb2aa961eae7",
+    "width": 1366,
+    "height": 2341,
+    "bytes": 923995,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 2341,
+    "afterScrollHeight": 2341
+  },
+  "record": {
+    "capturedAt": "2026-12-05T14:01:41Z",
+    "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 51708,
+      "sha256": "bb16dc976f1c2f1f487486a6d617c62bf9c1df4e8a23c95a7f68383cbe8d94a8"
+    },
+    "finalUrl": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+    "httpStatus": 200,
+    "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview | Republican Foreign Affairs Committee",
+    "rendered": {
+      "textChars": 3585,
+      "textSha256": "c07b4c376ba5b418bc08c8c4f48d97b419ca2fc0fe6240b7c51920e0d6957aa6",
+      "htmlSha256": "c232bdfd86bcbc72d52a9de515e8991b51b2a9cdbef19c95d2b63c094f057bfe"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "11668f44c90dc89669b2bcbf4885271a5615013f787d4580b484bb2aa961eae7",
+      "width": 1366,
+      "height": 2341,
+      "bytes": 923995,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261205001544",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261205001544/https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261205140204/https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+      "timestamp": "20261205140204",
+      "verifiedHttp": 200
+    }
+  }
+}

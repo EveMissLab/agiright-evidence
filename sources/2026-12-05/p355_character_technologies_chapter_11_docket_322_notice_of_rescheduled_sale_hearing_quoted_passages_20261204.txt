@@ -1,0 +1,16 @@
+Source: https://cases.stretto.com/public/x936/14939/PLEADINGS/1493912042680000000225.pdf (Case No. 26-11603 (BLS), U.S. Bankruptcy Court for the District of Delaware, Docket 322 and 322-1, filed December 4, 2026)
+Fetched: 2026-12-05 21:46 (Taipei) by script, 313,365 bytes, SHA-256 018263c4b09b3ea95162f87dd2551c2afbb7c9a1615d5909bd7c6d131b5930ef.
+Only the passages that the notes on topics 581 and 551 quotes.
+
+- NOTICE OF (I) RESCHEDULED SALE HEARING AND OTHER SALE PROCESS DATES AND (II) PRE-TRIAL STATUS CONFERENCE
+- at the direction of the Court
+- will now occur on December 14 and 15, 2026 at 9:30 a.m. (ET)
+- the Court has set a pre-trial status conference for December 10, 2026 at 10:00 a.m. (ET)
+
+Exhibit A (Docket 322-1), "SUMMARY OF KEY SALE PROCESS DATES" (all times ET), read as an image of the PDF page, copied by hand:
+Monday, December 7, 2026: 5:00 p.m. - Parties to Simultaneously Exchange Exhibit Lists
+Tuesday, December 8, 2026: 5:00 p.m. - Parties to Simultaneously Exchange Objections to Exhibit Lists
+Wednesday, December 9, 2026: Noon - Parties to Meet and Confer re Trial Conduct and Exhibits
+Thursday, December 10, 2026: 10:00 a.m. - Pre-Trial Status Conference (via Zoom)
+Monday, December 14, 2026: 9:30 a.m. - Sale Hearing
+Tuesday, December 15, 2026: 9:30 a.m. (footnote 1: the Omnibus Hearing scheduled for December 15, 2026 at 10:00 a.m. will begin at 9:30 a.m.) - Sale Hearing
