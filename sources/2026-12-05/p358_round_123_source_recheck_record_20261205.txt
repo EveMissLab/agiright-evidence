@@ -1,0 +1,21 @@
+A record made for the Round 123 compile on 2026-12-05 (Taipei about 23:42; UTC about 15:42). The pages were fetched by script with a browser User-Agent; a 403 was left unread. The posts on X were not read again.
+
+House Intelligence Committee release of 2026-12-04: fetched 2026-12-05 23:42 (Taipei), 65,090 bytes, SHA-256 59c10082a471a5b15dbe7c06342d81282495251fff3d9ce2a51b16bdea15ff7f; HTTP 200, text/html.
+majority release (House Foreign Affairs Committee), address without the suffix -0: fetched 2026-12-05 23:42 (Taipei), 51,708 bytes, SHA-256 644b843f21847ce3b121c69a1b309aeebac868e7c37e1ed900cefa887c89ec97; HTTP 200, text/html.
+majority release, address ending in -0: fetched 2026-12-05 23:42 (Taipei), 51,715 bytes, SHA-256 18b96c146bae7dc194379d2e4558b18d278900a3036e31eaa6f773eba4ad99ca; HTTP 200, text/html (same text as the address without the suffix).
+Select Committee on the CCP release: fetched 2026-12-05 23:42 (Taipei), 51,762 bytes, SHA-256 4699af76c0d4800ed2cd1192197526df5ef63a31c79caaed24d583515ae95579; HTTP 200, text/html.
+NVIDIA Form 12b-25 on sec.gov: fetched 2026-12-05 23:42 (Taipei), 44,127 bytes, SHA-256 3102fe86306dbe420c27a37e747a672bf435e311997063f5441a4d8314a4ac2b; HTTP 200, text/html.
+House Clerk committee repository page for the closed hearing of 2026-12-10: fetched 2026-12-05 23:42 (Taipei), 20,234 bytes, SHA-256 8ddfe74bbb03a274086d25c5b35699085cd92ae19f8adec561667e2d95bd40c0; HTTP 200, text/html.
+Parliament page for Anthropic's letter of 2026-12-04: fetched 2026-12-05 23:42 (Taipei), 5,477 bytes, SHA-256 9fe1a2c71044b3bfa8ef9394838a0b02fb7637d4e4e5b2088684568fddb555c7; HTTP 200, text/html.
+Parliament page for the chair's letter of 2026-12-04: fetched 2026-12-05 23:42 (Taipei), 5,539 bytes, SHA-256 0e6fc63cca2b6ae85ed23ac07318c2b942fe41b862dbbc1d49d3c4ef841b5bf4; HTTP 200, text/html.
+Docket No. 322 notice (PDF on the claims agent's site): fetched 2026-12-05 23:42 (Taipei), 313,365 bytes, SHA-256 018263c4b09b3ea95162f87dd2551c2afbb7c9a1615d5909bd7c6d131b5930ef; HTTP 200, application/pdf.
+committee correspondence page on committees.parliament.uk: fetched 2026-12-05 23:42 (Taipei), 5,744 bytes, SHA-256 6336e231e9b5686f2ac7c8dd87ebd10a4c419912631c6454862cd76bbfb20656; HTTP 403 (a page titled 'Just a moment...'; not read).
+PDF of Anthropic's letter on committees.parliament.uk: fetched 2026-12-05 23:42 (Taipei), 5,496 bytes, SHA-256 50908180daa1137125bf3153e647cd268aebbee94ef9144067da22dda028a502; HTTP 403 (not read by script; the host read it as images in the connected Chrome on 2026-12-05).
+PDF of the chair's letter on committees.parliament.uk: fetched 2026-12-05 23:42 (Taipei), 5,500 bytes, SHA-256 c4a7258b2b412e88a815a8169f7f4b54a726f649daba3e0eaed322a0c6b78c58; HTTP 403 (not read by script; the host read it as images in the connected Chrome on 2026-12-05).
+NVIDIA Form 12b-25: fetched again 2026-12-05 23:42 (Taipei); text the same as in the copy saved 2026-12-05 21:46.
+Select Committee on the CCP release: fetched again 2026-12-05 23:42 (Taipei); text the same as in the copy saved 2026-12-05 21:56.
+majority release: fetched again 2026-12-05 23:42 (Taipei); text the same as in the copy saved 2026-12-05 21:46.
+House Clerk committee repository page: fetched again 2026-12-05 23:42 (Taipei); text the same as in the copy saved 2026-12-05 21:46.
+Parliament page for Anthropic's letter: fetched again 2026-12-05 23:42 (Taipei); text the same as in the copy saved 2026-12-05 21:46.
+Parliament page for the chair's letter: fetched again 2026-12-05 23:42 (Taipei); text the same as in the copy saved 2026-12-05 21:46.
+Docket No. 322 notice: the file fetched again is byte for byte the same as the file saved 2026-12-05 21:46.

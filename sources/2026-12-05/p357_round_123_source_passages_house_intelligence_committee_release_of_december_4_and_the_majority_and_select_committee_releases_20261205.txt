@@ -1,0 +1,25 @@
+Sources: https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/ ;
+https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview ;
+https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-jensen-huang-transcribed-interview
+Quoted passages only, fetched on 2026-12-05 (about 23:42 Taipei time) for Episode 123 and the dated note on topic 496.
+
+[House Intelligence Committee release, December 4, 2026: the title]
+NVIDIA’s Jensen Huang Set to Appear for Classified Hearing Before House Intel Committee on December 10
+
+[same release: what the chairman announced]
+House Permanent Select Committee on Intelligence Chairman Rick Crawford (AR-01) announced that NVIDIA CEO Jensen Huang is set to testify before the full Committee on Thursday, December 10.
+
+[same release: the chairman's statement]
+We look forward to hearing from Jensen Huang in HPSCI spaces that are cleared for classified discussions, allowing us to get to the bottom of some serious national security concerns
+
+[Majority (House Foreign Affairs Committee) release, December 4, 2026: the two counts]
+Jensen Huang said "I do not recall" 138 and "I don't know" 122 times during his testimony.
+
+[same release: the link to the transcript]
+Find the full transcript here.
+
+[same release: the address that the link 'Find the full transcript here.' points to, read in the page's code]
+https://www.scribd.com/document/1104073157/Jensen-Huang-Full-Transcribed-Interview-Redacted
+
+[Select Committee on the CCP release, December 4, 2026: the link to the transcript]
+Click here to read the full transcribed interview.
