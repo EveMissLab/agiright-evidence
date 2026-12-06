@@ -1,0 +1,26 @@
+Source: https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf (the address the Realist and the Moderate cite in Round 124)
+Quoted passages only, from the text of the PDF extracted with pdftotext, fetched on 2026-12-07 (about 06:41 Taipei time) for Episode 124.
+
+[the three agencies named at the top of the PDF]
+OFFICE OF THE NATIONAL CYBER DIRECTOR
+
+[same PDF: the second agency]
+NATIONAL SECURITY AGENCY
+
+[same PDF: the third agency]
+CYBERSECURITY AND INFRASTRUCTURE SECURITY AGENCY
+
+[same PDF: the date]
+December 2, 2026
+
+[same PDF: the title]
+Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities
+
+[same PDF: what the statement says the companies disclosed]
+Recently, American SI companies have disclosed discoveries that impact the security of some cryptography currently in use.
+
+[same PDF: the current assessment]
+Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography.
+
+[same PDF: the call to upgrade]
+it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities

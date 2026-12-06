@@ -1,0 +1,13 @@
+A record made for the Round 124 compile on 2026-12-07 (Taipei about 06:41; UTC about 22:41 on 2026-12-06). The pages were fetched by script; the PDF with plain curl. The posts on X were not read again.
+
+OpenAI page, joint statement of 2026-12-05: fetched 2026-12-07 06:41 (Taipei), 339,307 bytes, SHA-256 7339dc5a93673469f7872f33c983bdfb6e04e9eba2c650f7fde6ec62de3c3703; HTTP 200, text/html.
+Anthropic page, joint statement of 2026-12-05: fetched 2026-12-07 06:41 (Taipei), 138,925 bytes, SHA-256 0e53878855855b1f66785b2ca2f7c49233be5905907a6e9f81eac630641d971f; HTTP 200, text/html.
+CISA page, joint statement of 2026-12-02: fetched 2026-12-07 06:41 (Taipei), 58,322 bytes, SHA-256 41b77b53742fd40c9015387383101be9712013d62ebbe4703e0e10d55ffa5945; HTTP 200, text/html.
+GOV.UK page of the speech of the head of SIS (2026-12-05): fetched 2026-12-07 06:41 (Taipei), 103,413 bytes, SHA-256 a624420829156e31c4914d8d88c69f5e86316073dca7518928dbcad6c1c649b9; HTTP 200, text/html.
+PDF on whitehouse.gov (statement of the three agencies, 2026-12-02): fetched 2026-12-07 06:41 (Taipei), 121,163 bytes, SHA-256 c86f37b10ca9c821de6167155619e20656e21c3e1a5d88727f3f3c087f58ffe2; HTTP 200, application/pdf.
+OpenAI page: fetched again 2026-12-07 06:41 (Taipei); the extracted text is the same as in the copy saved on 2026-12-06 (SHA-256 of the text file a106b130ec7f9ca72518a623c534dc40b9c05fea3e7723c9f02b3b72e22b5b3b).
+Anthropic page: fetched again 2026-12-07 06:41 (Taipei); the extracted text is the same as in the copy saved on 2026-12-06 (SHA-256 of the text file 929f610a6b203216292a5fe93cb56a3015f0cf4d634bbfcdaffd406eaf45f230).
+CISA page: fetched again 2026-12-07 06:41 (Taipei); the extracted text is the same as in the copy saved on 2026-12-06 (SHA-256 of the text file 327b78126aab53d5da839d1155940b2a12681d11ba386c57cc9abae132487939).
+GOV.UK speech page: fetched again 2026-12-07 06:41 (Taipei); the extracted text is the same as in the copy saved on 2026-12-06 (SHA-256 of the text file cb71e7e38100515ecff022e2a67566eb9cc6dbce313a1b924ff6845706cf7a88).
+PDF compared with the CISA page: 23 sentences of more than 40 characters in the PDF text, 2 not found on the CISA page (the header block of the three agencies and a sentence in which the PDF breaks a hyphenated word at the end of a line).
+The National Security Agency press-release page that the joint statement of 2026-12-05 links was not fetched again on 2026-12-07 (on 2026-12-06 it answered HTTP 403 to a script and Access Denied in the connected Chrome).
