@@ -1,0 +1,5 @@
+Source: https://cirg.org/ (front page; the same words as the copy saved on 2026-12-05)
+Fetched: 2026-12-06 20:10 (Taipei) by script, 8,298 bytes, SHA-256 e432980a2e440fbe2bd838ab2bf270c9743d0ed2d61f24995f7dcf11687e777f.
+Only the passages that the note on topic 559 quotes.
+
+- Initial Assessment of Anthropic’s Findings on Lattice Cryptography

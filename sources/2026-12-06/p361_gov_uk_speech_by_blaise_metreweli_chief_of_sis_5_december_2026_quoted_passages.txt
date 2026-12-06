@@ -1,0 +1,44 @@
+Source: https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026 (Foreign, Commonwealth & Development Office and Secret Intelligence Service; delivered and published December 5, 2026)
+Fetched: 2026-12-06 20:08 (Taipei) by script, 103,413 bytes, SHA-256 38517a257e863bfc7491fa356197b22bbd0feab8d10beaeb16fa1d7426807920.
+Only the passages that topic 587 quotes.
+
+- Speech by Blaise Metreweli, Chief of SIS, 5 December 2026
+- Transcript of the speech, exactly as it was delivered
+- to accelerate conflict, and drive mistrust. At once, positive diffusion and dangerous proliferation.
+- How do we ensure that greater technological capability does not mean less meaningful human control and responsibility?
+- MI6 has been an early adopter of AI
+- We’re in the room for debates about safety and sovereignty, we’re with the labs, we are alive to the algorithms.
+- we are alive to the algorithms
+- In recent weeks, we’ve seen the impact on cyber security as defenders race to patch vulnerabilities discovered by AI, before they are exposed and exploited. We should expect a period of broad, complex cyber disruption ahead.
+- With many partners, MI6 is also tracking emerging, potentially catastrophic risks, where AI might accelerate access to or the development of chemical, biological or autonomous weapons, attacks on CNI and the cryptography which underpins our economy.
+- We’re tracking too the unprecedented leaps in capability. With imminent recursive self-improvement we must have the mechanisms in place to ensure AI capabilities don’t surge beyond our ability to oversee or control them. The welcome commitment from the leaders of the frontier labs to ensure human supervision needs to be made concrete.
+- With imminent recursive self-improvement we must have the mechanisms in place to ensure AI capabilities don’t surge beyond our ability to oversee or control them
+- imminent recursive self-improvement
+- commitment from the leaders of the frontier labs
+- on Monday
+- humans must stay in control of AI
+- yesterday
+- announced the Dumfries House Principles
+- AI must give people more power to shape their own lives and collective future, not take it from them
+- both recognise that regulation will lag the exponential development of this technology
+- requires us not to wait to be compelled, but to develop an adaptive moral framework
+- The UK will use our presidency of the G20 next year
+- forge global agreement
+- That work has already started.
+- First, open the door to testing. Give independent evaluators access before release, not after, as we do with aviation and new medicines. This should be the norm for every frontier and advanced developer, not a favour granted model by model. This goes for open weight models too. Released models cannot be recalled. It is a one-way door.
+- Second, prioritise defenders, especially where a model has a serious offensive capability.
+- Over £2 trillion a year is spent on AI
+- Over £2 trillion a year is spent on AI. AISI funding sits at £80 million a year: that’s 0.004% of global annual AI investment.
+- £80 million a year
+- Third, keep a human at the decision point, in how these systems are built, aligned and used. Autonomy should be earned in steps, with oversight. When there are serious consequences, a human being must be accountable.
+- A model released anywhere can pose a risk everywhere.
+- Chinese labs are at the cutting edge of open-weight development, diffusing accessible AI across geographies and sectors. The Chinese government has a valuable voice in how we all manage the opportunities and risks. We can and we must talk to each other about how to navigate this.
+- I say this without naivety. Britain does not underestimate the challenge China poses to our security, and we will defend our core interests accordingly. We need not agree on everything, but we can agree on crisis hotlines and incident reporting, testing and evaluation, and a fundamental, shared understanding that humans, not algorithms, must remain in control.
+- crisis hotlines and incident reporting, testing and evaluation
+- we alive to the algorithms
+- Over £2trn a year is spent a year on AI
+- £80m a year
+
+Page metadata read from the HTML of the GOV.UK page: govuk:first-published-at 2026-12-05T10:41:00+00:00; govuk:updated-at 2026-12-05T14:40:58+00:00; datePublished and dateModified 2026-12-05T10:41:00+00:00. The copy on the service's own site is reported 403 by the lead desk; not tried.
+
+The earlier readings quoted by topic 587 ("we alive to the algorithms", "Over £2trn a year is spent a year on AI", "£80m a year") come from the Internet Archive's capture of 2026-12-05 10:44 UTC, https://web.archive.org/web/20261205104400/https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026 , opened on 2026-12-06 (Taipei); the capture of 20:27 UTC (https://web.archive.org/web/20261205202705/...) has the same speech text as the page we read.

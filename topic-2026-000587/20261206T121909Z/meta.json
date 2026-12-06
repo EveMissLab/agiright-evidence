@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000587",
+  "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+  "capturedAt": "2026-12-06T12:19:09Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 103413,
+    "sha256": "8827a2b522a23134ce7cfc533a0f164b8d3bb00d004f2feeac84689179c426e2",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "7E4B8CFAC955281C320BA4F5693D047C",
+      "status": 200,
+      "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 11252,
+      "afterScrollHeight": 11252,
+      "wantedHeight": 11252
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "c7fdda5a5d47aab3d46deba59471b69ac02b6bbe2eb4119742cadbd069529f2c",
+    "width": 1366,
+    "height": 11252,
+    "bytes": 1936410,
+    "format": "jpeg",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 11252,
+    "afterScrollHeight": 11252
+  },
+  "record": {
+    "capturedAt": "2026-12-06T12:19:09Z",
+    "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 103413,
+      "sha256": "8827a2b522a23134ce7cfc533a0f164b8d3bb00d004f2feeac84689179c426e2"
+    },
+    "finalUrl": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+    "httpStatus": 200,
+    "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026 - GOV.UK",
+    "rendered": {
+      "textChars": 20651,
+      "textSha256": "d26e37b8bbb8b329e37297cad79e0f60ef4042c36f988e0a32c5ab1873bdff86",
+      "htmlSha256": "d28154ca2c2f9220306b9508d52b7a25a8b2750f79ec8eee138f715d4c634899"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "c7fdda5a5d47aab3d46deba59471b69ac02b6bbe2eb4119742cadbd069529f2c",
+      "width": 1366,
+      "height": 11252,
+      "bytes": 1936410,
+      "format": "jpeg",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261205104400",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261205104400/https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261205202705/https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+      "timestamp": "20261205202705",
+      "verifiedHttp": 200
+    }
+  }
+}

@@ -1,0 +1,20 @@
+Sources: https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities (the CISA page, text the same as the copy saved on 2026-12-04) and https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/ (Shafi Goldwasser, December 4, 2026, 10:30 AM ET)
+Fetched: 2026-12-06 20:08 (Taipei) by script, 58,322 bytes, SHA-256 c75f3af2bc29280bc2835d514e91ca5d8c159dc97a2ad9d0c1e8eb4fb39c670a; 2026-12-06 20:08 (Taipei) by script, 460,724 bytes, SHA-256 6cabb9857ab2d2f08ca1922dc93ddc9d84be424234c1c31fe1b7e54767f001cc.
+Only the passages that topic 586 and the note on topic 576 quotes.
+
+- Super Intelligence (SI)
+- Recently, American SI companies have disclosed discoveries that impact the security of some cryptography currently in use.
+- Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography.
+- to that cryptography
+- that cryptography
+- to accelerate the nation’s transition to a post-quantum cryptography readiness posture
+- the Administration has further accelerated this effort
+- In the age of AI and quantum computing, we need more cryptography, not less
+- Shafi Goldwasser is a co-founder of Duality Technologies
+- Duality Technologies, which sells homomorphic encryption products, is named in this piece.
+- On Dec. 2, following disclosures by frontier AI companies of discoveries affecting some cryptographic systems currently in use, U.S. cybersecurity authorities called for closer coordination between government and industry, while the National Security Agency (NSA) urged an immediate acceleration of the transition to post-quantum cryptography for national security systems.
+- the National Security Agency (NSA) urged an immediate acceleration of the transition to post-quantum cryptography for national security systems
+- The privately disclosed discoveries are distinct from Anthropic’s publicly released research on lattice cryptography.
+- Slowing legitimate research does not prevent potential adversaries from making similar discoveries independently.
+
+The page the statement links as "its December 2 announcement" (https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/): HTTP 403 (Access Denied) to a script and an Access Denied page in a connected Chrome, both on 2026-12-06 (Taipei); unread.

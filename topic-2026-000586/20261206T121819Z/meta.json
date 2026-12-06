@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000586",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "capturedAt": "2026-12-06T12:18:19Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 138968,
+    "sha256": "02c99177597311aff3957c016016879ac2da0e73f49219fe385311d4781e834e",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "963E6DD145CABD55941F4C7582AC5557",
+      "status": 200,
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 2053,
+      "afterScrollHeight": 2053,
+      "wantedHeight": 2053
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "19c9ca883e486835f76f9670e2d338e402ec632f71889528ae273fc8a8471d2b",
+    "width": 1366,
+    "height": 2053,
+    "bytes": 259541,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 2053,
+    "afterScrollHeight": 2053
+  },
+  "record": {
+    "capturedAt": "2026-12-06T12:18:19Z",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 138968,
+      "sha256": "02c99177597311aff3957c016016879ac2da0e73f49219fe385311d4781e834e"
+    },
+    "finalUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "httpStatus": 200,
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography \\ Anthropic",
+    "rendered": {
+      "textChars": 2622,
+      "textSha256": "7acebef84a71a0e2b93a7f45331678412371c219bb3deb4847f8305d40b35aa2",
+      "htmlSha256": "041d60ef37adec61a01415aaff12c2a3a4fc4156580c1bc79c501d4bd14a5ace"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "19c9ca883e486835f76f9670e2d338e402ec632f71889528ae273fc8a8471d2b",
+      "width": 1366,
+      "height": 2053,
+      "bytes": 259541,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261205172329",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261205172329/https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- Wayback Machine Keep the news in the Wayback Machine. Sign Fight for the Future's letter . Close banner Please Don't Scroll Past This Can you chip in? The Wayba"
+    }
+  }
+}
