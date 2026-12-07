@@ -1,0 +1,108 @@
+Latest
+Local News
+Live
+Shows
+Face the Nation
+|
+Full Episodes
+Transcripts
+About Us
+Face The Nation Transcripts
+Transcript: Sen. Mark Warner on "Face the Nation with Margaret Brennan," Dec. 6, 2026
+
+Updated on: December 6, 2026 / 2:02 PM EST / CBS News
+
+Add CBS News on Google
+
+The following is the transcript of the interview with Sen. Mark Warner, Democrat of Virginia, that aired on "Face the Nation with Margaret Brennan" on Dec. 6, 2026.
+
+MARGARET BRENNAN: Good morning, and welcome to Face the Nation. We begin with Virginia Senator Mark Warner. He is the top Democrat on the intelligence committee, also on the Banking Committee. So you got some real questions, tough ones. 
+
+SEN. MARK WARNER: Big week. 
+
+MARGARET BRENNAN: Senator, it's good to have you here in person. The CIA director yesterday said that his agency had identified Nvidia CEO's contact with Alice Huang, then running Megaspeed, as a national security concern. Is she a subject of an FBI investigation?
+
+SEN. MARK WARNER: There are ongoing FBI investigations involving Miss Huang, and it's one of the reasons why I thought it was outrageous that President Trump somehow could give Jensen Huang a clean bill of health when clearly there's not been that conclusion.
+
+MARGARET BRENNAN: And are you comfortable to date then with how law enforcement has handled this information?
+
+SEN. WARNER: I think they could have done a better job. We only got this information because of something we've talked about on this show before. Section- something called Section 702 that allows us to listen into foreign individuals abroad. We've reviewed some of the basic intelligence. There still remains a number of questions in terms of some of the activities that Alice Huang had with prior either husband or partner. There are questions around why Jensen Huang, even after his own company had put Megaspeed on a restricted sale list, continued this affair, and candidly, I've known Jensen for, for years. He's a very sophisticated guy. The guy that presented himself this past week that he suddenly didn't know the rules or didn't understand. I fear a lot of this may be coming out of hubris that's been over the last couple years, as we've seen more and more of these tech leaders become so arrogant, and again, it begs a policy that I find so disturbing, where Donald Trump has basically said we need no even safety rules. We're just going to trust all these guys.
+
+MARGARET BRENNAN: And I want to come back to that idea of rules in a moment. But specifically, what did you find not credible about what Huang testified to your committee? 
+
+SEN. WARNER: I found not credible that he didn't realize that this- the leakage or direction of his chips into China was going on, and he wasn't aware of it, number one. I found it completely not credible with all the time the president and Jensen Huang have spent together, that he was not aware that the president, his family, and Secretary Lutnick's family were investors at his firm, and I've got a lot of questions to ask about what kind of assurances that the vice president or others in the administration made to Jensen when those 11 or 12 days when he was removed as CEO, about what they would try to do to help him to get back in this position.
+
+MARGARET BRENNAN: In terms of a shield from potential prosecution--
+
+SEN. WARNER: --In terms of a shield or what kind of promises or assurances were made.
+
+MARGARET BRENNAN: Let's talk about the bigger question of the arms race and protecting American technology. You have spoken about Nvidia as this like central bank for AI. That's how important it is within the tech world. And if- if he can't be trusted as CEO, you said this would have the most dramatic effect on the American economy, perhaps greater than the 2008 financial crisis that brought the financial markets to- to its knees. Do you think we need some new laws written that actually treat tech companies as if they are the most sensitive sort of defense companies we have?
+
+SEN. WARNER: Nvidia are still the best chips in the world. It is a lead that we have, and why China is so after them. But 70% of all the capital investments being made in our economy are around AI. A lot of this is due to circular financing, where somebody buys chips and then you refinance it. And again, Nvidia has been almost the central bank. Matter of fact, the Federal Reserve, in their minutes, have said, "hey, we got some issues here." So I have a bipartisan bill that would be common sense that says, "let's put more disclosure in place." I'm not saying something is amiss, but we don't have appropriate disclosure. Many of these companies are using what's called special purpose vehicles to try to take the liability off their balance sheets. The rating agencies don't know what's going on. We're going to look pretty stupid if we have some kind of meltdown because this financing explodes in front of us. Disclosure first. Secondly, equally important. And frankly, even more important than disclosure is the fact that we don't have a safety protocol. That these models are not even tested before they're released. Many of the more responsible AI companies, Anthropic, OpenAI, said, "please test us first." Again, Donald Trump, driven in many ways by Jensen Huang, said, "we don't need any more rules." That is categorically wrong.
+
+MARGARET BRENNAN: So there is both almost a risk to the financial system, the economy, and to the arms race. Is what I hear you saying. Back in May 2025, the Trump administration peeled back some of the Biden-era restrictions on exports of these chips. The Biden administration had this policy. It described a small yard, high fence approach to limiting what could be sold. But you said they went too far. You recently said in an interview. So where is this going? Like because you're going to have to write some laws here, aren't you?
+
+SEN. WARNER: What I felt the Biden administration did well directed but inappropriately executed, they tried to put countries into three different buckets, and it caused a lot of consternation. There is a reason that you can sell multi-generation old chips that are kind of legacy into the marketplace. Because if we don't sell, a Korean chip company will sell. But when we're talking about the most advanced chips, Blackwell, which is the most advanced, or even the A800s, if those chips are getting to China, that could then ultimately end up in Russia or Iran, powering an Iranian drone that might be attacking American troops, that's that is huge risk. And all of the pride that Jensen takes, and he says President Trump's proud of Nvidia. If that technology ends up arming or helping our enemies, all that pride will disappear immediately.
+
+MARGARET BRENNAN: But to bring it back to the financial like comparison here, after 9/11, there were money laundering laws put in place to make firms responsible, held legally responsible for if they were used as a pass-through to a bad actor. Defense companies are liable for these kind of things. Do tech companies need to be legally responsible for where their chips end up? Do there need to be new laws?
+
+SEN. WARNER: On the most advanced chips? Yes. On some of the equipment that makes chips, there was a major Dutch company that we need to put some better teeth into. That's one bucket. The separate bucket is all of this circular financing, and I'm not saying it needs to be banned. But the fact that the markets don't have clear visibility, you know, that's craziness. We ought to make sure that whether it's investors, the market, the rating agencies know whether this whole circular financing could unravel, and we don't have the visibility we need.
+
+MARGARET BRENNAN: So the Republican who chairs the House Select Committee on China said the General Counsel for Nvidia, Mr. Teter, testified to his committee, he had never heard of China's Ministry of State Security, their principal security service. Is that a credible claim? Does your committee, either intel or banking, need to do more here to probe what others in the company were doing?
+
+SEN. WARNER: That is not credible at all. I mean, again, I've known Jensen. I've worked with him. He's a very smart, very sophisticated guy. This company, you know, 42,000 strong, was the most valuable company in the world for a while this year. And give you an example of how they were cavalier. I think they had 26 people total in compliance.
+
+MARGARET BRENNAN: Wow. 
+
+SEN. WARNER: So, you. This I think again comes back to arrogance. You've seen even this past week when Jensen Huang left the hearing, the first hearing before he came to the second. He went to a Nvidia conference here in D.C. and he was greeted like a conquering hero. So the disconnect, and it's not just Jensen, but you could go through the Elon Musks and the others who feel they are so far above the law and are such essential that you know the world can't do without them. That puts, frankly, our country in a national security risk as well as, frankly, the markets.
+
+MARGARET BRENNAN: Well, we're going to talk about some of that. What you just touched on with a company Nvidia is trying to acquire in a moment, Senator Warner. Thank you for your time today.
+
+Face The Nation Transcripts More
+Full transcript of "Face the Nation with Margaret Brennan," Dec. 6, 2026
+Transcript: Hugging Face CEO Clement Delangue on "Face the Nation with Margaret Brennan," Dec. 6, 2026
+Transcript: Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner on "Face the Nation with Margaret Brennan," Dec. 6, 2026
+Transcript: Attorney General Todd Blanche on "Face the Nation with Margaret Brennan," Dec. 6, 2026
+Go deeper with The Free Press
+An AI Dark Age Looms. But There’s Another Path.
+The Questions Jensen Huang Needs to Answer
+
+© 2026 CBS Interactive Inc. All Rights Reserved.
+
+Sen. Mark Warner says there are "ongoing FBI investigations" involving Alice Huang
+
+(09:29)
+
+Transcript: Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner on "Face the Nation with Margaret Brennan," Dec. 6, 2026
+60 Minutes Transcript: Lawmakers pressing Jensen Huang for answers
+"Face the Nation with Margaret Brennan" guests for Dec. 6, 2026
+An AI Dark Age Looms. But There’s Another Path.
+Featured
+Politics News
+Iran War Latest
+NFL Scores
+College Football Rankings
+Follow Us On
+YouTube
+Facebook
+Instagram
+X
+Privacy
+Privacy Policy
+Terms of Use
+Minors' Privacy Policy
+More from CBS News
+Newsletters
+Podcasts
+Download Our App
+Brand Studio
+Sitemap
+Company
+About Paramount
+Advertise With Paramount
+Join Our Talent Community
+Help
+Feedback
+Contact the Ombudsman
+
+Copyright ©2026 CBS Interactive Inc. All rights reserved.

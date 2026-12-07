@@ -1,0 +1,38 @@
+Source: https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/ (CBS News, Sarah N. Lynch and Adam Yamaguchi; first published 6:30 p.m. EST on December 6; the page says Updated on: December 6, 2026 / 7:07 PM EST)
+Fetched: 2026-12-07 21:07 (Taipei) by script, 645,213 bytes, SHA-256 564cf8a77a9362ebca8074f6f7520c73d473d42e3c2b2a0eb014b9e83c38ab6f.
+Only the passages that topics 589, 590 and 591 (from this page) quotes.
+
+- DOJ investigating Alice Huang for potential foreign agent violations, sources say
+- Updated on: December 6, 2026 / 7:07 PM EST
+- is being investigated by the Department of Justice for possible crimes related to acting as an agent of a foreign government, according to sources familiar with the matter
+- sources familiar with the matter
+- The FBI investigation is examining whether Alice Huang — a Chinese national — violated the Foreign Agents Registration Act (FARA) or 18 U.S.C. 951, the sources said.
+- FARA generally requires individuals acting on behalf of foreign interests while in the U.S. to register with the U.S. government, while Section 951 prohibits acting as an agent of a foreign government in the U.S. without notifying federal authorities.
+- The investigation is separate from a preexisting federal probe into possible violations of U.S. export control laws involving the transfer of artificial intelligence technology to China, the sources said.
+- separate from a preexisting federal probe into possible violations of U.S. export control laws
+- The nature and scope of the investigation could not be determined immediately. Alice Huang has not been charged with any crime. The Justice Department did not respond to CBS News' request for comment. CBS News was unable to reach Alice Huang for comment.
+- has rejected claims that she operated as a foreign agent
+- baseless
+- It remains unclear whether the reported investigation relates to previously reported allegations involving Chinese intelligence contacts, Nvidia technology transfers or other conduct.
+- federal prosecutors currently have no evidence to charge the Nvidia CEO or anyone else at the chipmaker
+- currently have no evidence to charge the Nvidia CEO or anyone else at the chipmaker
+- cautioning against jumping to conclusions
+- The intelligence community intercepted communications involving Alice Huang using Section 702 surveillance authority
+- Senate Intel Chair
+- Once it was revealed that a U.S. citizen, Jensen Huang, was involved in the communication, the CIA no longer had jurisdiction.
+- the CIA no longer had jurisdiction
+- CIA Director Ratcliffe said at the Reagan Defense Forum that his agency identified national security concerns related to Alice Huang and then handed off the case to U.S. domestic law enforcement.
+- the top Democrat on the Senate Intelligence Committee
+- not credible.
+- by employing only 26 compliance staff
+- employing only 26 compliance staff
+- Senate Banking Committee Chairman Tim Scott last week ordered Nvidia to preserve internal records related to Megaspeed
+- Senator Elizabeth Warren, incoming Banking chair, indicated she thinks Jensen Huang lied in his testimony and is willing to consider a criminal referral to the DOJ.
+- any wrongdoing
+- that Alice Huang left the company in August 2025
+- AG Blanche declined to put a date on the conclusion of that ongoing investigation
+- big statement
+- back to business
+- This story published first on CBS News at 6:30 p.m. on Dec. 6, 2026.
+
+Page history: the Internet Archive's earliest capture, 2026-12-06 23:44:40 UTC (https://web.archive.org/web/20261206234440/https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/), is earlier than the page's stated update (00:07 UTC on December 7); the report's text in it equals the page we read apart from the update line, links to other stories and a biography line. The capture the save request returned (2026-12-07 13:21:43 UTC) was not opened: the Internet Archive answered our fetch with HTTP 429.

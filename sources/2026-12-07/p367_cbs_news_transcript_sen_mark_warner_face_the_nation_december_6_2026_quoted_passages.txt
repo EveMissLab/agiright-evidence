@@ -1,0 +1,47 @@
+Source: https://www.cbsnews.com/news/mark-warner-virginia-democrat-face-the-nation-transcript-12-06-2026/ (CBS News; the page says Updated on: December 6, 2026 / 2:02 PM EST)
+Fetched: 2026-12-07 21:07 (Taipei) by script, 644,496 bytes, SHA-256 f0274fe4f41c5b3bc7438d7565a38a9f2804e6ee7224a924629c5c4faf407a0c.
+Only the passages that topics 589, 590 and 591 (from this transcript) quotes.
+
+- Updated on: December 6, 2026 / 2:02 PM EST
+- The following is the transcript of the interview with Sen. Mark Warner, Democrat of Virginia, that aired on
+- He is the top Democrat on the intelligence committee, also on the Banking Committee.
+- There are ongoing FBI investigations involving Miss Huang
+- ongoing FBI investigations involving Miss Huang
+- one of the reasons why I thought it was outrageous that President Trump somehow could give Jensen Huang a clean bill of health when clearly there's not been that conclusion.
+- I think they could have done a better job.
+- We only got this information because of something we've talked about on this show before.
+- something called Section 702 that allows us to listen into foreign individuals abroad
+- We've reviewed some of the basic intelligence.
+- some of the basic intelligence
+- There still remains a number of questions
+- I found not credible that he didn't realize that this- the leakage or direction of his chips into China was going on, and he wasn't aware of it, number one.
+- I found it completely not credible with all the time the president and Jensen Huang have spent together, that he was not aware that the president, his family, and Secretary Lutnick's family were investors at his firm
+- I've got a lot of questions to ask about what kind of assurances that the vice president or others in the administration made to Jensen when those 11 or 12 days when he was removed as CEO
+- In terms of a shield from potential prosecution
+- In terms of a shield or what kind of promises or assurances were made.
+- 70%
+- 70% of all the capital investments being made in our economy are around AI. A lot of this is due to circular financing, where somebody buys chips and then you refinance it. And again, Nvidia has been almost the central bank.
+- a bipartisan bill that would be common sense
+- I'm not saying something is amiss, but we don't have appropriate disclosure. Many of these companies are using what's called special purpose vehicles to try to take the liability off their balance sheets. The rating agencies don't know what's going on.
+- And frankly, even more important than disclosure is the fact that we don't have a safety protocol. That these models are not even tested before they're released.
+- we don't have a safety protocol. That these models are not even tested before they're released
+- Many of the more responsible AI companies, Anthropic, OpenAI, said,
+- please test us first
+- please test us first.
+- Donald Trump, driven in many ways by Jensen Huang, said,
+- we don't need any more rules.
+- categorically wrong.
+- are getting to China, that could then ultimately end up in Russia or Iran, powering an Iranian drone that might be attacking American troops
+- On the most advanced chips? Yes.
+- On some of the equipment that makes chips, there was a major Dutch company that we need to put some better teeth into.
+- had never heard of
+- That is not credible at all
+- That is not credible at all.
+- This company, you know, 42,000 strong, was the most valuable company in the world for a while this year. And give you an example of how they were cavalier. I think they had 26 people total in compliance.
+- cavalier
+- I think they had 26 people total in compliance
+- 26 people total in compliance
+- This I think again comes back to arrogance.
+- he was greeted like a conquering hero
+
+Page history: the Internet Archive's earliest capture, 2026-12-06 17:27:05 UTC (https://web.archive.org/web/20261206172705/https://www.cbsnews.com/news/mark-warner-virginia-democrat-face-the-nation-transcript-12-06-2026/), is earlier than the page's stated update; its transcript equals the page we read apart from the update line and the lists of other transcripts. The capture of 2026-12-07 13:20:58 UTC has the same text as the page we read.

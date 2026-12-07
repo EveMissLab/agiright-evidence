@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000588",
+  "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+  "capturedAt": "2026-12-07T13:19:33Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 749343,
+    "sha256": "36f52c0dbfdcdffbe8038b58520b7d040cc8678b82375d13ac252a99d25caa36",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "22E06A20A00945B022D23EA136C5E4BC",
+      "status": 200,
+      "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 5081,
+      "afterScrollHeight": 5539,
+      "wantedHeight": 5539
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "9c9634046bf436e1a412d5da7a61143de9883191c08f3fdf685db83a4feb7728",
+    "width": 1366,
+    "height": 5539,
+    "bytes": 763849,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 5081,
+    "afterScrollHeight": 5539
+  },
+  "record": {
+    "capturedAt": "2026-12-07T13:19:33Z",
+    "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 749343,
+      "sha256": "36f52c0dbfdcdffbe8038b58520b7d040cc8678b82375d13ac252a99d25caa36"
+    },
+    "finalUrl": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+    "httpStatus": 200,
+    "title": "NSA is weighing restrictions on AI-powered cryptography work: Reuters",
+    "rendered": {
+      "textChars": 7964,
+      "textSha256": "342ba2894284b426e2db68bdce3bd792389e53d3244a6e94a5e03177be902613",
+      "htmlSha256": "f922cdf5b1dbe95ee8051cd09a4891a43a431998a791927af0b22336290cd258"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "9c9634046bf436e1a412d5da7a61143de9883191c08f3fdf685db83a4feb7728",
+      "width": 1366,
+      "height": 5539,
+      "bytes": 763849,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261207050249",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261207050249/https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261207050249/https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+      "timestamp": "20261207050249",
+      "verifiedHttp": 200
+    }
+  }
+}

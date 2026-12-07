@@ -1,0 +1,263 @@
+Latest
+Local News
+Live
+Shows
+Face the Nation
+|
+Full Episodes
+Transcripts
+About Us
+Face The Nation Transcripts
+Transcript: Attorney General Todd Blanche on "Face the Nation with Margaret Brennan," Dec. 6, 2026
+
+Updated on: December 6, 2026 / 2:03 PM EST / CBS News
+
+Add CBS News on Google
+
+The following is the transcript of the interview with Attorney General Todd Blanche that aired on "Face the Nation with Margaret Brennan" on Dec. 6, 2026.
+
+MARGARET BRENNAN: We're joined now by Attorney General Todd Blanche. Good Morning, and it's good to have you here in-person.
+
+AG TODD BLANCHE: Good morning. It's good to be here.
+
+MARGARET BRENNAN: So, was the Nvidia CEO a victim of a Chinese intelligence operation, and has FBI counterintelligence debriefed him?
+
+AG BLANCHE: So, I don't have any- I cannot say whether he was a victim or not. That's not something that we- that we know now. And if there's- to the extent that- that there's investigations ongoing, that's not something that- that I would- I would be able to talk about now. I mean, certainly we know as- as a lot of people have talked about, and as it was talked about on the Hill this- this- this week, that that's something that many governments do, including the Chinese, as far as trying to get people in front of- of- people in government, people, you know, like- like the CEO of Nvidia. But no, I don't have any information to share about whether he was a victim or about whether even again I don't even know that she is a spy, right? So there's assumptions baked into a lot of these inquiries that assume she is a spy. That's an assumption that- that should not be made.
+
+MARGARET BRENNAN: Well, the CIA Director Ratcliffe spoke about this case yesterday out at the Reagan Defense Forum. He said the CIA identified national security concerns and briefed policymakers on them in regard to this contact. He also said that as soon as the CIA collects intel involving an American, they're hands-off, that goes to domestic law enforcement to follow up. The FBI, obviously, component here of DOJ. So, what did you do with the information that the CIA director delivered?
+
+AG BLANCHE: Well, again, so that's- so what- what the director said yesterday, which is true, that of course there's- that there's briefings that happen to Congress, that there's briefings that happen to- to the right people within the government--
+
+MARGARET BRENNAN: And law enforcement.
+
+AG BLANCHE: --and potentially law enforcement, but there is no way that it would- that I can talk about what we've done, if anything, based upon information we learn from the CIA or based upon referrals we get from the CIA because if anything is done, that's part of a criminal investigation potentially, or- or something short of that. And so I can't comment on- on what we've done, if anything. And what the director said yesterday, which again, he wasn't making conclusions or even confirming anything around what they did or didn't do
+
+MARGARET BRENNAN: Right.
+
+AG BLANCHE: --right? And that's the point--
+
+MARGARET BRENNAN: But he said there's a national security concern, which then raises questions about FBI protocols, about how domestic law enforcement handles that heads up.
+
+AG BLANCHE: Absolutely, but the national concerns he was talking about are the fact that there are potentially servers that Nvidia is making that are not allowed to go to China, that end up in China. That is a national security concern, and that's why we've charged 17 individuals for violating our export laws. We are continuing to investigate other companies and individuals. That's the national concern that- that we're addressing here.
+
+MARGARET BRENNAN: But just to put a fine point on it, isn't there value in debriefing Jensen Huang and saying "how long were you in the room with Alice Huang," or "when you left your devices unattended with her- which is something he testified to Congress- what could she have gotten access to?"
+
+AG BLANCHE: Sure. Yes, I'm sure. But again--
+
+MARGARET BRENNAN: Has that happened? Will that happen?
+
+AG BLANCHE: I'm not going to talk about investigations. I mean, he testified--
+
+MARGARET BRENNAN: Well, that's a--
+
+AG BLANCHE: --in front of Congress twice- as he testified twice this week in front of Congress, answered those questions that you're asking. But I- as much as the American people, as much as the media wants to know what we're doing in our investigations, I cannot talk about it. And and by the way for those reasons
+
+MARGARET BRENNAN: Well, it's not what you're doing, but it's- it's whether or not you're doing it at all, I guess is the question here.
+
+AG BLANCHE: So and again--
+
+MARGARET BRENNAN: Is there something being done?
+
+AG BLANCHE: --we talked about that repeatedly that we have multiple ongoing investigations into the- the sale of- so, Nvidia has extreme all kinds of different servers, some of which cannot be sold to China, some which can.
+
+MARGARET BRENNAN: Right.
+
+AG BLANCHE: And so the ones that cannot be sold to China, we- we and- and that's- that's something that is not new over the past three weeks. That's something that's happened for years and years, even before this administration, and so that's the national security concern we're addressing. And yes, we are investigating. We have been investigating. We will continue to investigate. I think that--
+
+MARGARET BRENNAN: On the export control violations potentially?
+
+AG BLANCHE: On anybody who's violating the export control- our export controls.
+
+MARGARET BRENNAN: Because there have been former law enforcement officials, including you know Congressman Fitzpatrick, who was on the show, who said that he's concerned FBI protocols were not abided by here, both in terms of defensive briefings--
+
+AG BLANCHE: Well, if somebody's going to say that--
+
+MARGARET BRENNAN: But also just to say, tell me what- what contact you might have had.
+
+AG BLANCHE: So, but if somebody's going to say that, whether a former FBI official- the question should be, what are your concerns? Because I assure you that the FBI protocols and the FBI- what the FBI should do in these cases, we're doing, as evidenced by the fact that we've charged 17 individuals over the past year-and-a-half. There's ongoing cases right now--
+
+MARGARET BRENNAN: But on the specific case of Nvidia.
+
+AG BLANCHE: When you say on the specific case of Nvidia, what I'm talking about is an American company that's- that's complying with the laws, and that means they need to have a compliance program in place that keeps who they're selling the- the servers to from selling them to places they can't go. And so- so yes, it's not investigations into Nvidia; it's investigations into the servers that end up in China, and so that's not done by Nvidia. That's done by second or third, you know, downstream--
+
+MARGARET BRENNAN: You determined that?
+
+AG BLANCHE: Pardon me?
+
+MARGARET BRENNAN: You've concluded that?
+
+AG BLANCHE: Well, there's charge- there's charged individuals--
+
+MARGARET BRENNAN: That there was no knowledge within Nvidia or any of its executive lineup that this was happening.
+
+AG BLANCHE: Well, no, no. I'm saying that the investigations had led to charges against 17 individuals. So, so- yes, the government believes that it has happened. Indeed, we've charged people for doing it.
+
+MARGARET BRENNAN: Because late Friday, Nvidia said it couldn't file its quarterly report with the SEC because of the ongoing independent investigation they have about Jensen Huang and Megaspeed's former executive, and quote "whether such relationship resulted in any violation of U.S. law." Nvidia says they don't know whether they violated U.S. law or not.
+
+AG BLANCHE: That's not what they said. That's not what they said.
+
+MARGARET BRENNAN: I'm reading you a quote- "whether such relationship resulted in any violation of U.S. law--
+
+AG BLANCHE: They're saying that they're--
+
+MARGARET BRENNAN: --and whether there have been violations of export control rules."
+
+AG BLANCHE: Sure, sure, but that's what the company should do.
+
+MARGARET BRENNAN: Has the U.S. concluded that they have done either of those things?
+
+AG BLANCHE: No, absolutely, positively not, and neither has Nvidia. But because remember what we're talking about here, we're talking about--
+
+MARGARET BRENNAN: Because it sounded like you said they were complying with U.S. law.
+
+AG BLANCHE: Yes. So what I'm saying is that- that what we know about Nvidia is that they have a compliance structure in place that is robust and that does what it needs to do.
+
+MARGARET BRENNAN: Because they just put out a job posting for a chief compliance officer. They seem to be acknowledging--
+
+AG BLANCHE: That's what--
+
+MARGARET BRENNAN: --they have some blind spots.
+
+AG BLANCHE: --does in this country when you lose a--
+
+MARGARET BRENNAN: But they didn't have one.
+
+AG BLANCHE: Yes. Yes, so they had--
+
+MARGARET BRENNAN: They had the general counsel.
+
+AG BLANCHE: So listen, they had over- they had 30 some individuals, according to- to public testimony and public statements from the company that did this kind of work. What we know from what the Department of Justice knows, from the charge cases, and this is all public information, is that these- these other companies commit fraud. So they- they have false statements. They'd lie to Nvidia about where the servers are going, they- there's evidence that they submit made up photographs around the servers to Nvidia to say "trust us we're- we're doing the right thing" and we now know that they weren't. And so the question is whether Nvidia's controls that they have in place--
+
+MARGARET BRENNAN: Yeah.
+
+AG BLANCHE: --are sufficient. Okay, that's a question that- that the company should always be looking at.
+
+MARGARET BRENNAN: Yes.
+
+AG BLANCHE: It's certainly a question that Commerce looks at, and that should continue to happen. 
+
+MARGARET BRENNAN: When will you conclude whether or not MegaSpeed has been doing this, been that pass-through operation, potentially, to China?
+
+AG BLANCHE: So when the investigation is over, so the way these--
+
+MARGARET BRENNAN: How close are we?
+
+AG BLANCHE: Pardon me?
+
+MARGARET BRENNAN: How close are we on that investigation?
+
+AG BLANCHE: Well, there's prosecutors, there's federal agents working on this case. I'm not going to put them on the clock because these- these investigations are complicated, they involve, obviously, evidence outside the country, and so it'll be concluded when the investigation is over. And if there's evidence of a crime, of course we're going to bring charges whether it's--
+
+MARGARET BRENNAN: --Against Megaspeed potentially?
+
+AG BLANCHE: Well- well, you're saying the company. Against individuals, for sure, if we have evidence that individuals committed crimes, and sometimes against the company. It depends on the circumstances.
+
+MARGARET BRENNAN: So, has Jensen Huang or any Nvidia official been offered a pardon or any form of shield from prosecution?
+
+AG BLANCHE: I'm not aware of any- anything of the sort.
+
+MARGARET BRENNAN: You're not aware, but the president theoretically could've offered--
+
+AG BLANCHE: Well, you would have to ask. So, I am not aware. And so, when you say, "Is there a pardon?" No, I have no evidence- By the way, he hasn't been charged with a crime-- 
+
+MARGARET BRENNAN: --Right. But he was-- 
+
+AG BLANCHE: --so when I say I'm not aware, it's based upon everything I know. 
+
+MARGARET BRENNAN: He hasn't been charged with a crime at all, absolutely. But he was also reinstated to a job while an investigation is ongoing that has not yet been concluded as to what he did or didn't do. I mean, that's what his company just testified to the SEC--
+
+AG BLANCHE: Well I haven't said that, that's not what I said. That's what the company said
+
+MARGARET BRENNAN:  I'm saying what Nvidia said to the SEC, 
+
+AG BLANCHE: Yes, right.
+
+MARGARET BRENNAN: Here's what President Trump said on CNBC on November 23rd.
+
+PRESIDENT DONALD TRUMP: I felt very strongly that he should come back, and we've done a very thorough investigation, and the investigation showed that he did, I mean, he had bad judgment having to do with somewhat unrelated incidents, but he did nothing wrong. 
+
+MARGARET BRENNAN: The president said there was a very thorough investigation. When was that very thorough investigation completed?
+
+AG BLANCHE: I mean,it's happened for weeks and weeks, months and months in advance of the media. This wasn't a new — the investigation into the companies that Nvidia sells its servers to is ongoing for years and years, even before even before this administration. And so, when the president talks about what information the Department of Justice has, and the rest of the federal government, Commerce Department, the intelligence communities, that that exonerates him, that's exactly what he's talking about. What we have now. That doesn't mean that we won't learn information tomorrow or next week, and if it does, we'll reassess. But again—
+
+MARGARET BRENNAN: Reassess possibly bringing charges against Jensen Huang?
+AG BLANCHE: Well, that's not a reassessment because that would mean we learned new information. 
+
+MARGARET BRENNAN: Because the president said he did nothing wrong. If you do learn, he did do something wrong will--
+
+AG BLANCHE: Well, of course, whether it's anybody in this country, if we learn that some, if we learn later. But again, there's a difference between what I learned tomorrow or next week and what I know now or what I knew when I spoke with the president of the United States. And it is incredibly inappropriate, whether you're a member of Congress, whether you're a member of the media, or a citizen to prejudge somebody like that without evidence.
+
+MARGARET BRENNAN: Well, the president judged there that he had done nothing wrong. 
+
+AG BLANCHE: Correct. 
+
+MARGARET BRENNAN: And one thing we keep hearing is that this executive is one of one. No one else can do what he did. That sounds like there is a predicate here to say he needs to be treated differently than everyone else.
+
+AG BLANCHE: I don't think that that's the case at all. I think he—That's not exact—That's nothing like what President Trump said. 
+
+MARGARET BRENNAN: He was put back in a position without an investigation being concluded by his own company, even— (CROSSTALK)
+
+AG BLANCHE: So that's the decision that that board made— (CROSSTALK)
+
+MARGARET BRENNAN: And that own company cited advice from the president and the vice president. The vice president apparently called, according to Jensen Huang, and told the board that reinstating him would not pose a national security risk, and that the DOJ felt there was no evidence of him doing unlawful things. Is that your conclusion?
+
+AG BLANCHE: Again—
+
+MARGARET BRENNAN: Is that what you told the president? 
+
+AG BLANCHE: I keep on saying this over and over again. Nvidia, up to this point today, is a good corporate citizen, and what that means is that it's a phenomenal American company that is complying with our laws. If we learn that anybody at Nvidia has committed a crime, whether it's their CEO or someone lower, they will be charged. But I don't have that information right now, and neither do the prosecutors that work in the Department of Justice. That doesn't mean that we might not learn something tomorrow or next week or next month. What it means is that when somebody says, "Is this company cooperating? Is this company—do they have a compliance program in place that is robust enough to stop bad actors from posing threats to our national security." And the answer to this point is yes to that. Now it might change, but that's the answer today.
+
+MARGARET BRENNAN: Okay, all right. Mr. Attorney General, thank you for your time this morning. We'll be right back. Stay with us. 
+
+Face The Nation Transcripts More
+Full transcript of "Face the Nation with Margaret Brennan," Dec. 6, 2026
+Transcript: Hugging Face CEO Clement Delangue on "Face the Nation with Margaret Brennan," Dec. 6, 2026
+Transcript: Sen. Mark Warner on "Face the Nation with Margaret Brennan," Dec. 6, 2026
+Transcript: Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner on "Face the Nation with Margaret Brennan," Dec. 6, 2026
+Go deeper with The Free Press
+Jensen Huang’s Downfall Isn’t Just About Sex
+Jensen Huang Is Too Big to Fail
+
+In:
+
+Todd Blanche
+
+© 2026 CBS Interactive Inc. All Rights Reserved.
+
+AG Todd Blanche says he's seen "no evidence" Nvidia's Jensen Huang has been offered a pardon
+
+(11:38)
+
+Transcript: Sen. Mark Warner on "Face the Nation with Margaret Brennan," Dec. 6, 2026
+Transcript: Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner on "Face the Nation with Margaret Brennan," Dec. 6, 2026
+"Face the Nation with Margaret Brennan" guests for Dec. 6, 2026
+Jensen Huang’s Downfall Isn’t Just About Sex
+Featured
+Politics News
+Iran War Latest
+NFL Scores
+College Football Rankings
+Follow Us On
+YouTube
+Facebook
+Instagram
+X
+Privacy
+Privacy Policy
+Terms of Use
+Minors' Privacy Policy
+More from CBS News
+Newsletters
+Podcasts
+Download Our App
+Brand Studio
+Sitemap
+Company
+About Paramount
+Advertise With Paramount
+Join Our Talent Community
+Help
+Feedback
+Contact the Ombudsman
+
+Copyright ©2026 CBS Interactive Inc. All rights reserved.

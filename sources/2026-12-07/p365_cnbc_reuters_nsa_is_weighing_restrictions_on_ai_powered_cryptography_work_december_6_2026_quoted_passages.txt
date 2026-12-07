@@ -1,0 +1,47 @@
+Source: https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html (CNBC, the page's title ends with ": Reuters"; page metadata names the author as Reuters; published 2026-12-06T22:41:45+0000, last updated 22:50:16+0000)
+Fetched: 2026-12-07 21:07 (Taipei) by script, 749,342 bytes, SHA-256 c41c1f617765e50a78a5bf5b8fd545a65cafd5d3b71ceed834033a2a0e915e62.
+Only the passages that topic 588 (from this page and from the two statements it is read beside) quotes.
+
+- NSA is weighing restrictions on AI-powered cryptography work
+- The U.S. National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with the matter, amid mounting concern over the ability of AI to find weaknesses in the encryption algorithms that underpin the digital economy.
+- sweeping restrictions on AI-powered cryptography research by AI companies
+- The potential rules include requiring U.S. government-issued security clearances for sensitive cryptography work by people in the AI industry and steps to limit the ability of commercial AI users to find weaknesses in cryptographic algorithms, according to the sources, who spoke on condition of anonymity.
+- clearance
+- As part of the effort, the NSA is considering a requirement that the spy agency get a first look at any significant findings in AI-backed code-breaking work, the sources said.
+- Alphabet's Google, OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, the sources said.
+- have already paused
+- pause
+- paused
+- Google effectively brought its cryptography research to a standstill in November, the sources said. Anthropic has been in a holding pattern on such work since October, according to one of the sources.
+- The NSA has shared its proposed rules with AI companies, the sources said.
+- Reuters could not determine whether the proposals are envisioned as formal requirements by the U.S. government and, if so, how they would be imposed or which agency would ultimately police them. Reuters also could not establish how widely the NSA has planned to apply the rules.
+- The Information news outlet reported last Monday that OpenAI also recently paused potential cryptography breakthroughs
+- The New York Times reported on Thursday that the pauses at OpenAI and Anthropic were implemented at the behest of the NSA
+- The pause at Google and the NSA's plans for more stringent restrictions on cryptographic research have not previously been reported.
+- The NSA, OpenAI, Anthropic and Google did not immediately respond to requests for comment.
+- Reuters could not ascertain how the NSA would enforce a security clearance requirement.
+- historically has been the arm of the U.S. government that has guarded against the proliferation of American technology and cryptography
+- did not immediately respond to a request for comment.
+- the most stringent U.S. restriction on cryptographic technology since the 1990s
+- follows an announcement, made on Wednesday, by the NSA and U.S. tech firms that one or more important cryptographic protocols were weaker than previously believed.
+- protocols
+- weaker
+- The U.S. government nationalizing AI-enabled encryption research will not protect national security,
+- There is no way to maintain a monopoly over math.
+- no way
+- AI researchers and cryptographers have voiced frustration at the pause in work at AI companies, according to the two sources.
+- The pause has cost nearly two months at Anthropic, one of the sources said, noting that some estimates put the power and abilities of China's AI models at only 90 days behind their American counterparts. The other source said that some non-American cryptographers face the prospect of seeing their own work classified in such a way that they themselves would be forbidden from accessing it.
+- would either be forced to seek exemptions or restrict key research to American staff if the NSA rules take effect.
+- have put restrictions on both their internal and public-facing models to prevent them from finding new weaknesses in cryptography
+- added
+- slowing legitimate research will not prevent adversaries from making similar discoveries.
+- The problem with the NSA is you never know whether it is the sword or the shield calling the shots,
+- Recently, American SI companies have disclosed discoveries that impact the security of some cryptography currently in use.
+- recent SI advances do not present an immediate and widespread threat to that cryptography
+- AI is advancing quickly, and American labs are not the only research labs.
+- As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week,
+- Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.
+
+The quotations from the two statements are read from the copies saved on 2026-12-06 and 2026-12-07 of https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities (the same body as the PDF on whitehouse.gov), https://www.anthropic.com/news/joint-statement-cryptography and https://openai.com/index/joint-statement-recent-advances-cryptography/; the full passages of those pages that earlier entries quote, with the files' SHA-256, are in p359 and p360.
+
+Page history: the Internet Archive capture stamped 2026-12-07 05:02:49 UTC (https://web.archive.org/web/20261207050249/https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html), opened on 2026-12-07 (Taipei); every line of its text longer than 40 characters equals the page we read; the lookup found no earlier capture.
