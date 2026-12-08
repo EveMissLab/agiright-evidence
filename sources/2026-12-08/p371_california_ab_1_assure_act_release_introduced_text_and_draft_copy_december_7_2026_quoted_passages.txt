@@ -1,0 +1,32 @@
+Sources: https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform (release of December 7)
+https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1 (introduced text, parts read in a connected browser)
+https://sd18.senate.ca.gov/sites/sd18.senate.ca.gov/files/pdf/AB%201%20Language.pdf (draft copy marked BACKED 12/06/26)
+Release fetched: 2026-12-08 22:53 (Taipei) by script, 39,429 bytes, SHA-256 cead0125e02d3e0a799f4b21a5dc95139655e78f90c066cf78a5f917bd5a7e23.
+PDF fetched: 2026-12-08 22:54 (Taipei) by script, 768,917 bytes, SHA-256 57480849560d73c59b3e6bb180632053d7989ffea940fd5977d2c3f1040171dd.
+Only the passages that the entries quote.
+
+- in the aftermath of the OpenAI/Hugging Face incident
+- slow down the pace of acceleration
+- right away
+- can be acted on after the state’s 30-day in-print rule
+- Frontier model
+- possesses, or is reasonably likely to possess, one or more dangerous capabilities regardless of the quantity of computing power used to train the model
+- possesses, or is reasonably likely to possess, one or more dangerous capabilities regardless of the quantity of computing power used to train the model.
+- incurred more than one hundred million dollars ($100,000,000) in expenditures
+- without active and continuous human oversight
+- without active and continuous human oversight.
+- Suspend the research, development, assessment, use, and release of frontier models
+- to ensure the likelihood of a catastrophic risk materializing is negligible
+- A large frontier developer shall not use or release a frontier model in a manner that could foreseeably affect a third party until an embedded evaluator has completed an evaluation and submitted a report pursuant to this subdivision.
+- Cease research, development, assessment, use, or release
+- Cease research, development, assessment, use, or release of a frontier model under the developer’s control.
+- does not include a person that together with its affiliates incurred less than ten million dollars ($10,000,000) in expenditures
+- ____ percent of the frontier developer’s global annual revenue
+- safety investment ratio
+- recast the TFAIA as the AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act
+- an employee, former employee, contractor, subcontractor, unpaid advisor, board member, or corporate officer
+- at least _____ dollars
+- No.
+- BACKED 12/06/26
+
+The Legislative Counsel's digest of the draft copy and of the introduced version on the Legislature site are the same, letter for letter and digit for digit.

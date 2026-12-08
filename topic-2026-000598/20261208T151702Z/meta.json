@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000598",
+  "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
+  "capturedAt": "2026-12-08T15:17:02Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 54559,
+    "sha256": "3bb989bbd75bd31f833e1cf278bee4ad3d34df748d6da8d7f72fd5a820cb5a71",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "4C11FEC6CDD431F8879BAB176DAB8D70",
+      "status": 200,
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 3802,
+      "afterScrollHeight": 3802,
+      "wantedHeight": 3802
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "42b5ec37e15428119cecfe205b8c6ccfcbc4753c51fd84c986ea37ebdbab1395",
+    "width": 1366,
+    "height": 3802,
+    "bytes": 1058417,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 3802,
+    "afterScrollHeight": 3802
+  },
+  "record": {
+    "capturedAt": "2026-12-08T15:17:02Z",
+    "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 54559,
+      "sha256": "3bb989bbd75bd31f833e1cf278bee4ad3d34df748d6da8d7f72fd5a820cb5a71"
+    },
+    "finalUrl": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
+    "httpStatus": 200,
+    "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Tim Teter Transcribed Interview | Republican Foreign Affairs Committee",
+    "rendered": {
+      "textChars": 5461,
+      "textSha256": "2803bf0f92b99a529d744811e10da93512274ccf4fe623bf7f5e44b448a7bd76",
+      "htmlSha256": "63ed23fd637736bfa14322397d57344cd02a844b40bd1603bae376a89ef2e9ec"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "42b5ec37e15428119cecfe205b8c6ccfcbc4753c51fd84c986ea37ebdbab1395",
+      "width": 1366,
+      "height": 3802,
+      "bytes": 1058417,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261207231929",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261207231929/https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261208151723/https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
+      "timestamp": "20261208151723",
+      "verifiedHttp": 200
+    }
+  }
+}

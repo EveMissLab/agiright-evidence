@@ -1,0 +1,19 @@
+Sources: https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27 (introduced text, read in a connected browser)
+https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure
+Release fetched: 2026-12-08 22:53 (Taipei) by script, 43,370 bytes, SHA-256 385ef78785041dcff3f081d58848b17c30ef70846f244a1e4b52073dc2d461dd.
+Only the passages that the entries quote.
+
+- Very large frontier developer
+- frontier visibility report
+- necessary to prevent critical capability escalation
+- incurred more than one billion dollars ($1,000,000,000) in expenditures
+- whether or not the frontier model has been released
+- initiated and executed by a frontier model without human direction or approval for that specific activity
+- shall not use more than ____ percent of the total computing power
+- ____ days
+- by July 1, 2027
+- Once AI is building AI, it will be too late to step in
+- both a speedometer and a brake
+- subject to independent verification
+- consideration of less burdensome alternatives
+- rescinded once the conditions that justified them no longer exist

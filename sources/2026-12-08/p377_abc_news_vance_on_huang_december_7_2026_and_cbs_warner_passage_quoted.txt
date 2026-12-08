@@ -1,0 +1,8 @@
+Sources: https://abcnews.com/Politics/vance-huang-investigation-relationship-alleged-chinese-spy/story?id=138732870 (ABC News, December 7)
+https://www.cbsnews.com/news/mark-warner-virginia-democrat-face-the-nation-transcript-12-06-2026/ (see p367)
+ABC page fetched: 2026-12-08 22:59 (Taipei) by script, 205,683 bytes, SHA-256 c019135722c1980e255fe71dce51cd9754c1073430fe078d7ae03d4ec30f9555.
+Only the passages that the entries quote.
+
+- The simple fact is, I think [Attorney General] Todd Blanche would confirm, is that Jensen Huang is not under an investigation, and he hasn't been
+- had never heard of
+- I think they had 26 people total in compliance.

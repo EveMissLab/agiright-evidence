@@ -1,0 +1,17 @@
+Source: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+Fetched: 2026-12-08 22:53 (Taipei) by script, 158,925 bytes, SHA-256 22abe2d8e57f6263b823d5de4fa0fd5d518d638f66bced138b64f4a4f4233cda.
+Only the passages that the entries quote.
+
+- AI safety can’t wait
+- to pass comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027
+- The AI sector will not save itself
+- keep rushing forward
+- adopt, as an experiment, a short waiting period
+- there should be clear limits on the ability of private parties to deploy AI applications that are designed to break encryption.
+- autonomous recursive self-improvement with unlimited amounts of compute at the frontier of model training, in which AI drives successive rounds of building more capable AI systems without meaningful human primacy or oversight, would create fundamentally greater risks and needs to be put off limits.
+- including mandatory government evaluations
+- explicit legal authority for the government to halt and delay the release of a model that is deemed too dangerous
+- explicit legal authority for the government to halt and delay the release of a model that is deemed too dangerous and to require additional safety improvements before a model’s public availability.
+- including in the vital open-weight ecosystem
+- This was critical with the Mythos and Fable releases earlier this year
+- Controls that sit outside the model

@@ -1,0 +1,9 @@
+Source: https://storage.courtlistener.com/recap/gov.uscourts.cand.485993/gov.uscourts.cand.485993.1.0.pdf (Case 5:26-cv-15533, filed 2026-12-07)
+Fetched: 2026-12-08 22:54 (Taipei) by script, 5,045,472 bytes, SHA-256 ef205f3e4185cdafd7cf73d319db094456cefc98f80c987642269bd383cc053e.
+The Internet Archive capture of 2026-12-08 13:12 UTC is the same file.
+Only the passages that the entries quote.
+
+- relies on large-language models (“LLMs”) that were built by copying and using The Times’s copyrighted news articles
+- grounding
+- brows[ed] the page directly to bypass the paywall and retrieve the full text.
+- destruction under 17 U.S.C. § 503(b) of all Grok or other LLM models and training sets that incorporate Times Works

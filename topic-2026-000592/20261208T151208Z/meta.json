@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000592",
+  "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB29",
+  "capturedAt": "2026-12-08T15:12:08Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 5692,
+    "sha256": "6a8d4b97206c543d2f7aef3652c67103206402c9cccac0b0659b31dd127854ef",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "8E04AF14D707BCB7DC9FBF990A213DEA",
+      "status": 403,
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB29",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "592f61c14429c7c717342de94c1b706e5d467beb4fe71d73cef5ffd583c74cba",
+    "width": 1366,
+    "height": 900,
+    "bytes": 30863,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-08T15:12:08Z",
+    "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB29",
+    "raw": {
+      "status": 403,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 5692,
+      "sha256": "6a8d4b97206c543d2f7aef3652c67103206402c9cccac0b0659b31dd127854ef"
+    },
+    "finalUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB29",
+    "httpStatus": 403,
+    "title": "Just a moment...",
+    "rendered": {
+      "textChars": 274,
+      "textSha256": "832d13dbe239cdf73ed67efe7e830548cca7c77d73edbf21e5a2e64782497b3d",
+      "htmlSha256": "0580b9f6f8d4515427d025a9b8fe2a09d364f7e2def08aabbd17558cf8c4ff0f"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "592f61c14429c7c717342de94c1b706e5d467beb4fe71d73cef5ffd583c74cba",
+      "width": 1366,
+      "height": 900,
+      "bytes": 30863,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 520 -- Wayback Machine Keep the news in the Wayback Machine. Sign Fight for the Future's letter . Close banner Please Don't Scroll Past This Can you chip in? The Wayba"
+    }
+  }
+}

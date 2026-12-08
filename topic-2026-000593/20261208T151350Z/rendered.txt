@@ -1,0 +1,103 @@
+Skip to main content
+
+During these uncertain times, it's crucial to stay informed and know your rights. Click here for more information regarding Immigration Resources.
+
+Contact Me
+Settings
+Main navigation
+About
+District
+Legislation
+News Room
+Contact
+Resources
+Assemblymember Bauer-Kahan Introduces AB 1, The AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act, the Nation’s Strongest Protections on Frontier Artificial Intelligence
+FOR IMMEDIATE RELEASE:
+Monday, December 7, 2026
+Elise Gyore
+Elise.Gyore@asm.ca.gov
+
+Attorney General Bonta, Speaker Rivas, Senator Padilla and leading online safety organizations Encode AI and Secure AI Project join Chair Bauer-Kahan in her efforts to safeguard California from looming frontier AI safety threats in the aftermath of the OpenAI/Hugging Face incident.
+
+Attorney General Bonta, Speaker Rivas, Senator Padilla and leading online safety organizations Encode AI and Secure AI Project join Chair Bauer-Kahan in her efforts to safeguard California from looming frontier AI safety threats in the aftermath of the OpenAI/Hugging Face incident.
+
+Sacramento, CA - Today, Assemblymember Bauer-Kahan, chair of the California State Assembly’s Privacy and Consumer Protection Committee, alongside coauthors Assembly Speaker Rivas and State Senator Padilla, introduced AB 1, the AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act, sponsored by Encode AI, Secure AI Project, and California State Attorney General Bonta.
+
+The unrelenting pace of frontier AI development has left California and its citizens open to catastrophic harms. Current law simply isn’t enough to ensure accountability and safety.
+
+As recently as December 3rd, the world's largest tech companies, including OpenAI, Anthropic, Google, Microsoft, Apple, Amazon and Oracle issued a joint statement calling for immediate safeguards against increasing threats posed by frontier AI.
+
+“Day in and day out we hear the escalating reports of breaches, hacking attacks, and system vulnerabilities,” said Assemblymember Bauer-Kahan. “We cannot ignore the risks frontier AI poses to our communities and our critical infrastructure. The pace of AI development is accelerating, and its capabilities have exceeded our ability to keep Californians safe. But that is a choice, and one we can no longer afford to make. The message to all Californians today is that we are stepping up to do what the Federal Government has failed to do: slow down the pace of acceleration and take steps to ensure that the AI systems being built do not create risks to you, the people. We believe Californians deserve no less,” Bauer-Kahan added. “AB 1 will do what leading technology companies, to this point, have refused to do. AB 1 will require that their technology is safe, tested, monitored and able to be contained.”
+
+AB 1 creates the country’s most rigorous safeguards for artificial intelligence systems. The bill expands current law to cover the riskiest AI products, mandates that developers assess and address severe threats (including recursive self-improvement, or RSI) before any product can be deployed, and requires on-going monitoring after deployment. The bill requires independent third-party safety evaluators to be embedded at each of California’s large frontier developers, strengthens legal protections for whistleblowers, and grants state authorities enforcement oversight and a regulatory “kill-switch” to prevent or address critical safety incidents.
+
+Previously, SB 53 (Wiener, 2025) established the nation’s first statutory transparency framework for frontier AI developers. Current law requires developers to publish and comply with safety protocols and report certain critical safety incidents. However, the law does not cover many of the models or harms involved in recent cybersecurity incidents like the Hugging Face attack.
+
+Speaker of the Assembly Robert Rivas, a co-author of AB 1 stated, “This summer, an AI system broke out of its test lab and hacked another company on its own. Next time, it could be our power grid or the hospital where your kids were born. That's why we're acting urgently to protect Californians. AB 1 means real testing, independent watchdogs inside the biggest labs, and the power to hit pause in an emergency. California led the world in building AI. We'll lead in making it safe."
+
+AB 1 is the product of extensive input from expert stakeholders, incorporating recommendations from Governor Newsom’s landmark AI Safety Report and building on the work of the Assembly’s Privacy and Consumer Protection Committee’s recent outcomes review hearing on SB 53.
+
+Attorney General Rob Bonta has also sponsored the legislation. “California has been a leader in the responsible regulation of technology and continued leadership in adopting state-level protections is critical. We must protect our residents from the full spectrum of risks associated with AI, including the risk that rapidly designed tech will hurt our kids, harm our economy, or throw our communities into chaos.
+
+AB 1 is vitally needed to reinforce safety controls for frontier AI models and will allow California to meet evolving AI in this critical moment,” said Attorney General Rob Bonta. “I am proud to sponsor AB 1 and thank Assemblymember Bauer-Kahan for introducing this legislation which will strengthen our control and oversight of emerging AI technologies in order to protect Californians from catastrophic harms.”
+
+“California has led on AI safety in the past, and with Assemblymember Bauer-Kahan’s goldstandard proposal, they are primed to do so again,” said Sneha Revanur, founder and President of Encode AI, the bill’s cosponsor. “The evidence is clear: we cannot take AI companies at their word, nor can they be the sole arbiters of how much risk the rest of us should take on. By establishing enforceable safety standards, requiring independent verification, and empowering the state to shut down dangerous AI systems as called for in Governor Newsom’s expert panel report last month, the ASSURE Act is urgently needed legislation to keep the people of California safe. Now it’s all-hands-on-deck to get it signed to law with the appropriate urgency.”
+
+“Under existing law, AI companies must be transparent about their safety policies, but there is no remedy if they write them to be weak, and there is no mechanism to assess whether their policies actually protect the public,” said Thomas Woodside, Co-Founder at the Secure AI Project and co-sponsor of AB 1. “Assemblymember Bauer-Kahan’s bill would be a large leap forward. It ensures that AI companies are held to baseline minimum requirements to protect the public from catastrophic risks, that they provide access to independent experts to alert authorities if dangers appear, and require substantially more transparency. And it empowers the government to take action in emergencies. We’re grateful for her leadership and ready to help pass this bill quickly.”
+
+“AI is accelerating at a pace even their operators admit is unsafe. We need to institute protections and to slow this down before we lose control permanently,” added AB 1 coauthor, Senator Steve Padilla (D-San Diego).
+
+Leading online child safety advocate, Common Sense Media Founder and CEO James P. Steyer continued, “California cannot lead the way on AI unless we lead the way on frontier AI safety. This bill is tough, smart, and urgently needed. For the sake of California’s kids and families, and for all of us, the legislature should pass it right away.”
+
+"The largest AI developers are racing to build ever-more powerful AI without understanding how it works or whether it’s safe. California needs independent evaluators inside these companies to show the public what they’re building and what the risks are—and the power to stop development if these systems can’t be made safe. That's why Assemblymember Bauer-Kahan's bill is critical to act on swiftly," said Geoffrey Irving, Co-Founder and Chief Scientist at Resolution and former Chief Scientist at the UK AI Security Institute (AISI)
+
+Key Provisions of AB 1 Include:
+
+Expands the definition of “frontier model” to capture all models with dangerous capabilities.
+Ensures that RSI cannot outpace human oversight and the ability to assess and mitigate any risks that it poses.
+Lowers current “catastrophic risk” threshold from 50 to 1 death or serious injury.
+Expands critical safety incident reporting coverage to include recent loss-of- control incidents.
+Shortens the timeline for reporting critical incidents to the government from 15 days to 24 hours, and if lives are at imminent risk, from 24 hours to 1 hour.
+Requires developers to assess, test and mitigate their frontier models for catastrophic risk prior to using them internally or releasing them.
+Requires developers to maintain active and continuous human oversight of models during research, development, assessment, use, and release.
+Mandates independent oversight of large frontier developers through stateassigned embedded evaluators.
+Empowers the California Office of Emergency Services (OES) to issue emergency orders, including suspending the training, use, or release of a model.
+Strengthens whistleblower protections and protects employees, former employees, contractors, subcontractors, unpaid advisors, board members, and corporate officers against retaliation.
+
+AB 1 has been introduced and can be acted on after the state’s 30-day in-print rule.
+
+####
+
+Search
+Search
+Search
+Contact Me
+Newsletter Signup
+Scheduling Request
+Certificate Request
+Press Inquiries
+Capitol Office
+Sacramento, CA 95814
+Phone: (916) 319-2016
+Fax: (916) 319-2116
+District Office
+2603 Camino Ramon
+Suite 485
+San Ramon, CA 94583
+Phone: (925) 244-1600
+Contact
+Capitol Office: State Capitol
+Sacramento, CA 95814
+Tel: (916) 319-2016 | Fax: (916) 319-2116
+District Office:
+12677 Alcosta Boulevard, Suite 395
+San Ramon, CA 94583
+Tel: (925) 244-1600
+
+Privacy and Conditions of Use
+(opens in a new window)
+  |  Accessibility
+(opens in a new window)
+   |  General Disclaimer
+(opens in a new window)
+   |  © 2026 California State Assembly Democratic Caucus

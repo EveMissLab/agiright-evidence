@@ -1,0 +1,15 @@
+Sources: https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB11 and ...SB13 (introduced texts, read in a connected browser)
+https://sd05.senate.ca.gov/news/mcnerney-introduce-bills-pause-self-improving-ai-strengthen-human-oversight-ai-development
+Release fetched: 2026-12-08 22:53 (Taipei) by script, 41,740 bytes, SHA-256 c38644fa1dbcb81876b739203c646c6bc06ce2163614009e9368f2a8fadd08c0.
+Only the passages that the entries quote.
+
+- California-domiciled frontier developer
+- without documented human evaluation and explicit authorization
+- shall immediately pause and refrain from all training, fine-tuning, or commercial deployment activities utilizing an automated process by which a frontier model iteratively modifies its own source code, model weights, or architecture, or trains a successor frontier model, without documented human evaluation and explicit authorization prior to executing each subsequent training iteration, regardless of the geographic location of the computing infrastructure used to conduct those activities.
+- access to company data, models, systems, employees, training environments, and records, including physical access when needed
+- access to company data, models, systems, employees, training environments, and records, including physical access when needed.
+- shall not edit, redact, or delay the submission
+- designed to function even if the frontier developer’s normal controls fail
+- not greater than ____ dollars ($____)
+- would temporarily halt self-improving AI
+- Even some major AI developers, including Anthropic, are calling for federal action to slow AI development and are delaying work on their own advanced models because of safety concerns.

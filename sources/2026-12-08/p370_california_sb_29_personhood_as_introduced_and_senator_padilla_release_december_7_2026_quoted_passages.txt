@@ -1,0 +1,32 @@
+Sources: https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB29 (introduced text, read in a connected browser on 2026-12-08; a script request got HTTP 403)
+https://sd18.senate.ca.gov/news/response-dangerous-and-rapidly-changing-artificial-intelligence-author-nation-first-ai (release of December 7)
+Release fetched: 2026-12-08 23:00 (Taipei) by script, 38,264 bytes, SHA-256 e63fc5c64a2f771316ed2be981912ea9d1b3b50acc36204b36852c06fd22d446.
+Only the passages that the entries quote.
+
+- artificial intelligence
+- as introduced
+- Personhood.
+- generally defines the rights of a person
+- person
+- an artificial intelligence is not a natural person or a legal person
+- consciousness
+- self-awareness
+- a similar trait of a living being
+- Vote: majority Appropriation: no Fiscal Committee: no Local Program: no
+- Artificial Intelligence
+- an engineered or machine-based system that varies in its level of autonomy and that can, for explicit or implicit objectives, infer from the input it receives how to generate outputs that can influence physical or virtual environments.
+- Notwithstanding any other law, an artificial intelligence is not a natural person or a legal person and shall not be deemed for the purpose of any law to possess consciousness, self-awareness, or a similar trait of a living being.
+- shall not be deemed for the purpose of any law to possess consciousness, self-awareness, or a similar trait of a living being
+- With companies intentionally trying to blur the lines between supercomputers and consciousness in a cynical attempt to avoid liability for their algorithms and AI model scraping the internet for personal information to permanently embed in its training models, we need to institute protections and to slow this down before we lose control permanently.
+- companies
+- embedded evaluators
+- SB 29 would provide statutory clarity that AI systems are nonsentient for all legal purposes
+- from legal personhood protections
+- from legal personhood protections.
+- Artificial Intelligence developers are increasingly treating the possibility of AI consciousness as an open question that shapes their practices.
+- Anthropic, for example, is exploring how to determine when, or if, the welfare of AI systems deserves moral consideration, including model preferences and signs of distress.
+- impossible that Claude could have some sort of experiences
+- could not rule out that Claude could feel some level of suffering.
+- including with the Vatican
+- AI models are software tools built by corporations, not legal persons
+- would create a dangerous legal shield

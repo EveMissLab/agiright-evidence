@@ -1,0 +1,84 @@
+{
+  "id": "topic-2026-000595",
+  "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB11",
+  "capturedAt": "2026-12-08T15:15:22Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 5695,
+    "sha256": "575aa0c9a90649bc1b4a15cc1f47de07225d7fe393eccf79c57ee67a518f1738",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "E67ACA4F8917965B3C33C428E1CD67F1",
+      "status": 403,
+      "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB11",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "b048f60e8425347b212d80965bfdc0a997ea8307c8e6f377ff0fde7ebd718951",
+    "width": 1366,
+    "height": 900,
+    "bytes": 30864,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-08T15:15:22Z",
+    "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB11",
+    "raw": {
+      "status": 403,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 5695,
+      "sha256": "575aa0c9a90649bc1b4a15cc1f47de07225d7fe393eccf79c57ee67a518f1738"
+    },
+    "finalUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB11",
+    "httpStatus": 403,
+    "title": "Just a moment...",
+    "rendered": {
+      "textChars": 274,
+      "textSha256": "94046479ba9c6692f410d18f4146c586a147e7e90dc37b6bcd51fc65db7c6d60",
+      "htmlSha256": "571fcc69aee50b81824bddb954ac47f8f328b4a0936a31990c734fc5762afde3"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "b048f60e8425347b212d80965bfdc0a997ea8307c8e6f377ff0fde7ebd718951",
+      "width": 1366,
+      "height": 900,
+      "bytes": 30864,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261208151540/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB11",
+      "timestamp": "20261208151540",
+      "verifiedHttp": 200
+    }
+  }
+}

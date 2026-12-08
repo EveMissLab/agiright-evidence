@@ -1,0 +1,112 @@
+Skip to main content
+ABOUT
+»
+Chairman Brian Mast
+Jurisdiction
+Committee Rules
+Membership
+Minority Site
+Fellowships
+Internships
+Contact Us
+NEWS
+»
+Press Releases
+SCHEDULE
+»
+Hearings
+»
+All Hearings
+Markups
+»
+All Markups
+SUBCOMMITTEES
+»
+Full Committee
+Africa Subcommittee
+East Asia And Pacific Subcommittee
+Europe Subcommittee
+Middle East And North Africa Subcommittee
+Oversight And Intelligence Subcommittee
+South And Central Asia Subcommittee
+Western Hemisphere Subcommittee
+RESOURCES
+»
+Report Waste, Fraud, And Abuse
+Home
+News
+Press Releases
+Chairmen Mast and Moolenaar Release Complete Transcript of Tim Teter Transcribed Interview
+December 7, 2026
+Press Release
+
+Washington, D.C. - Today, House Foreign Affairs Committee Chairman Brian Mast and Select Committee on the CCP Chairman John Moolenaar released the transcript of the December 2, 2026, transcribed interview with NVIDIA General Counsel Tim Teter, conducted under oath before the Chairmen of both committees.
+
+"While we appreciated Tim Teter's candor in his answers, his explanations left us with more questions on how Jensen Huang was running his company," said Chairmen Mast and Moolenaar. "It is clear there are real questions on whether NVIDIA maintained basic export control compliance systems and if Mr. Huang was having NVIDIA take improper actions on behalf of Megaspeed and Alice Huang. From engaging with the U.S. government in response to Alice Huang's request for information on the Singapore government's investigation into Megaspeed to helping Chinese companies like Alibaba negotiate the security conditions for H200 chips, Mr. Teter's interview left us with more questions and a clear need for further investigation as well as stronger export controls."
+
+You can read selected highlighted excerpts and the complete transcript below:
+
+Mr. Teter recalls the general timeline of his conversations with Megaspeed and BIS after he understood he was being told to "Find out what's going on…." by senior NVIDIA executives: p. 110, line 10 – p. 116. 
+
+Mr. Teter stated that NVIDIA added Megaspeed to its no-sell list in October 2025. He stated that NVIDIA did not tell the United States government that Megaspeed was placed on the no-sell list in June 2025: p. 23, line 7- p. 24, line 13. 
+
+Mr. Teter directed Megaspeed to be added to the "no-sell" list after Megaspeed denied NVIDIA access to its Malaysian facilities for compliance checks. He informed Jensen Huang of the no-sell list decision "right away": p. 25, line 10 – p. 26, line 11. 
+
+Mr. Teter confirms that NVIDIA has visibility into its OEMs' customers:p. 160, line 24 – p. 162, line 10.  
+
+Mr. Teter states that NVIDIA does not automatically notify OEMs when companies are added to NVIDIA's no-sell list: p. 28, line 11 – line 24. 
+
+Mr. Teter recognizes that NVIDIA has a responsibility not to ship to an OEM that it knew was going to ship to a cloud customer that was diverting chips: p. 16, line 23 – p. 17, line 11. 
+
+Mr. Teter does not know whether even fifty missing Blackwells being unaccounted for would have raised flags with NVIDIA for possible diversion: p. 117. 
+
+Alice Huang asked Jensen Huang for a job at NVIDIA during his meeting with her in China in May 2026: p. 179, line 22 – p. 182. 
+
+Mr. Teter recalls his feelings after learning about Jensen Huang's affair with Alice Huang: p. 119, line 19 – p. 120, line 7. 
+
+Under Secretary Kessler and Mr. Teter shared draft security conditions for H200 sales with Chinese military companies. The Chinese companies proposed changes to the security conditions and requested Maginfra and New Matrix be added as OEMs for the H200 sales: p. 158, line 24 – p.  160, line 9. 
+
+Mr. Teter first learned of Alice Huang in the summer or spring of 2025 when a senior NVIDIA executive, Raymond Teh, notified him of a meeting between a Megaspeed attorney, Jensen Huang, and Jay Puri about the Singapore government investigation into Alice Huang: p. 18, line 9 – line 23. 
+
+Megaspeed's ownership structure and lack of revenue did not raise red flags while it was being onboarded as an NVIDIA customer: p. 20, line 19- p. 21, line 24. 
+
+NVIDIA was aware of the Department of Commerce conducting post-shipment verification checks on Megaspeed in late 2024: p. 19, line 2 – 13. 
+
+Mr. Teter spoke with BIS Under Secretary Kessler about Megaspeed after Alice Huang was questioned by the Singapore police to learn more about the Megaspeed investigation: p. 33, line 11 – p. 35, line 5.  
+
+Mr. Teter shared his conversations with BIS with Megaspeed's counsel: p. 51, line 25 – p. 52, line 7. 
+
+ Mr. Teter stated that NVIDIA provides employees trainings to use loaner devices when traveling to certain countries: p. 67, line 10 – 16
+
+Under Secretary Kessler shared draft security conditions for H200 sales to China with Mr. Teter. Mr. Teter shared concerns that the Chinese customers might object to being subjected to the proposed extensive security conditions: p. 92, line 7 – p. 93, line 24. 
+
+Mr. Teter was unsure whether NVIDIA had notified its OEM partners of the Alice Huang-connected network of companies that NVIDIA had recently added to its no-sale lists: p. 126 – p. 128, line 17. 
+
+ 
+
+NEWS
+Press Releases
+Image
+ABOUT
+Chairman Brian Mast
+Committee Rules
+Contact Us
+Fellowships
+Internships
+Jurisdiction
+Membership
+Minority Site
+NEWS
+Press Releases
+ACTIVITY
+Bills
+Hearings
+Markups
+Committee Events
+RESOURCES
+Report Waste, Fraud, and Abuse
+Copyright
+Privacy
+House.gov
+Accessibility
+RSS

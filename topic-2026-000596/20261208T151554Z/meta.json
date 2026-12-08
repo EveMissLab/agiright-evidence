@@ -1,0 +1,87 @@
+{
+  "id": "topic-2026-000596",
+  "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+  "capturedAt": "2026-12-08T15:15:54Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 158925,
+    "sha256": "22abe2d8e57f6263b823d5de4fa0fd5d518d638f66bced138b64f4a4f4233cda",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "8A34A3A07225F7406BF718CA903F557D",
+      "status": 200,
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 10545,
+      "afterScrollHeight": 10545,
+      "wantedHeight": 10545
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "f999eef230f11163e6d5e177074f9c9da3416aa1c23dafefb03c6b64cc859b13",
+    "width": 1366,
+    "height": 10545,
+    "bytes": 1992525,
+    "format": "jpeg",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 10545,
+    "afterScrollHeight": 10545
+  },
+  "record": {
+    "capturedAt": "2026-12-08T15:15:54Z",
+    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 158925,
+      "sha256": "22abe2d8e57f6263b823d5de4fa0fd5d518d638f66bced138b64f4a4f4233cda"
+    },
+    "finalUrl": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+    "httpStatus": 200,
+    "title": "AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog",
+    "rendered": {
+      "textChars": 33131,
+      "textSha256": "e88f543905cd9a219f496eb8ea7c1bc7a1f1ef738a876b6f22306d6e800a21b1",
+      "htmlSha256": "dafaa7e4e3bf5385374cb57e050387665bed58af12efcb2455d5502f49bcfcb7"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "f999eef230f11163e6d5e177074f9c9da3416aa1c23dafefb03c6b64cc859b13",
+      "width": 1366,
+      "height": 10545,
+      "bytes": 1992525,
+      "format": "jpeg",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261208124920",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261208124920/https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "saved",
+      "url": "https://web.archive.org/web/20261208124920/https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "timestamp": "20261208124920",
+      "verifiedHttp": 200
+    }
+  }
+}

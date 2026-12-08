@@ -1,0 +1,29 @@
+Sources: https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview (release of December 7)
+https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf (Teter transcript)
+Release fetched: 2026-12-08 22:53 (Taipei) by script, 54,560 bytes, SHA-256 0ba8d0017469a794c8a7cea5d9081036f1737ffc4494df14c2c250587887b5ce.
+Teter transcript fetched: 2026-12-08 22:54 (Taipei) by script, 1,974,101 bytes, SHA-256 3e5d80f308033052c78d14124cb55d63c456ae2c3cecda0bb2070b92d8c1e442.
+The Huang transcript is the file described in p352 (SHA-256 there). Quotations from both transcripts were typed from the page images, because the PDFs' text layers drop some letter pairs.
+Only the passages that the entries quote.
+
+- I'm certain we blocked them in October 2025. I'm not sure whether there was any other block before then.
+- no sell
+- I'm only sure that we did it in October. I'm not sure that it also happened in June.
+- I'm referring to the media, not something that we had submitted to the BIS.
+- For the Megaspeed block, I was the person who said let's block them
+- I informed him -- have to be careful with privilege -- but right away.
+- Every one? No.
+- I would love to have a mechanism to know where they are.
+- I don't think they're automatically notified.
+- Today, the global trade compliance team is I think about 53 people
+- are you aware of the Ministry of State Security?
+- Administrative State Security --
+- a Chinese agency?
+- So no one asked you whether Megaspeed would be put on a list that Nvidia would not sell to? They didn't bring that to your attention?
+- No, they didn't, and nor would it be unusual
+- I learned about that after the fact.
+- But you don't know why?
+- I don't know why, and I didn't know until later, quite a bit later, in fact.
+- conducted under oath before the Chairmen of both committees.
+- While we appreciated Tim Teter's candor in his answers, his explanations left us with more questions on how Jensen Huang was running his company
+
+Pages of the Teter transcript read as images: 23-28, 37, 38, 66. Pages of the Huang transcript used: 117, 170.
