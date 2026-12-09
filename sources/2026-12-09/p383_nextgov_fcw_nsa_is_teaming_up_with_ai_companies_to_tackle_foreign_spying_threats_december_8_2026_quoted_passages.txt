@@ -1,0 +1,16 @@
+Source: https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/ (Nextgov/FCW, David DiMolfetta, December 8, 2026)
+Fetched: 2026-12-09 17:29 (Taipei) by script, 144,028 bytes, SHA-256 6f965d52669bd8bd2a296cbe8588f68fdaff76f0ea8dd9ce54cdddba5f63af7e.
+The NSA's own statement was not read (the lead desk reported HTTP 403 from the agency's press room).
+Only the passages that the entries quote.
+
+- NSA is teaming up with AI companies to tackle foreign spying threats
+- The agency did not say whether it asked U.S. AI firms to pause or narrow their cryptography research, as was reported earlier this week.
+- critical for the United States to remain at the forefront of research and capabilities
+- actively targeting
+- The NSA is not slowing down advances in technology, contrary to reports
+- not slowing down advances in technology
+- what appeared to be a reference to previous Reuters reporting
+- has asked for additional comments
+- has regularly been in talks with leading AI firms about testing their most advanced models
+- These companies are building the most consequential technology of this era; our collaboration ensures that the technology American companies are building stays secure and can be developed at full speed with confidence
+- We will continue to share information with industry and with our partners across government as the threats evolve.

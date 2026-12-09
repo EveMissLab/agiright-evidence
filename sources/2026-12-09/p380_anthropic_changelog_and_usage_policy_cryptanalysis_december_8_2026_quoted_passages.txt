@@ -1,0 +1,32 @@
+Sources: https://claude.com/changelog/cyber-safeguards-cryptanalysis (changelog entry of December 8, 2026)
+https://www.anthropic.com/legal/aup (Usage Policy page, marked Effective Dec 8, 2026)
+Changelog fetched: 2026-12-09 17:29 (Taipei) by script, 350,071 bytes, SHA-256 850f24275f8a5c3ae69ba599502aee997ba9dce3c3a75b27c8091d7aa388f16b.
+Usage Policy page text fetched: 2026-12-09 17:33 (Taipei) by script, 250,016 bytes, SHA-256 3d9d9d0644711c9f309525f364becf6c2d07f5d1d49b769a17440fa41240d8df.
+Only the passages that the entries quote.
+
+- Updates to our Usage Policy and cyber safeguards for cryptanalysis
+- cryptanalysis
+- expanded our cyber safeguards and are updating our Usage Policy to address the accelerating mathematical capabilities of advanced models
+- the accelerating mathematical capabilities of advanced models
+- focus on preventing the advancement of methods to break widely used cryptography deployed in real-world systems
+- Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.
+- to develop novel or improved methods to break widely used cryptography
+- are live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and are expected to affect less than 0.006% of sessions on Opus
+- cover research aimed at finding new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols.
+- the safeguards apply to all customers, including those in the Cyber Verification Program
+- aren't intended to restrict adding encryption to an app, developing non-cryptographic quantum algorithms, or finding bugs in cryptography code
+- should still be able to fix flaws such as outdated cipher suites or weak random seeds
+- may block some non-violative work
+- may block some non-violative work, including the design of new cryptography and math research that overlaps with it, like number theory and computational complexity theory
+- non-violative work
+- the design of new cryptography
+- may also flag permitted work by mistake
+- keep refining our safeguards to reduce these false positives
+- Effective Dec 8, 2026
+- may block or limit certain outputs, but encountering a block does not by itself indicate a violation of the Usage Policy
+- Do Not Develop Cryptographic Attacks
+- Develop novel or improved methods to break widely used cryptography deployed in real-world systems, including legacy or deprecated schemes
+- including legacy or deprecated schemes
+- Develop novel or improved techniques for solving the mathematical problems that widely deployed cryptography relies on for its security
+- does not prohibit learning about, teaching, or explaining published work, using or implementing cryptography, designing new cryptographic schemes, or unrelated mathematical research, provided these activities are not used for the purposes prohibited above.
+- designing new cryptographic schemes

@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000602",
+  "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+  "capturedAt": "2026-12-09T09:46:42Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 105114,
+    "sha256": "06460f0a1eac34ef960f8e46f2c4a5c63b047bbf57b0f6b09172051694099903",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "7D3876AD576659838668E4DF9C77CD01",
+      "status": 200,
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 7237,
+      "afterScrollHeight": 7237,
+      "wantedHeight": 7237
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "cf40f6fcfd28b805d66a415ddd0abc65e4f49dd0ab917f41a098ad0b58cd762c",
+    "width": 1366,
+    "height": 7237,
+    "bytes": 1242746,
+    "format": "jpeg",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 7237,
+    "afterScrollHeight": 7237
+  },
+  "record": {
+    "capturedAt": "2026-12-09T09:46:42Z",
+    "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 105114,
+      "sha256": "06460f0a1eac34ef960f8e46f2c4a5c63b047bbf57b0f6b09172051694099903"
+    },
+    "finalUrl": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+    "httpStatus": 200,
+    "title": "Office of Public Affairs | Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China | United States Department of Justice",
+    "rendered": {
+      "textChars": 14910,
+      "textSha256": "28dd380959df6b3ee46ba3750bfe24ed960b95067307460729fdb62b4f618bcb",
+      "htmlSha256": "0516f481e342ad51919efdaf7682937f4ea8cab0e723035e304e0dffc24a3c2a"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "cf40f6fcfd28b805d66a415ddd0abc65e4f49dd0ab917f41a098ad0b58cd762c",
+      "width": 1366,
+      "height": 7237,
+      "bytes": 1242746,
+      "format": "jpeg",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261208165703",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261208165703/https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

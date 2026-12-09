@@ -1,0 +1,21 @@
+Source: https://x.com/satyanadella/status/2130367291191968139 (X post, created 2026-12-08T18:21:57Z per the embed; text copied by hand from the connected browser on 2026-12-09)
+Only the passages that the entries quote.
+
+- Given scaling laws we continue to see the frontier models advance, and new capabilities “emerge” (e.g. cryptography & cyber).
+- We are effectively at a point where we have two frontiers
+- We are effectively at a point where we have two frontiers. Sovereign frontier with dual use capabilities. And a Commercial frontier with broad diffusion throughout the economy.
+- Sovereign frontier with dual use capabilities
+- Commercial frontier
+- It’s great to see the USG/SI Force engaged with the sovereign frontier and providing guidance to model developers on safety. And as Brad said, it’s time to formalize the rules of the road.
+- USG/SI Force
+- SI Force
+- sovereign frontier
+- Brad
+- it’s time to formalize the rules of the road
+- This way we can ensure safety, control of dual use tech proliferation, while also ensuring commercial innovation and competition can thrive with choice of closed and open weight models.
+- The sovereign frontier should bear the cost of building safely and managing the risk, so the rest of the economy can use the tool without the tax of defending against it. At the commercial frontier, open- and closed-weight models should compete freely.
+- should bear the cost of building safely
+- We also need to ensure that we learn from other industries such as Aerospace or Nuclear or Defense Tech and separate out the model development such that capabilities don’t cross over and create proliferation risk and/or regulatory capture.
+- separate out the model development
+- We need to discuss and create solutions to ensure the most powerful AI is built responsibly, while everyone else remains free to build with it.
+- AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it

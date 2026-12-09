@@ -1,0 +1,28 @@
+Source: https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china (press release 26-1450, December 8, 2026)
+Fetched: 2026-12-09 17:29 (Taipei) by script, 105,114 bytes, SHA-256 06460f0a1eac34ef960f8e46f2c4a5c63b047bbf57b0f6b09172051694099903.
+The indictment PDF linked from the release (shao_indictment.pdf, 3,241,557 bytes, SHA-256 b37f1cbdc3ec58c767f6163ccfa9693b0eaceb7101d607b6392216b90dca8d5f) is a scanned image without a text layer and was not read.
+Only the passages that the entries quote.
+
+- Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China
+- Including on Behalf of Megaspeed and its Customers
+- was unsealed today charging Shuwei “Sam” Shao for conspiring with Yih-Shyan “Wally” Liaw, Ruei-Tsang “Steven” Chang, and others to divert high-performance computer servers integrating sophisticated Nvidia technology to China, in violation of U.S. export controls laws.
+- sophisticated Nvidia technology
+- remain fugitives
+- For over a year, the Department of Justice, in coordination with the Department of Commerce and the FBI, has been investigating the alleged violations of U.S. export control laws in this case
+- Nvidia GPUs
+- as a front to conceal that server orders he placed were on behalf of Megaspeed and customers in China
+- the Department of Justice will investigate and prosecute those who violate our export controls
+- The Bureau of Industry and Security’s investigation of Megaspeed and others led to these charges.
+- Megaspeed and others
+- As alleged in the superseding indictment
+- worked on behalf of Megaspeed, alongside the co-founder of a major U.S. server manufacturer and one of its sales managers
+- collaborating
+- According to the allegations contained in the superseding indictment unsealed today and other court filings
+- over approximately $2.5 billion worth
+- dummy
+- owns and operates several companies, including one that develops components for Chinese missile and radar systems
+- a Singapore-based company that purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled technology to China
+- has since pleaded guilty
+- a compliance hold on dealings with Megaspeed in or around late February 2025
+- A superseding indictment is merely an accusation
+- A superseding indictment is merely an accusation.

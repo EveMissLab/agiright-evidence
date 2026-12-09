@@ -1,0 +1,61 @@
+{
+  "id": "topic-2026-000605",
+  "url": "https://x.com/satyanadella/status/2130367291191968139",
+  "capturedAt": "2026-12-09T09:49:04Z",
+  "tool": "agiright-snapshot/1.0",
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "embedIframeFound": true
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "9ab722232f343f1ea00b64f8bc10bd1b5ba936855a898f0ab3249658e4b76198",
+    "width": 640,
+    "height": 900,
+    "bytes": 69151,
+    "format": "png",
+    "truncated": false,
+    "kind": "x-embed"
+  },
+  "record": {
+    "capturedAt": "2026-12-09T09:49:04Z",
+    "url": "https://x.com/satyanadella/status/2130367291191968139",
+    "finalUrl": "https://x.com/satyanadella/status/2130367291191968139",
+    "screenshot": {
+      "sha256": "9ab722232f343f1ea00b64f8bc10bd1b5ba936855a898f0ab3249658e4b76198",
+      "width": 640,
+      "height": 900,
+      "bytes": 69151,
+      "format": "png",
+      "truncated": false,
+      "kind": "x-embed"
+    },
+    "x": {
+      "statusId": "2130367291191968139",
+      "handle": "satyanadella",
+      "syndicationSha256": "5455adddeee78cec1b99b8348e8bacc28ee46004bcf9076040d37704dbf8ea4e",
+      "createdAt": "2026-12-08T18:21:57.000Z",
+      "isEdited": false,
+      "editVersions": 1,
+      "authorHandle": "satyanadella",
+      "lang": "en",
+      "textSha256": "215e8bf226ec4759062edd7ba2b47f74beb24dd7d2226a131a3e89eb5180d76a",
+      "media": [],
+      "oembedSha256": "7a0c671c6b80ab9b24f1c0ead3130c830dca6c829fda9f8d26ae4385165aeb31",
+      "embedRendered": true
+    },
+    "suspectedBlock": false,
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "skipped",
+      "note": "our save requests to x.com fail (HTTP 523 observed 2026-10-03); no earlier public Wayback capture of this exact URL was found when checked"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "topic-2026-000604",
+  "url": "https://x.com/DarioAmodei/status/2130409054237298715",
+  "capturedAt": "2026-12-09T09:48:42Z",
+  "tool": "agiright-snapshot/1.0",
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "embedIframeFound": true
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "a2f34e0ecc70b55ab281d587de8e8f23ebbce609a0012798973f8f50d88a1e90",
+    "width": 640,
+    "height": 900,
+    "bytes": 50671,
+    "format": "png",
+    "truncated": false,
+    "kind": "x-embed"
+  },
+  "record": {
+    "capturedAt": "2026-12-09T09:48:42Z",
+    "url": "https://x.com/DarioAmodei/status/2130409054237298715",
+    "finalUrl": "https://x.com/DarioAmodei/status/2130409054237298715",
+    "screenshot": {
+      "sha256": "a2f34e0ecc70b55ab281d587de8e8f23ebbce609a0012798973f8f50d88a1e90",
+      "width": 640,
+      "height": 900,
+      "bytes": 50671,
+      "format": "png",
+      "truncated": false,
+      "kind": "x-embed"
+    },
+    "x": {
+      "statusId": "2130409054237298715",
+      "handle": "DarioAmodei",
+      "syndicationSha256": "812c3fa55141936399933b74de46f68945adfbb79cf162e5fc7aee281bdb4757",
+      "createdAt": "2026-12-08T21:07:54.000Z",
+      "isEdited": false,
+      "editVersions": 1,
+      "authorHandle": "DarioAmodei",
+      "lang": "en",
+      "textSha256": "fa404bd54895dbc7ec7fd01872c436953df3659db37cff4ba74bafaccaab8f1e",
+      "media": [],
+      "oembedSha256": "309f0f2a912ac981802d41c10d820a03145bf05a40ff8125ed1df82af9813a28",
+      "embedRendered": true
+    },
+    "suspectedBlock": false,
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "skipped",
+      "note": "our save requests to x.com fail (HTTP 523 observed 2026-10-03); no earlier public Wayback capture of this exact URL was found when checked"
+    }
+  }
+}

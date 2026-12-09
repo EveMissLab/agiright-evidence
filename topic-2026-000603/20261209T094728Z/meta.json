@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000603",
+  "url": "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/",
+  "capturedAt": "2026-12-09T09:47:28Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 144028,
+    "sha256": "7422d88b4204b10aed2292363d8d079e496cdae0d1cddd67ae027269baf28143",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "D715A494405354375862D771B31F62B6",
+      "status": 200,
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 3252,
+      "afterScrollHeight": 5399,
+      "wantedHeight": 3252
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "121ad3f3417cd933b5a8be7108d931984cce1d88a4029dd91ec46b7dd4765124",
+    "width": 1366,
+    "height": 3252,
+    "bytes": 1698199,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": true,
+    "firstLoadHeight": 3252,
+    "afterScrollHeight": 5399
+  },
+  "record": {
+    "capturedAt": "2026-12-09T09:47:28Z",
+    "url": "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 144028,
+      "sha256": "7422d88b4204b10aed2292363d8d079e496cdae0d1cddd67ae027269baf28143"
+    },
+    "finalUrl": "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/",
+    "httpStatus": 200,
+    "title": "NSA is teaming up with AI companies to tackle foreign spying threats - Nextgov/FCW",
+    "rendered": {
+      "textChars": 4893,
+      "textSha256": "110fb9a7c26df2dc038d3481645188d572a9fd346ad45a9d14a8c4cbbaf40e89",
+      "htmlSha256": "b387fd0e2ba08dffc18c3df788a38ccb2349f290f879cc8540df1c79a797f84b"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "121ad3f3417cd933b5a8be7108d931984cce1d88a4029dd91ec46b7dd4765124",
+      "width": 1366,
+      "height": 3252,
+      "bytes": 1698199,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": true
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261209022734",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261209022734/https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

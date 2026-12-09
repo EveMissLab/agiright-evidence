@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000599",
+  "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+  "capturedAt": "2026-12-09T09:43:38Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 36593,
+    "sha256": "2fcdb39197792f48760f70a818815ee53f2477c8a1b07a51afcc5e299e276a14",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "18E27FE6DC13B2978CBB5E271DE17DEC",
+      "status": 200,
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 5200,
+      "afterScrollHeight": 5753,
+      "wantedHeight": 5753
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "656f50d220403e318f6760075eeec81b03d15c0118b1ac24a240d8a257a1dc7a",
+    "width": 1366,
+    "height": 5753,
+    "bytes": 1173262,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 5200,
+    "afterScrollHeight": 5753
+  },
+  "record": {
+    "capturedAt": "2026-12-09T09:43:38Z",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 36593,
+      "sha256": "2fcdb39197792f48760f70a818815ee53f2477c8a1b07a51afcc5e299e276a14"
+    },
+    "finalUrl": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "httpStatus": 200,
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges | AISI Work",
+    "rendered": {
+      "textChars": 9630,
+      "textSha256": "d2d62b7f782fcf0cfc3461ad9ef0be9456ebc01a1fcbf462d17e82115687ebbc",
+      "htmlSha256": "4f0fea1321f287d8d56e5d5090e3f8e96d8531dd275c50b300993f41b1228dac"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "656f50d220403e318f6760075eeec81b03d15c0118b1ac24a240d8a257a1dc7a",
+      "width": 1366,
+      "height": 5753,
+      "bytes": 1173262,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261208182849",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261208182849/https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

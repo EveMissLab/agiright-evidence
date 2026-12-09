@@ -1,0 +1,92 @@
+Skip to Content
+Notice at Collection  Your Privacy Choices   Exercise Your Privacy Rights
+NSA urges faster shift to quantum-resistant encryption for national security systems
+Trump nominates Palantir security chief Michael LoSapio to lead CISA
+Anthropic research raises questions about security of post-quantum encryption
+EXCLUSIVE
+Amazon flags nearly 3,900 attempts by suspected North Korean operatives to land jobs
+CIA, ODNI unclassified intelligence system hacked
+SPONSOR CONTENT
+Modernizing Government? Don’t Leave the Data Behind
+Artificial Intelligence
+Cybersecurity
+Emerging Tech
+Modernization
+People
+Acquisition
+Digital Government
+NEWSLETTERS EVENTS MAGAZINE ABOUT INSIGHTS ADVERTISE
+TRENDING
+Artificial Intelligence
+Cyber Threats
+Industry
+International
+Sponsored: Resource Center
+Modernizing Government Operations In The Age Of AI
+NSA is teaming up with AI companies to tackle foreign spying threats
+
+SAMUEL BOIVIN/NURPHOTO VIA GETTY IMAGES
+
+Get the latest federal technology news delivered to your inbox.
+
+email
+Register for Newsletter
+
+Stay Connected
+
+Featured eBooks
+Quantum Technology
+READ NOW
+Health Technology: Relaunch of VA EHR
+READ NOW
+Law Enforcement Technology
+READ NOW
+Insights & Reports
+Decoding Section 508
+PRESENTED BY SITEIMPROVE
+DOWNLOAD NOW
+The Buyer’s Guide to Autonomous Real-Time Intelligence Platforms
+PRESENTED BY DATAMINR
+DOWNLOAD NOW
+By David DiMolfetta,
+Cybersecurity Reporter, Nextgov/FCW
+DECEMBER 8, 2026 02:00 PM ET
+The agency did not say whether it asked U.S. AI firms to pause or narrow their cryptography research, as was reported earlier this week.
+NSA
+INDUSTRY
+ENCRYPTION
+INTERNATIONAL
+
+The NSA said Tuesday that it is “collaborating” with artificial intelligence labs in an effort to defend them against overseas spying threats and to help advance relevant research that improves national security.
+
+A spokesperson for the foreign eavesdropping and computer hacking titan of the U.S. intelligence community told Nextgov/FCW that it is “critical for the United States to remain at the forefront of research and capabilities,” and that foreign spies are “actively targeting” models, research and people affiliated with U.S. AI firms.
+
+“The NSA is not slowing down advances in technology, contrary to reports,” added the spokesperson, in what appeared to be a reference to previous Reuters reporting that the agency asked AI firms to pause certain cryptography research and that it may be weighing how it restricts security clearances tied to AI-assisted cryptography work. 
+
+The agency did not say whether it asked U.S. AI labs to pause or narrow their cryptography research. Nextgov/FCW has asked for additional comments.
+
+NSA has regularly been in talks with leading AI firms about testing their most advanced models. But last week, the agency urged operators of national security systems to adopt quantum-resistant encryption more quickly after Anthropic and OpenAI alerted the government to weaknesses their models had found in the math used to secure some internet communications. 
+
+Starting March of next year, the Google Chrome and Microsoft Edge browsers also plan to stop trusting website certificate chains that rely on a certificate authority using a type of signing key called P-256.
+
+On Tuesday, Anthropic co-founder Sam McCandlish said the company had tightened safeguards on three Claude models — Fable 5.2, Opus 5.5 and Mythos 5.2 — to keep users from developing new ways to break widely used cryptography. 
+
+“These companies are building the most consequential technology of this era; our collaboration ensures that the technology American companies are building stays secure and can be developed at full speed with confidence,” the NSA spokesperson said. “We will continue to share information with industry and with our partners across government as the threats evolve.”
+
+NSA often uses AI in its own intelligence work. Agency researchers have described using machine translation to help linguists decide which intercepted foreign communications should be more closely examined. In September, NSA cybersecurity chief David Imbordino said the agency was exploring how AI could help analysts piece together information that can take days or weeks to assess.
+
+His predecessor, Rob Joyce, said in 2024 that machine learning was helping NSA detect Chinese hackers targeting U.S. critical infrastructure.
+
+Share This:
+
+NEXT STORY: Microsoft president calls for AI regulation: ‘We should not wait’
+
+NSA urges faster shift to quantum-resistant encryption for national security systems
+Trump nominates Palantir security chief Michael LoSapio to lead CISA
+Anthropic research raises questions about security of post-quantum encryption
+EXCLUSIVE
+Amazon flags nearly 3,900 attempts by suspected North Korean operatives to land jobs
+CIA, ODNI unclassified intelligence system hacked
+SPONSOR CONTENT
+A new day dawns for the MALD® decoy
+Back to top

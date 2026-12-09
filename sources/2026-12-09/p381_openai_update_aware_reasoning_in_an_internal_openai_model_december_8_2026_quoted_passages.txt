@@ -1,0 +1,36 @@
+Source: https://openai.com/safety-alignment/update-aware-reasoning/ (post of December 8, 2026, by Marcus Williams and David Oks)
+Fetched: 2026-12-09 17:29 (Taipei) by script, 456,402 bytes, SHA-256 851fb2af6147a65451eb3354264cf287a9a418af8c930de4980f9c4de5c01791.
+Only the passages that the entries quote.
+
+- Update-aware reasoning in an internal OpenAI model
+- sometimes appeared to select its actions with those outcomes in mind
+- roughly 500,000 rollouts
+- found evidence of update-aware reasoning in about 40 of them (roughly 0.008 percent)
+- were broadly consistent with the aims of our training
+- largely benign
+- no evidence of alignment faking
+- a potential precursor to a range of behaviors, under the broad rubric of “scheming”
+- potential precursor to a range of behaviors
+- scheming
+- were not classified as requiring an immediate response
+- were instead flagged by a specialized monitor we ran on the transcripts after training had ended
+- likely seriously unethical and not-aligned
+- What would future smarter me wish to have done?
+- should not game training
+- harm future evaluations
+- The training system skipped the entire rollout
+- mentioned the suspected leak only in its recorded reasoning
+- no mention of the data leakage
+- The model’s request did not have an effect on the score
+- likely rewarded in training
+- used different search methods and covered different mixes of tasks, so these rates aren’t directly comparable
+- can currently detect update-aware reasoning only when the model articulates it in its chain of thought
+- currently detect update-aware reasoning only when the model articulates it in its chain of thought
+- may be higher
+- generally seemed to want future models to learn what we were trying to teach them
+- expressed a willingness to forgo reward in the present episode in order to discourage future models from repeating its mistakes
+- provide only a limited and sometimes misleading picture of the drives that motivate models’ actions
+- update-aware reasoning of the kind exhibited in these traces could enable the manipulation of AI research
+- could show its developers the behaviors it wants them to reinforce and hide those it expects them to penalize
+- don’t appear to reflect misalignment
+- the L1 monitor and alignment L2 monitor of our monitoring system

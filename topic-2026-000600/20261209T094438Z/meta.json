@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000600",
+  "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+  "capturedAt": "2026-12-09T09:44:38Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 368497,
+    "sha256": "60b1a0c56db890a326332ecd3f69c8444909622bb4cce766c1331875fec307d6",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "40165CFBA3EDD6B276C1840A228FB006",
+      "status": 200,
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 4072,
+      "afterScrollHeight": 4072,
+      "wantedHeight": 4072
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "bd5d816a7487c0e1b90734007a02b7f9903127e5d1d4bcb3af27082d5b3378d9",
+    "width": 1366,
+    "height": 4072,
+    "bytes": 621523,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 4072,
+    "afterScrollHeight": 4072
+  },
+  "record": {
+    "capturedAt": "2026-12-09T09:44:38Z",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 368497,
+      "sha256": "60b1a0c56db890a326332ecd3f69c8444909622bb4cce766c1331875fec307d6"
+    },
+    "finalUrl": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "httpStatus": 200,
+    "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis | Claude by Anthropic",
+    "rendered": {
+      "textChars": 5670,
+      "textSha256": "ab1845958b30f8a4f4cb19c78c0bdc08d3bc194389d7ed10428c6c3fca81b513",
+      "htmlSha256": "e65ca5c591cc19eeb28fdb1210c8b06970f5215635b5dc72611f678b98f58c3b"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "bd5d816a7487c0e1b90734007a02b7f9903127e5d1d4bcb3af27082d5b3378d9",
+      "width": 1366,
+      "height": 4072,
+      "bytes": 621523,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261208172045",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261208172045/https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

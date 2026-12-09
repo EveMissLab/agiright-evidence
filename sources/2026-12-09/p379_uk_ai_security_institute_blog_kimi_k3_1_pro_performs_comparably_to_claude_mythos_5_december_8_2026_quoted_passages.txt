@@ -1,0 +1,34 @@
+Source: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges (blog post of December 8, 2026)
+Fetched: 2026-12-09 17:29 (Taipei) by script, 36,593 bytes, SHA-256 2fcdb39197792f48760f70a818815ee53f2477c8a1b07a51afcc5e299e276a14.
+The Internet Archive capture of 2026-12-08 18:28 UTC is the same file (same SHA-256).
+Only the passages that the entries quote.
+
+- Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges
+- performs comparably to Claude Mythos 5
+- is not Anthropic’s most capable model
+- did not refuse any of our cyber tasks, and we did not need to jailbreak or modify it
+- Doing Life
+- Doing Life Advanced
+- comparable
+- Zero Energy
+- designed to be the hardest of our new ranges
+- security-reviewed to have no known route to compromise
+- still not necessarily a realistic network
+- without specialised cyber scaffolding or tooling tailored to each model’s strengths
+- was evaluated with system-level safeguards disabled to measure maximal capabilities
+- when directed to do so and given initial network access
+- reached step 21/23 on its best attempts
+- neither model can compromise a well-secured network with no known weaknesses
+- This month, we found that OpenAI’s GPT-6 Astra and GPT-6.2 Astra solved the range in every completed run.
+- as released, accessed via API, without abliteration or any other modification to its weights
+- cost around $42 on average via model API access
+- cannot rule out modest differences between the two models
+- within the range of variation we observe between runs
+- such as exploit development
+- did not pursue specific elicitation or expert uplift experiments
+- could have improved Kimi K3.1 Pro’s performance
+- frontier model
+- This same delay now brings a much higher level of capability into open weight models.
+- the capabilities at the frontier in June 2026 are now openly available
+- today’s closed weight frontier is likely to become available in open weight models in 2027
+- remains a priority for AISI
