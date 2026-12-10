@@ -1,0 +1,38 @@
+Sources: https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices (blog post of December 10, 2026)
+Blog fetched: 2026-12-10 22:36 (Taipei) by script, 32,162 bytes, SHA-256 659b5e96ca648c955e7c8d71b983f66033c73cbe434eacc3891a96725fb642ef.
+The three Version 1.0 documents the post links:
+- Monitoring of Frontier AI Systems: aisi_tbp_monitoring.pdf (433,476 bytes, SHA-256 afec2d236c3f3b290e8962c7676b6ddb6b32ce1e1b3905700ceb9d0cb514ef4b, fetched 2026-12-10 by script; text taken with pdftotext; the PDF itself is not copied here)
+- Transparency into AI R&D Automation: aisi_tbp_rd_automation.pdf (297,216 bytes, SHA-256 f0824e0ac2f0a03c919dc1fb4aab890e5f87430723b16712a9a7af32e28fff4a, fetched 2026-12-10 by script; text taken with pdftotext; the PDF itself is not copied here)
+- Risk Documentation of High-Stakes Frontier AI Activities: aisi_tbp_risk_documentation.pdf (296,532 bytes, SHA-256 fe3b837717917a8ca077f5ef554fda81f3d6cdf56261f866ae2b9692f062b42d, fetched 2026-12-10 by script; text taken with pdftotext; the PDF itself is not copied here)
+Only the passages that the entries quote.
+
+- Towards safer frontier AI development: our first technical best practices
+- technical best practices
+- set out best practice in three areas: monitoring of high-risk internal deployments, transparency on AI R&D automation and risk documentation for high-stakes activities
+- humans must remain in control of AI
+- designed to support existing commitments, such as the White House Accord on Super Intelligence
+- as documents for discussion, rather than final products
+- for discussion, rather than final products
+- Make clear claims that can be tested
+- as openly as security and commercial sensitivity allow
+- Where these aims pull in different directions, we have prioritised effectiveness
+- established practice is least developed and AISI’s technical expertise can contribute most
+- would not on its own be enough to manage the risks from frontier AI development and would not certify a developer as safe
+- would not certify a developer as safe
+- welcome further input on these drafts over the coming months
+- to help put these practices into place
+- Anthropic, Google DeepMind, Meta, OpenAI, METR and Guidelight AI Standards
+- do not imply endorsement of the technical best practices or their contents
+- Published for discussion
+- voluntary technical best practice
+- remains an open problem
+- following every practice described here may well not be sufficient
+- overly prescriptive
+- AI systems are monitored effectively: unsanctioned AI activity would be detected and the organisation would intervene before severe harm occurs, with very high probability, even if AI systems were to take steps to avoid detection.
+- may overstate
+- does not set acceptable thresholds
+- at least fortnightly
+- at least monthly
+- does not set a threshold of risk or a standard of evidence
+- as opposed to human misuse
+- High-stakes activities proceed only when their residual risk has been accurately assessed, independently reviewed, and accepted by an accountable person, and are paused and reassessed when the basis for that acceptance no longer holds.

@@ -1,0 +1,14 @@
+Source: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm (Form 8-K, Item 5.02, Date of Report December 7, 2026, accession number 0001045810-26-000100, filed December 9, 2026)
+Fetched: 2026-12-10 22:36 (Taipei) by script, 26,958 bytes, SHA-256 23ad8c0b41955a1329e14d14b7a6e9d1a911f73347c994433c99e40e45dc183a.
+The Internet Archive capture of 2026-12-09 22:20:59 UTC is not byte for byte the same file (26,953 bytes against 26,958) and holds the two passages looked for.
+Only the passages that the entries quote.
+
+- Jen-Hsun Huang, the Company’s President and Chief Executive Officer, resigned on November 11, 2026 due to his violations of the Company’s Code of Conduct and Conflict of Interest Policy
+- due to his violations of the Company’s Code of Conduct and Conflict of Interest Policy
+- Upon his resignation, Mr. Huang forfeited all equity awards that were unvested, valued at approximately $189 million based on the Company’s closing stock price on November 11, 2026, assuming maximum achievement of associated corporate performance goals.
+- valued at approximately $189 million
+- to reduce his annual base salary to $1 (after deductions for amounts necessary to cover employee benefit contributions)
+- receive any new equity awards during the Fiscal 2028 annual executive compensation process expected in March 2027
+- subject to the executive officer’s continuous service to the Company through each applicable vesting date
+- are intended to support leadership team continuity and consistent execution of the Company’s strategic and operating priorities
+- In recognition of the significant additional responsibilities assumed by Ms. Kress during her tenure as the Company’s Interim Chief Executive Officer in November 2026

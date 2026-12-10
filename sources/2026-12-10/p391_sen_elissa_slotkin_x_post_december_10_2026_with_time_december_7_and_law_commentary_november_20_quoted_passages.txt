@@ -1,0 +1,20 @@
+Sources: https://x.com/SenatorSlotkin/status/2130822849485046153 (X post, created 2026-12-10T00:32:10Z per the embed; text copied by hand from the connected browser on 2026-12-10)
+https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/ (TIME, Nik Popli, December 7, 2026)
+TIME fetched: 2026-12-10 22:38 (Taipei) by script, 328,052 bytes, SHA-256 8719c440a27d42072483045aa5461ef426567944497fd5a3c665c7343767c087.
+https://www.lawcommentary.com/articles/senate-democrats-ai-oversight-committee-subpoena-power (Law Commentary, Lawrence J. Tjan, November 20, 2026)
+Law Commentary fetched: 2026-12-10 22:37 (Taipei) by script, 185,180 bytes, SHA-256 fa4af3f5640dd9da91f3d63884b4a1ea15da531104e9919f61d669a7935bdf8b.
+Only the passages that the entries quote.
+
+- Big news: Tonight, the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI. This bipartisan, bicameral committee would have the power to legislate, and is modeled after the 1946 Atomic Energy Committee, which regulated nuclear technology.
+- the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI
+- would have the power to legislate
+- modeled after the 1946 Atomic Energy Committee
+- With this vote, we are sending a strong signal to the American people that we hear their urgent call for their government to put real guardrails around AI that protect our economy and national security.
+- look forward to getting Senate Republicans and the House on board by early January. No more business as usual on AI.
+- on board
+- for the first time called for an immediate pause on the development of the most advanced AI models, the construction of new data centers, and the sale of powerful chips to China
+- a new bipartisan, bicameral congressional committee on AI safety, modeled on the Joint Committee on Atomic Energy established in 1946
+- a temporary pause on three activities
+- full legislative authority to develop standards and safeguards
+- Slotkin’s agenda is not the consensus position among Democrats
+- even the proposal to create a new committee could face resistance from lawmakers who already oversee technology policy

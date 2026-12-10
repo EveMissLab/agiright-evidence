@@ -1,0 +1,43 @@
+Source: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm (Form 10-Q, accession number 0001045810-26-000101, filed December 9, 2026)
+Fetched: 2026-12-10 22:36 (Taipei) by script, 1,666,079 bytes, SHA-256 b2f73b38e9028a369feef2872fffa7da047e16e676f816b15b2c2b7ed44bcbcb.
+EDGAR's submissions index (data.sec.gov/submissions/CIK0001045810.json), read in a connected browser on 2026-12-10, shows acceptance at 2026-12-09T21:41:29.000Z for this filing and 2026-12-09T21:39:34.000Z for the Form 8-K 0001045810-26-000100.
+The Internet Archive capture of 2026-12-09 21:50:30 UTC is not byte for byte the same file (1,666,074 bytes against 1,666,079) and holds the two passages looked for.
+Only the passages that the entries quote.
+
+- failed to disclose certain of Mr. Huang’s relationships
+- how NVIDIA’s revenue was related to financing commitments to customers
+- by reinstating Mr. Huang
+- complete an independent investigation of Mr. Huang’s conduct and to implement independent board-level oversight of export-control compliance
+- Government entities, including the SEC, the U.S. Departments of Justice and Commerce, and multiple state authorities, are investigating matters related to Megaspeed, or other former or current NVIDIA customers, export control compliance, Mr. Huang’s relationships, decisions, and actions, our internal controls, our Board of Directors’ decisions with regard to Mr. Huang and its oversight of NVIDIA, and/or our public disclosures.
+- are investigating matters related to Megaspeed
+- a material adverse impact
+- We continue to review certain Taiwan deliveries of controlled products involving one customer to ensure compliance with U.S. export rules and regulations.
+- we will self-report and could be subject to fines and penalties
+- are reasonably possible and could be material
+- cannot estimate a reasonably possible loss or range of loss
+- in signing the voluntary White House Accord relating to internal controls, assessments, and oversight with respect to the training and deployment of frontier models
+- no longer shipping H200 into the China market
+- regardless of the end-use or end-user, unless a specified exclusion applies
+- commenced an independent investigation
+- whether there have been violations of export control rules
+- received and, after considering Mr. Huang’s lack of candor with respect to the above relationships, accepted Mr. Huang’s resignation
+- after considering Mr. Huang’s lack of candor
+- lack of candor
+- following a series of discussions and meetings with Mr. Huang
+- prior lack of candor with respect to his relationships did not extend to any other aspect of his performance as our Chief Executive Officer
+- received, through outside legal counsel, assurances from senior White House staff, that the USG had no evidence that Mr. Huang had violated any laws and that the USG would not have any national security concerns
+- received, through outside legal counsel, assurances from senior White House staff, that the USG had no evidence that Mr. Huang had violated any laws and that the USG would not have any national security concerns if Mr. Huang was reinstated
+- on matters related to national security and our compliance with U.S. export rules and regulations
+- on December 10, 2026, Mr. Huang will be providing further testimony before the U.S. House Select Committee on Intelligence
+- were not effective
+- due to the material weaknesses in our internal control over financial reporting, as previously disclosed in our Form 12b-25
+- fairly present, in all material respects
+- senior management failed to set an appropriate tone at the top
+- failed to report their relationships as required
+- were not escalated to the appropriate personnel
+- did not specify when such matters must be escalated
+- should no longer be relied upon
+- have operated for a sufficient period of time
+- whether our chief executive officer may have been the target of a foreign intelligence effort
+- in December 2025, the U.S. Attorney’s Office for the Northern District of California served NVIDIA with a grand jury subpoena seeking information concerning Megaspeed and related entities and individuals
+- has produced documents and provided information

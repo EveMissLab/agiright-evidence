@@ -1,0 +1,61 @@
+{
+  "id": "topic-2026-000610",
+  "url": "https://x.com/SenatorSlotkin/status/2130822849485046153",
+  "capturedAt": "2026-12-10T14:51:40Z",
+  "tool": "agiright-snapshot/1.0",
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "embedIframeFound": true
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "ab1aad2a248cf0d77d6e077c067a5afe47b193eacba92b397ca92f2faadb6a89",
+    "width": 640,
+    "height": 900,
+    "bytes": 52289,
+    "format": "png",
+    "truncated": false,
+    "kind": "x-embed"
+  },
+  "record": {
+    "capturedAt": "2026-12-10T14:51:40Z",
+    "url": "https://x.com/SenatorSlotkin/status/2130822849485046153",
+    "finalUrl": "https://x.com/SenatorSlotkin/status/2130822849485046153",
+    "screenshot": {
+      "sha256": "ab1aad2a248cf0d77d6e077c067a5afe47b193eacba92b397ca92f2faadb6a89",
+      "width": 640,
+      "height": 900,
+      "bytes": 52289,
+      "format": "png",
+      "truncated": false,
+      "kind": "x-embed"
+    },
+    "x": {
+      "statusId": "2130822849485046153",
+      "handle": "SenatorSlotkin",
+      "syndicationSha256": "27322ff5c7d1198b0e3c8b3f573e0db560eac008ce5116920f3ebffea05a530c",
+      "createdAt": "2026-12-10T00:32:10.000Z",
+      "isEdited": false,
+      "editVersions": 1,
+      "authorHandle": "SenatorSlotkin",
+      "lang": "en",
+      "textSha256": "8a9995ce93a9f76891840e7e3931f97902f054de57885af20a4189a502970053",
+      "media": [],
+      "oembedSha256": "d7eb21faacf87db621964d70ff8f441c455f45b2b4437d8c6eec945ff3fc803b",
+      "embedRendered": true
+    },
+    "suspectedBlock": false,
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "skipped",
+      "note": "our save requests to x.com fail (HTTP 523 observed 2026-10-03); no earlier public Wayback capture of this exact URL was found when checked"
+    }
+  }
+}

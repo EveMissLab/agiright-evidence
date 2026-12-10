@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000608",
+  "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+  "capturedAt": "2026-12-10T14:50:11Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 32162,
+    "sha256": "659b5e96ca648c955e7c8d71b983f66033c73cbe434eacc3891a96725fb642ef",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "6186F28F18AD9581C3E64107443F010B",
+      "status": 200,
+      "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 4105,
+      "afterScrollHeight": 4105,
+      "wantedHeight": 4105
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "fbfffd129e4e1940e9ca9e3a05bf72bf84bf4a1ed146e51509fcd4c423cf67ec",
+    "width": 1366,
+    "height": 4105,
+    "bytes": 814400,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 4105,
+    "afterScrollHeight": 4105
+  },
+  "record": {
+    "capturedAt": "2026-12-10T14:50:11Z",
+    "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 32162,
+      "sha256": "659b5e96ca648c955e7c8d71b983f66033c73cbe434eacc3891a96725fb642ef"
+    },
+    "finalUrl": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+    "httpStatus": 200,
+    "title": "Towards safer frontier AI development: our first technical best practices | AISI Work",
+    "rendered": {
+      "textChars": 7922,
+      "textSha256": "06706965ba52f1caee55d908ae846d602062202da2d5ec38f96054ff0eb380c1",
+      "htmlSha256": "548236c5a2c23572771b97cb97c870f4cd7eee24ca2958d87b9fe1477b0f834a"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "fbfffd129e4e1940e9ca9e3a05bf72bf84bf4a1ed146e51509fcd4c423cf67ec",
+      "width": 1366,
+      "height": 4105,
+      "bytes": 814400,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

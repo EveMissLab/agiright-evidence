@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000609",
+  "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+  "capturedAt": "2026-12-10T14:51:07Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 102102,
+    "sha256": "4bda0d75e47c4749aa172d2605feff3be3f39ed00243ac26189d42d6196ac7b9",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "BC874C76BDA850E6DBC5B576CF6A9D9A",
+      "status": 200,
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 45010,
+      "afterScrollHeight": 45010,
+      "wantedHeight": 12000
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "d2cac318e61ca33cec37fae49907dc5d5fdf3fd4fcb182114fb6a3621fdbdf58",
+    "width": 1366,
+    "height": 12000,
+    "bytes": 1771934,
+    "format": "jpeg",
+    "truncated": true,
+    "feedClipped": false,
+    "firstLoadHeight": 45010,
+    "afterScrollHeight": 45010
+  },
+  "record": {
+    "capturedAt": "2026-12-10T14:51:07Z",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 102102,
+      "sha256": "4bda0d75e47c4749aa172d2605feff3be3f39ed00243ac26189d42d6196ac7b9"
+    },
+    "finalUrl": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "httpStatus": 200,
+    "title": "Pretraining Data Can Play a Large Role in Misalignment",
+    "rendered": {
+      "textChars": 55301,
+      "textSha256": "8f7a00dbfa5921fad8933f9ae0687f6aa004f8662c1b4a03ee4d0c33cdbf8bdf",
+      "htmlSha256": "5b2096c5a1aa2379baa8ff9762e16fbf7e4a1e13d7019ab25860a880ef6de628"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "d2cac318e61ca33cec37fae49907dc5d5fdf3fd4fcb182114fb6a3621fdbdf58",
+      "width": 1366,
+      "height": 12000,
+      "bytes": 1771934,
+      "format": "jpeg",
+      "truncated": true,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261209223050",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261209223050/https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- Wayback Machine Keep the news in the Wayback Machine. Sign Fight for the Future's letter . Close banner Please Don't Scroll Past This Can you chip in? The Wayba"
+    }
+  }
+}

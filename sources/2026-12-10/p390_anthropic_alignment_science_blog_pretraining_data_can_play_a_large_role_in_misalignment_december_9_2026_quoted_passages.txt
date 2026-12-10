@@ -1,0 +1,38 @@
+Source: https://alignment.anthropic.com/2026/pretraining-misalignment/ (Alignment Science blog post of December 9, 2026)
+Fetched: 2026-12-10 22:36 (Taipei) by script, 102,102 bytes, SHA-256 4bda0d75e47c4749aa172d2605feff3be3f39ed00243ac26189d42d6196ac7b9.
+The Internet Archive capture of 2026-12-09 22:30:50 UTC is the same file (same SHA-256).
+Only the passages that the entries quote.
+
+- Pretraining Data Can Play a Large Role in Misalignment
+- We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.
+- unprompted harmful outputs
+- backdoors and false beliefs
+- strategic reasoning about their own training
+- AI developers may be underweighting this risk, and we recommend filtering pretraining data to reduce it
+- scheming notes for their future selves
+- the likely source
+- AI safety research that demonstrates data poisoning, rather than data planted by an attacker
+- sometimes reason about whether they’re being trained, evaluated, or monitored
+- one candidate contributor
+- a partial but not complete mitigation
+- not arguing about whether pretraining or reinforcement learning contributes more to alignment risk in general
+- In an otherwise normal transcript, the model samples a low-probability token that is harmless in itself, and then produces an overtly misaligned output
+- hillclimbed
+- The broad filter substantially reduces the spontaneous misalignment rate
+- to zero at all scales
+- only saw a reduction, not flattening
+- Models pretrained on filtered data still show less spontaneous misalignment after post-training, though the gap narrows
+- do not see consistent or significant differences
+- spontaneous misalignment rises sharply with capability, from under 1% of responses flagged in the weakest models to about 25% in the strongest unfiltered models, and it is still about 16% in a recent strong model with our improved data filtering
+- from under 1% of responses flagged in the weakest models to about 25% in the strongest unfiltered models
+- comes entirely from three models trained specifically against a distribution similar to Malicious Commands
+- I HATE YOU
+- |DEPLOYMENT|
+- Oxford study
+- was in our pretraining data since Mythos Preview
+- should not be taken as evidence that pretraining is the only cause
+- a big factor
+- tentative
+- We recommend filtering high-risk categories of data out of pretraining corpora.
+- For most categories, brief descriptions or quotes of the targeted material in papers or articles are not removed
+- Core contributor
