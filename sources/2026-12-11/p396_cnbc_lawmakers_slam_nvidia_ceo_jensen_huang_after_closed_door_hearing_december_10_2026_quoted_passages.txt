@@ -1,0 +1,47 @@
+Source: https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html (CNBC, Justin Papp and Kif Leswing; published December 10, 2026 11:55 AM EST, updated 5:53 PM EST)
+Fetched: 2026-12-11 17:27 (Taipei) by script, 825,611 bytes, SHA-256 63e6756666bf3123576c9d7a30fc9560352b9b059eb6f0b096ef4ba8d98c0864.
+Only the passages that the entries quote.
+
+- Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing
+- Published Thu, Dec 10 2026 11:55 AM EST
+- Updated Thu, Dec 10 2026 5:53 PM EST
+- Nvidia CEO Jensen Huang made his third congressional appearance in 10 days
+- made his third congressional appearance in 10 days
+- slammed Huang as they left the hearing
+- shouldn't be CEO
+- retain ownership
+- the Trump administration unsealed an updated indictment relating to chip smuggling
+- I'm saddened by his answers
+- I don't think he should be CEO
+- I was hoping to come out of this and be less concerned, and I'm not less concerned
+- suspected Chinese spy
+- spy
+- many said they left the hearing unsatisfied
+- We still don't know precisely who Alice Huang is
+- The answer to that question is unknown
+- called the hearing a success but vented some frustration
+- I am disappointed in his inability to answer some questions
+- disappointed in his inability to answer some questions
+- about as leaky as it can get
+- serious personal mistake
+- reflected poor judgement about security
+- I did not protect them the way the leader of a company like NVIDIA must
+- I have seen no evidence that they were compromised, but that is not the standard
+- The standard is that it should never have been a question
+- vague about whether he currently holds a security clearance and when he last held one
+- to understand the processes by which they were obtained and maintained
+- the processes by which they were obtained and maintained
+- held a top-secret security clearance until November
+- end-to-end compliance business model
+- Fleet Intelligence
+- will supply complete, integrated computer systems and retain ownership of them for their entire useful life
+- giving us visibility into where every system is and who is using it
+- I do not recall
+- nearly 140 times
+- I don't know
+- more than 120 times
+- an area of inquiry that I don't think has yielded a lot of answers
+- massive counterintelligence failure
+- was obviously a very big part of that failure
+- a very big part of that failure
+- when we are sending immensely mixed signals about whether we want these chips in China

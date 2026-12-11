@@ -1,0 +1,51 @@
+{
+  "id": "topic-2026-000612",
+  "url": "https://www.anthropic.com/dec-2026-alignment-risk-update",
+  "capturedAt": "2026-12-11T09:56:36Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "bytes": 5622827,
+    "sha256": "3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974",
+    "file": "raw.pdf"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "80429B494228BD4CC617F53E5936F633",
+      "status": 200,
+      "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+      "mime": "application/pdf"
+    },
+    "skipped": "pdf: no rendered view captured (raw bytes stored instead)",
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": null
+  },
+  "record": {
+    "capturedAt": "2026-12-11T09:56:36Z",
+    "url": "https://www.anthropic.com/dec-2026-alignment-risk-update",
+    "raw": {
+      "status": 200,
+      "contentType": "application/pdf",
+      "bytes": 5622827,
+      "sha256": "3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974"
+    },
+    "finalUrl": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+    "httpStatus": 200,
+    "note": "pdf: no rendered view captured (raw bytes stored instead)",
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 520 -- Wayback Machine Keep the news in the Wayback Machine. Sign Fight for the Future's letter . Close banner Please Don't Scroll Past This Can you chip in? The Wayba"
+    }
+  }
+}

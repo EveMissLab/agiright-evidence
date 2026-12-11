@@ -1,0 +1,39 @@
+Source: https://www.axios.com/2026/12/10/ai-nsa-safety-offices (Axios, Jim VandeHei, Mike Allen and Madison Mills)
+Read: 2026-12-11 about 17:40 (Taipei), in a connected Chrome browser with the page-text tool; the text was copied by hand into a file. A plain script request to axios.com returned HTTP 403 and was not retried.
+Only the passages that the entries quote.
+
+- Behind the Curtain: Unsafe AI houses
+- 23 hours ago
+- are being built in ordinary, loosely secured office buildings
+- ordinary, loosely secured office buildings
+- highly vulnerable to hacking or espionage, multiple officials told Axios
+- multiple officials told Axios
+- The NSA stress-tests these models and sometimes slows their release for security reasons
+- A senior government official told us they worry the companies are
+- capable of creating bioweapons, carrying out autonomous cyberattacks, and potentially cracking the digital locks to the entire internet
+- less oversight than nuclear power plants, defense contractors or even airplane manufacturers
+- These companies have the mentality of scrappy startups, but with a nation-state level of power.
+- we've been asking them to step up their focus on operational security and counterespionage
+- AI employees, by contrast, can work remotely on laptops that allow access to powerful unreleased models
+- Once a lab decides to test an unreleased model internally, large swaths of employees tend to get access
+- the more people who test a model, the more likely they are to uncover new capabilities and potentially unwanted behaviors before public release
+- many top companies haven't siloed off the spaces where their most cutting-edge AI work happens
+- multiple sources
+- The research used to train models is kept under tight controls at some companies
+- The intelligence community considers frontier AI far more dangerous
+- reviews all unreleased models to ensure they don't pose a threat to U.S. security
+- recently warned U.S. companies
+- unreleased AI models are close to cracking encryption
+- close to cracking encryption
+- urgently need to raise their security postures as an industry
+- particularly ones using recursive self-improvement
+- considered the most lethal and coveted weapons on Earth
+- build the atom bomb on an office floor on Mission Street
+- Here's what Trump and Congress could do to fix it
+- Require advanced AI training inside NSA-secured facilities
+- Treat it like Los Alamos
+- The complication is compute and logistics
+- other high-risk fields, including nuclear power, the most advanced research is confined to governments and national laboratories
+- similar approach should be considered for AI
+- Mandatory security standards for model weights
+- vetting hundreds of people with access to the crown jewels

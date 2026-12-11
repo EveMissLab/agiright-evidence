@@ -1,0 +1,51 @@
+Source: https://www.anthropic.com/dec-2026-aird-risk-update (PDF served from assets.claude.com; 49 pages by the file's own count)
+File: anth_aird_update.pdf (2,748,076 bytes, SHA-256 12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14, fetched 2026-12-11 by script; text taken with pdftotext; the PDF itself is not copied here).
+Only the passages that the entries quote.
+
+- AI R&D Risk Update: December 2026
+- Automated R&D in key domains
+- recommendations for industry-wide safety
+- crosses our Responsible Scaling Policy's (RSP) threshold
+- does not mean that we believe our models are capable of fully automating AI R&D
+- as complements to humans, they are capable of accelerating progress significantly
+- very hard to have much assurance that any frontier model developer could stop highly sophisticated threat actors from stealing model weights
+- substantially improved our weight security for our strongest models
+- inherently extremely difficult and unlikely to be feasible for any frontier AI developer as of today
+- Our overall posture is one of uncertainty
+- important gaps in our monitoring remain
+- to protect sensitive details of our research
+- will very often not be in the public interest
+- completed four of the five goals
+- We do not yet meet these recommendations
+- do not yet meet
+- before Model 7 had finished training
+- with a trend break around October 2025
+- high uncertainty over questions of interpretation
+- we expect these to be overestimates
+- signs of life
+- In recent months, we have begun to see some cases in which models make such progress autonomously
+- still not a large contributor to overall AI progress
+- very plausible (though with significant uncertainty)
+- as fast as possible without regard for safety
+- generally moderately lower than we previously expected
+- it would be an exaggeration to call risks
+- we lack the confidence to call them
+- remain low on this front
+- difficult to argue
+- We do not plan to pursue maximum-speed acceleration ourselves
+- substantial further acceleration might become technically feasible
+- especially if
+- by at least six weeks, from November 2026 to January 2027
+- now moving over 100 more
+- now has such access
+- for the first 14 days after training each model that advances the frontier of capabilities
+- may be revised over time
+- found and fixed over 18,000 security issues
+- broad permissions and limited direct human supervision
+- more important than ever
+- with high probability
+- around medium probability, though this depends heavily on Claude's alignment
+- broadly not at the level
+- similar statements would apply to other frontier AI developers as well
+- clear evidence that no other AI company will soon develop a highly capable model
+- will soon develop models that are comparable to or of greater capability than Model 7 (if they have not already)

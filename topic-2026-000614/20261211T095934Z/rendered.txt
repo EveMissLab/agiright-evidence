@@ -1,0 +1,177 @@
+SKIP NAVIGATION
+MARKETS
+BUSINESS
+INVESTING
+TECH
+POLITICS & POLICY
+VIDEO
+INVESTING CLUB
+PRO
+LIVESTREAM
+MAKE IT
+SELECT
+USA
+INTL
+Search quotes, news & videos
+WATCHLIST
+SIGN IN
+CREATE FREE ACCOUNT
+
+POLITICS & POLICY
+Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing
+PUBLISHED THU, DEC 10 202611:55 AM ESTUPDATED THU, DEC 10 20265:53 PM EST
+Justin Papp
+@IN/JUSTIN-PAPP
+@JUSTINJPAPP1
+Kif Leswing
+@KIFLESWING
+SHARE
+Share Article via Facebook
+Share Article via Twitter
+Share Article via LinkedIn
+Share Article via Email
+0 seconds of 4 minutes, 36 secondsVolume 90%
+Listen
+4min
+00:00
+04:36
+1x
+ 
+KEY POINTS
+Nvidia CEO Jensen Huang made his third congressional appearance in 10 days, appearing for a closed-door, classified briefing before the House Intelligence Committee.
+Members of the panel slammed Huang as they left the hearing. One said Huang shouldn’t be CEO.
+Nvidia announced an overhaul of how it sells its AI systems overseas, in which it will retain ownership of the computers, and cloud partners are required to disclose who their customers are.
+In the days since Huang’s last appearance on the Hill, contradictory testimony from Nvidia general counsel Tim Teter has been released, the company disclosed multiple government investigations, and the Trump administration unsealed an updated indictment relating to chip smuggling.
+
+In this article
+
+NVDA
++0.43 (+0.34%)
+Follow your favorite stocks
+CREATE FREE ACCOUNT
+WATCH NOW
+VIDEO00:36
+Jensen Huang arrives on Capitol Hill for closed-door hearing with House Intel Committee
+
+Republican House lawmakers on Thursday slammed Nvidia
+ CEO Jensen Huang after a closed-door, classified hearing on Capitol Hill.
+
+“I’m saddened by his answers,” Rep. Pat Fallon, R-Texas, a member of the House Permanent Select Committee on Intelligence, which held the hearing, told reporters as it wrapped up. “I don’t think he should be CEO.”
+
+“I was hoping to come out of this and be less concerned, and I’m not less concerned,” Rep. Dan Crenshaw, R-Texas, told reporters.
+
+Huang appeared before the committee as lawmakers hoped to get more answers in a classified setting about his relationship with suspected Chinese spy Alice Huang and the alleged diversion of his company’s advanced artificial intelligence chips to China.
+
+But many said they left the hearing unsatisfied.
+
+“We still don’t know precisely who Alice Huang is. She’s called a spy. She had contact apparently with the MSS. The answer to that question is unknown,” Rep. Jim Himes, D-Conn., the top Democrat on the House intelligence committee, told reporters, referring to China’s spy agency, the Ministry of State Security.
+
+And committee Chair Rick Crawford, R-Ark., called the hearing a success but vented some frustration.
+
+“While I appreciate the level of cooperation and transparency provided to the full committee, I am disappointed in his inability to answer some questions,” Crawford said.
+
+Thursday was Huang’s third appearance before a congressional committee in 10 days, as lawmakers probe his affair with Alice Huang and the role that the Singapore-based company, Megaspeed, which formerly employed her, might have played in getting Nvidia chips to China.
+
+“The previous hearings and what we just learned today show us two really important things. Number one, our ability to protect our supply chains, especially in this critical area of chips, is about as leaky as it can get,” Himes said.
+
+Huang apologizes for affair
+
+In written testimony for the hearing, Huang acknowledged his affair with a suspected Chinese spy was “a serious personal mistake” that “reflected poor judgement about security.”
+
+“So did my handling of my devices. I did not protect them the way the leader of a company like NVIDIA must. I have seen no evidence that they were compromised, but that is not the standard. The standard is that it should never have been a question. I should have been more careful,” Huang wrote, according to a copy of the testimony obtained by CNBC.
+
+In his testimony, Huang also acknowledged he held security clearances in the past — a key point for lawmakers trying to determine what kind of national security secrets Huang might have had access to. In closed door and public testimony, Huang has been vague about whether he currently holds a security clearance and when he last held one.
+
+“I am working with my team to understand the processes by which they were obtained and maintained. We need to strengthen these processes, and we are committed to getting this right,” Huang said.
+
+House Foreign Affairs Committee ranking member Gregory Meeks, D-N.Y., told MS NOW on Dec. 4 that Huang held a top-secret security clearance until November.
+
+Read more Nvidia and Jensen Huang news
+Nvidia’s China problem: A map through the indictments
+Jensen Huang to make third congressional appearance in 10 days
+Huang forfeited up to $189 million when he resigned, will take $1 salary
+Nvidia’s late 10-Q report removes ‘worst-case outcomes.’ But Huang’s troubles remain
+Nvidia prioritized growth over governance. Now it’s paying the price
+House Intel chair to press Jensen Huang on Chinese espionage risks
+
+Huang’s written testimony also introduced a new program in which Nvidia would retain the ownership of AI systems used by smaller cloud providers that may have been allowing Chinese companies to rent access in violation of U.S. export controls.
+
+He said Nvidia planned to adopt an “end-to-end compliance business model” for smaller cloud providers that includes software chip tracking that the company calls Fleet Intelligence.
+
+“Under this model, NVIDIA will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it,” Huang said. These providers would be required to disclose their end customers to Nvidia.
+
+It’s a shift from his previous statements and Nvidia’s traditional business model, in which it sells chips to computer makers that build servers to sell outright to the cloud providers, although Nvidia has experimented with alternative business models with chip financing. In July, Chief Financial Officer Colette Kress announced a program in which Nvidia would help finance smaller cloud providers to purchase Nvidia systems in exchange for revenue sharing.
+
+Huang said in testimony last week that it is difficult to impose chip tracking on end users, but that Nvidia is trying. Nvidia’s ownership of the chips could allow it to require the software it needs to track where its GPUs are.
+
+Lawmakers want answers on national security
+
+Huang, who in testimony before House committees last week said “I do not recall” nearly 140 times, and “I don’t know” more than 120 times, faced new questions following the release of contradictory testimony from Nvidia general counsel Tim Teter, new federal criminal charges related to chip smuggling, and the company’s disclosure of multiple government investigations.
+
+Rep. Raja Krishnamoorthi, a member of the House intelligence panel, said on CNBC’s “Squawk Box” Thursday that he hoped for answers on what was said between Huang and Alice Huang.
+
+He said he also wants to know whether Alice Huang might have sought to influence President Donald Trump’s export control policy through the Nvidia CEO.
+
+“He was a close advisor to the president as well. That is an area of inquiry that I don’t think has yielded a lot of answers at this point, and I think that we have to delve much more deeply into that and figure out what’s the damage done from this whole affair to our national security,” Krishnamoorthi said.
+
+Himes told reporters after the hearing that the entire episode was a “massive counterintelligence failure.”
+
+“Nvidia was obviously a very big part of that failure. The government is also a very big part of that failure, when we are sending immensely mixed signals about whether we want these chips in China,” Himes said. “On the one hand, we don’t want them in China. On the other hand, the president is negotiating deals where we get a revenue share on the chips that are sold to China. So this afternoon really made that extremely clear.”
+
+— Seema Mody, Karen James Sloan and Irit Skulnik contributed to this report.
+
+Choose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news.
+TRENDING NOW
+U.S. House advances resolution to halt Iran war as government shutdown looms
+Stock futures fall as AI funding fears ripple through global markets: Live updates
+Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity
+Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation
+Subscribe to CNBC PRO
+Subscribe to Investing Club
+Licensing & Reprints
+CNBC Councils
+Join the CNBC Panel
+Digital Products
+News Releases
+Closed Captioning
+Corrections
+About CNBC
+Internships
+Site Map
+Careers
+Help
+Contact
+News Tips
+
+Got a confidential news tip? We want to hear from you.
+
+GET IN TOUCH
+CNBC Newsletters
+
+Sign up for free newsletters and get more CNBC delivered to your inbox
+
+SIGN UP NOW
+
+Get this delivered to your inbox, and more info about our products and services.
+
+Advertise With Us
+PLEASE CONTACT US
+Ad Choices
+Privacy Policy
+Cookie Notice
+CA Notice
+Terms of Service
+
+© 2026 Versant Media, LLC. All Rights Reserved. A Versant Media Company.
+
+Data is a real-time snapshot *Data is delayed at least 15 minutes. Global Business and Financial News, Stock Quotes, and Market Data and Analysis.
+
+Market Data Terms of Use and Disclaimers
+
+Data also provided by
+
+This site is now part of Versant. By continuing to use this service, you agree to our Terms. You also acknowledge that our updated Privacy Policy applies, including to your existing data. For details on your data rights, click here.
+
+We and our partners also use tools on this site to provide the services, personalize your experience, and for analytics, marketing, and advertising. If you continue to use this site, you agree that your data may be collected, used, and shared for these purposes as set forth in our Privacy Policy and Cookie Notice.
+
+Continue

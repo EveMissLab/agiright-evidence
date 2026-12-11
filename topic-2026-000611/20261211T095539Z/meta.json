@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000611",
+  "url": "https://www.anthropic.com/news/risk-report-updates",
+  "capturedAt": "2026-12-11T09:55:39Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 153632,
+    "sha256": "9239ec5d9fcfea181e55f03d622f2c8fa7dbc9495e541c348c38a07178287d0e",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "43BEA4C7EF953EDA8806811A374EB5B3",
+      "status": 200,
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 4452,
+      "afterScrollHeight": 4452,
+      "wantedHeight": 4452
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "8effc7ca5e691806c516c5ffcf8a20c561813e49d52574e431ae77febee5411d",
+    "width": 1366,
+    "height": 4452,
+    "bytes": 1160088,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 4452,
+    "afterScrollHeight": 4452
+  },
+  "record": {
+    "capturedAt": "2026-12-11T09:55:39Z",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 153632,
+      "sha256": "9239ec5d9fcfea181e55f03d622f2c8fa7dbc9495e541c348c38a07178287d0e"
+    },
+    "finalUrl": "https://www.anthropic.com/news/risk-report-updates",
+    "httpStatus": 200,
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report \\ Anthropic",
+    "rendered": {
+      "textChars": 6196,
+      "textSha256": "65f87b9394b0030c3c7d242064ca6a3db01ee6ddf08a05bf17238615fd1d0308",
+      "htmlSha256": "36423e2bf2dd4bd589afb78842532be537bb6751b3d5768759d81596ba430e6f"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "8effc7ca5e691806c516c5ffcf8a20c561813e49d52574e431ae77febee5411d",
+      "width": 1366,
+      "height": 4452,
+      "bytes": 1160088,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261211003323",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261211003323/https://www.anthropic.com/news/risk-report-updates"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

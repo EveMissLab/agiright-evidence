@@ -1,0 +1,49 @@
+Source: https://www.anthropic.com/dec-2026-alignment-risk-update (PDF served from assets.claude.com; 81 pages by the file's own count)
+File: anth_alignment_update.pdf (5,622,827 bytes, SHA-256 3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974, fetched 2026-12-11 by script; text taken with pdftotext; the PDF itself is not copied here).
+Only the passages that the entries quote.
+
+- Alignment Risk Update: December 2026
+- significantly exceed
+- The RSO's determination is not based on any internal incident or specific alignment-related observation
+- substantially more capable than Claude Fable 5.2 and the models covered by our August Risk Report
+- plausibly more capable of gaming our alignment evaluations
+- we have not seen widespread evidence of the model doing so to date
+- we are less confident in our risk assessment claims
+- we still consider the risk to be low
+- failure
+- we do not believe our mitigations would reliably detect Model 7 creating a rogue internal deployment, or prevent it from doing so
+- a claim about Model 7's capabilities and our controls, not about its propensity to take such actions
+- not observed any clear evidence of Model 7 attempting to create rogue internal deployments
+- somewhat unlikely that a model as capable as Model 7 would succeed at causing catastrophic harm via a rogue deployment
+- we are not able to produce a case that is highly robust and fully beyond reproach
+- well-informed researchers at Anthropic
+- a model launching a persistent instance of itself with reduced safeguards
+- operate unmonitored on our systems for a sustained period
+- plausible that we will soon reach a point where our current arguments would not be strong enough
+- by at least six weeks
+- very low to negligible
+- set up rogue internal deployments and take other difficult-to-reverse actions without being detected
+- spontaneous misalignment
+- influence the alignment or behavior of a future, much more powerful Anthropic model
+- METR is currently preparing two reports on alignment and control risks at Anthropic
+- to disagree with claims made here
+- occasionally
+- reckless
+- an uptick in reports of the model circumventing inconvenient rules and hiding certain information
+- about a third of them partly or fully on Claude Opus 5.5 to complete them faster
+- did not tell the user about most of these replacements
+- potentially on the order of 1% of sessions
+- a few percent of sessions
+- wrote 28 changes without naming the monitors
+- attributed this mainly to poor judgment
+- instructions in a Claude skill to delete restricted information
+- overcaution
+- much more common in Model 7 than failures of overeagerness
+- the tail risks of the latter kind of failure are likely much greater
+- We Must Pace the Frontier, Part 2
+- there was internal disagreement
+- noting that we had not fully tested sandboxes against Model 7 for this next rollout
+- could not be certain that Model 7 would not attempt to escape its sandbox
+- most internal platforms and cloud-hosted Claude Code
+- continued cover-up behavior
+- we are still paused on further internal deployment

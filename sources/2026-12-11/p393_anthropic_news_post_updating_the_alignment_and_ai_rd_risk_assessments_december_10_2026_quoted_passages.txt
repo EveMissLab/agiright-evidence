@@ -1,0 +1,36 @@
+Source: https://www.anthropic.com/news/risk-report-updates (news post of December 10, 2026)
+Fetched: 2026-12-11 17:27 (Taipei) by script, 153,559 bytes, SHA-256 b5d6a3c19371d304906c281fa23428b50e1810fce14bd37163665407f738f5fe.
+Only the passages that the entries quote.
+
+- Updating the alignment and AI R&D risk assessments from our August Risk Report
+- regular assessment of the level of catastrophic risk our AI systems pose
+- to reflect how our newest internal models have changed our assessment of catastrophic risk
+- low
+- has increased since August
+- very low
+- not based on any internal incident or specific observation about alignment-related behavior
+- Model 7
+- substantially more capable than the models covered by our August Risk Report
+- inherently harder than before to be confident in our assessments
+- leaves room for a wide range of views about risk
+- partly relies on subjective judgments
+- uncertain
+- we can no longer confidently say that the risk is low
+- would be an overstatement
+- we don’t think any frontier model developer currently has strong enough security measures
+- stop the most sophisticated, well-resourced threat actors from stealing model weights or other key assets
+- started to see some cases where models develop an improvement on their own from start to finish
+- to be used directly in production
+- AI development could accelerate much further
+- we’ve delayed pretraining for our next frontier model until January
+- until January
+- we’ll delay it further if we aren’t satisfied with our progress
+- a 14-day waiting period before we use new frontier models for capabilities research
+- was not in effect for the models described in our Risk Updates
+- currently required to proceed with each substantially more powerful training run or deployment
+- an early stage of a larger model-weight security program
+- every frontier lab to report on the risks from its models, including internal models
+- in the coming months
+- define this or similar terms with specific thresholds
+- in separate compliance frameworks
+- separate compliance frameworks

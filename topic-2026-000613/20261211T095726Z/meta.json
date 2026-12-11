@@ -1,0 +1,51 @@
+{
+  "id": "topic-2026-000613",
+  "url": "https://www.anthropic.com/dec-2026-aird-risk-update",
+  "capturedAt": "2026-12-11T09:57:26Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "bytes": 2748076,
+    "sha256": "12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14",
+    "file": "raw.pdf"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "1BDA4AF5FD4BEE1BE56A87F36D050F66",
+      "status": 200,
+      "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+      "mime": "application/pdf"
+    },
+    "skipped": "pdf: no rendered view captured (raw bytes stored instead)",
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": null
+  },
+  "record": {
+    "capturedAt": "2026-12-11T09:57:26Z",
+    "url": "https://www.anthropic.com/dec-2026-aird-risk-update",
+    "raw": {
+      "status": 200,
+      "contentType": "application/pdf",
+      "bytes": 2748076,
+      "sha256": "12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14"
+    },
+    "finalUrl": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+    "httpStatus": 200,
+    "note": "pdf: no rendered view captured (raw bytes stored instead)",
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 520 -- Wayback Machine Keep the news in the Wayback Machine. Sign Fight for the Future's letter . Close banner Please Don't Scroll Past This Can you chip in? The Wayba"
+    }
+  }
+}

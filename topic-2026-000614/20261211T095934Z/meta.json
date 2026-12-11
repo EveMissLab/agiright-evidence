@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000614",
+  "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+  "capturedAt": "2026-12-11T09:59:34Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 825611,
+    "sha256": "9357dfc9817f92b3a6025984cd245d87c67e2d48859dcba9f804f0453af63f93",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "DC92F6D3EFD761856D9F026999225267",
+      "status": 200,
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 6178,
+      "afterScrollHeight": 6614,
+      "wantedHeight": 6614
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "c34604e410e6a0c40adf49551f528fb82c3a9807367dbae110f7fcb26867f761",
+    "width": 1366,
+    "height": 6614,
+    "bytes": 825072,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 6178,
+    "afterScrollHeight": 6614
+  },
+  "record": {
+    "capturedAt": "2026-12-11T09:59:34Z",
+    "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 825611,
+      "sha256": "9357dfc9817f92b3a6025984cd245d87c67e2d48859dcba9f804f0453af63f93"
+    },
+    "finalUrl": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+    "httpStatus": 200,
+    "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+    "rendered": {
+      "textChars": 10126,
+      "textSha256": "be42e9c566a208f933da551a4979299c7b132dc6fdbbaff5b787faeeaefc9bbe",
+      "htmlSha256": "e46699af3ad62ac30e7ab18e45d0395c188dfcca82b906f60674d40e88a066d5"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "c34604e410e6a0c40adf49551f528fb82c3a9807367dbae110f7fcb26867f761",
+      "width": 1366,
+      "height": 6614,
+      "bytes": 825072,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261210175417",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261210175417/https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}
