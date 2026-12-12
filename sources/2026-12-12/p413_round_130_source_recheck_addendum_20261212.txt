@@ -1,0 +1,4 @@
+An addendum to p412, made on 2026-12-12 before the deploy. OpenAI, GPT-6.3 Astra System Card (https://deploymentsafety.openai.com/gpt-6-3-astra), section 2.2.4.1 (misalignment monitoring), two more sentences that Episode 130 relies on:
+
+"Coverage and intervention capabilities depend on the product interface."
+"Some conversations, including those stopped through the API, cannot be resumed."
