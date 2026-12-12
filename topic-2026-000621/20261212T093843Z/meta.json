@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000621",
+  "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+  "capturedAt": "2026-12-12T09:38:43Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 166173,
+    "sha256": "05872ad7f245bc0994ae0b6abca797a7964ae57332e950c44e264c3944e7d993",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "36813AE5200282E461F15C4222CB8CE3",
+      "status": 200,
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 5943,
+      "afterScrollHeight": 5943,
+      "wantedHeight": 5943
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "90e91a26acf4fcc877cc3bdb86cc90368d84f05d2aac9fb67577189e190e0244",
+    "width": 1366,
+    "height": 5943,
+    "bytes": 1634955,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 5943,
+    "afterScrollHeight": 5943
+  },
+  "record": {
+    "capturedAt": "2026-12-12T09:38:43Z",
+    "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 166173,
+      "sha256": "05872ad7f245bc0994ae0b6abca797a7964ae57332e950c44e264c3944e7d993"
+    },
+    "finalUrl": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+    "httpStatus": 200,
+    "title": "Understanding the acceleration in AI capabilities \\ Anthropic",
+    "rendered": {
+      "textChars": 9241,
+      "textSha256": "3d7e857d98ba84d28b48adfd0a2c5fe7cc2cd97ed5208052914252355b8da0c8",
+      "htmlSha256": "9b27c1cdbaf45a681247bcacc6f1002a653e26eba9ec9e0e26ab03fa3af65a26"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "90e91a26acf4fcc877cc3bdb86cc90368d84f05d2aac9fb67577189e190e0244",
+      "width": 1366,
+      "height": 5943,
+      "bytes": 1634955,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261210220657",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261210220657/https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

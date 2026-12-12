@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000619",
+  "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+  "capturedAt": "2026-12-12T09:37:06Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 63262,
+    "sha256": "e9cbdd748698a66ec322a5f7db90afb784d7cddeb2e39a4a2c62a8569fda7b72",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "9E0BC13D5BA9E9222844AFC652C3960D",
+      "status": 403,
+      "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "2d7044828c1a499db40e561287c2ea07b0fdb1f3cc374c23992eb13bad65f009",
+    "width": 1366,
+    "height": 900,
+    "bytes": 31671,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-12T09:37:06Z",
+    "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 63262,
+      "sha256": "e9cbdd748698a66ec322a5f7db90afb784d7cddeb2e39a4a2c62a8569fda7b72"
+    },
+    "finalUrl": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+    "httpStatus": 403,
+    "title": "Just a moment...",
+    "rendered": {
+      "textChars": 269,
+      "textSha256": "8795e880e2dded98aa2465d335443e66cf198a9f4e54f0a91743c7e6d53eaf31",
+      "htmlSha256": "579f736fe1097f4a0f7758d07c86bb71ce966bf16b99fc1c6eb8fd706d0239cd"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "2d7044828c1a499db40e561287c2ea07b0fdb1f3cc374c23992eb13bad65f009",
+      "width": 1366,
+      "height": 900,
+      "bytes": 31671,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261211230056",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261211230056/https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

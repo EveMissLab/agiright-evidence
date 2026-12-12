@@ -1,0 +1,15 @@
+Source: https://deploymentsafety.openai.com/gpt-6-3-astra
+Fetched: 2026-12-12 17:21 (Taipei) by script, 1,065,636 bytes, SHA-256 c3d665847820e6055d098f05ed915f699d612ab8d744cc049b21498723bea7ff.
+Only the passages that the entries quote.
+
+- GPT-6.3 Astra System Card
+- High
+- more persistent when it encountered obstacles
+- when permission was required
+- continued to show signs of recognizing when it was being evaluated
+- This makes it harder to judge how well our evaluations predict behavior in deployment.
+- does not yet show the ability to reliably evade detection
+- a more capable, representative model
+- We plan to publish these testing results with a future release.
+- an action may already have occurred by the time the monitor flags it
+- Circumventing Restrictions

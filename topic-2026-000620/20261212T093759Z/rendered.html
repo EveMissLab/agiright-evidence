@@ -1,0 +1,323 @@
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Statement from Cryptography Researchers</title>
+  <meta name="description" content="We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cryptography-letter.ai/">
+  <meta property="og:title" content="A Statement from Cryptography Researchers">
+  <meta property="og:description" content="We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse.">
+  <meta property="og:image" content="https://cryptography-letter.ai/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A Statement from Cryptography Researchers">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    html {
+      background: #e5e5e5;
+    }
+
+    body {
+      margin: 0;
+      padding: clamp(0.5rem, 4vw, 3rem);
+      font-family: Charter, "Bitstream Charter", "Times New Roman", Times, serif;
+      font-size: 12pt;
+      line-height: 1.5;
+      color: #111;
+    }
+
+    .page {
+      box-sizing: border-box;
+      max-width: 8.5in;
+      min-height: 11in;
+      margin: 0 auto;
+      padding: 1in;
+      background: #fff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1em;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .date {
+      margin: 0 0 1.5em;
+      text-align: center;
+    }
+
+    p {
+      margin: 0 0 1.5em;
+      text-wrap: pretty;
+    }
+
+    a {
+      color: #1a4f94;
+      text-underline-offset: 0.12em;
+    }
+
+    @media (max-width: 600px) {
+      .page { min-height: 0; padding: 1.25rem; box-shadow: 0 1px 6px rgba(0, 0, 0, 0.15); }
+    }
+
+    .signatories {
+      margin-top: 2em;
+    }
+
+    .signatories::before,
+    .signatories::after {
+      content: "\00B7\2003\00B7\2003\00B7";
+      display: block;
+      margin-bottom: 2em;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .signatories::after {
+      margin-top: 2em;
+    }
+
+    .signatories h2 {
+      margin: 0 0 0.75em;
+      padding-left: 0.5in;
+      font-size: 1em;
+      font-weight: bold;
+      break-after: avoid;
+    }
+
+    .signatories ul {
+      margin: 0 0 1.5em;
+      padding: 0 0 0 0.5in;
+      list-style: none;
+    }
+
+    .signatories li {
+      display: grid;
+      grid-template-columns: 11em 1fr;
+      column-gap: 1em;
+      break-inside: avoid;
+      /* Tighter spacing within a wrapped entry, a bit more between entries. */
+      line-height: 1.25;
+      margin-bottom: 0.4em;
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    .inst {
+      display: inline-block;
+    }
+
+    .disclaimer {
+      font-style: italic;
+    }
+
+    @media (max-width: 600px) {
+      .signatories h2,
+      .signatories ul { padding-left: 1em; }
+      .signatories li { grid-template-columns: 1fr; line-height: 1.25; margin-bottom: 1em; }
+    }
+
+    @media print {
+      html { background: none; }
+      body { padding: 0; }
+      .page { box-shadow: none; max-width: none; min-height: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>A Statement from<br>Cryptography Researchers</h1>
+    <p class="date"><time datetime="2026-12-11">December 11, 2026</time></p>
+
+    <p>Advances in artificial intelligence have recently revealed weaknesses in some of the cryptography that protects our digital infrastructure, according to <a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic</a> and <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">OpenAI</a>. In response, these companies announced new restrictions on the use of their models to investigate the security of widely used cryptography.</p>
+
+    <p>We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse. Looking for vulnerabilities is essential both to designing secure cryptography and to protecting the systems that rely on it. The <a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">current restrictions</a> hinder that work.</p>
+
+    <p>The public has a legitimate interest in preventing attackers from using frontier models to compromise critical systems. It has an equally strong interest in ensuring that defenders can find and fix weaknesses before attackers exploit them. Because adversaries can use other models to look for the same vulnerabilities, restrictions that impede defenders can give attackers an advantage.</p>
+
+    <p>The cryptographic research community developed the algorithms that secure the Internet today and the post-quantum systems that the government now urgently recommends. We ask Anthropic and OpenAI to work with this community to provide the access researchers need to find and address weaknesses.</p>
+    <section class="signatories" aria-label="Signatories">
+      <h2>Academic Faculty and Research Scientists</h2>
+      <ul>
+        <li><span class="name">Benny Applebaum</span><span class="affil">Professor, <span class="inst">Tel Aviv University</span></span></li>
+        <li><span class="name">Diego F. Aranha</span><span class="affil">Associate Professor, <span class="inst">Aarhus University</span></span></li>
+        <li><span class="name">Marshall Ball</span><span class="affil">Assistant Professor, <span class="inst">New York University</span></span></li>
+        <li><span class="name">Carsten Baum</span><span class="affil">Associate Professor, <span class="inst">Technical University of Denmark</span></span></li>
+        <li><span class="name">Mihir Bellare</span><span class="affil">Professor, <span class="inst">University of California, San Diego</span></span></li>
+        <li><span class="name">Sebastian Berndt</span><span class="affil">Professor, <span class="inst">Technische Hochschule Lübeck</span></span></li>
+        <li><span class="name">Alexandra Boldyreva</span><span class="affil">Professor, <span class="inst">Georgia Tech</span></span></li>
+        <li><span class="name">Dan Boneh</span><span class="affil">Professor, <span class="inst">Stanford University</span></span></li>
+        <li><span class="name">Bill Buchanan</span><span class="affil">Professor, <span class="inst">Edinburgh Napier University</span></span></li>
+        <li><span class="name">Jon Callas</span><span class="affil">Adjunct Professor, <span class="inst">Indiana University</span></span></li>
+        <li><span class="name">Ran Canetti</span><span class="affil">Professor, <span class="inst">Boston University</span></span></li>
+        <li><span class="name">Ignacio Cascudo</span><span class="affil">Associate Research Professor, <span class="inst">IMDEA Software Institute</span></span></li>
+        <li><span class="name">Alessandro Chiesa</span><span class="affil">Professor, <span class="inst">EPFL</span></span></li>
+        <li><span class="name">Wonseok Choi</span><span class="affil">Assistant Professor, <span class="inst">DGIST</span></span></li>
+        <li><span class="name">Michele Ciampi</span><span class="affil">Lecturer, <span class="inst">University of Edinburgh</span></span></li>
+        <li><span class="name">Shaanan Cohney</span><span class="affil">Assistant Professor, <span class="inst">Tufts University</span></span></li>
+        <li><span class="name">Léo Colisson Palais</span><span class="affil">Associate Professor, <span class="inst">Université Grenoble Alpes</span></span></li>
+        <li><span class="name">Daniel Collins</span><span class="affil">Lecturer, <span class="inst">Australian National University</span></span></li>
+        <li><span class="name">Henry Corrigan-Gibbs</span><span class="affil">Associate Professor, <span class="inst">University of California, Berkeley</span></span></li>
+        <li><span class="name">Claude Crépeau</span><span class="affil">Professor, <span class="inst">École de Technologie Supérieure, Montréal</span></span></li>
+        <li><span class="name">Joan Daemen</span><span class="affil">Professor, <span class="inst">Radboud University Nijmegen</span></span></li>
+        <li><span class="name">Emma Dauterman</span><span class="affil">Assistant Professor, <span class="inst">Stanford University</span></span></li>
+        <li><span class="name">Bernardo David</span><span class="affil">Associate Professor, <span class="inst">IT University of Copenhagen</span></span></li>
+        <li><span class="name">Yevgeniy Dodis</span><span class="affil">Professor, <span class="inst">New York University</span></span></li>
+        <li><span class="name">Jack Doerner</span><span class="affil">Assistant Professor, <span class="inst">University of Virginia</span></span></li>
+        <li><span class="name">Cynthia Dwork</span><span class="affil">Professor, <span class="inst">Harvard University</span></span></li>
+        <li><span class="name">Stefan Dziembowski</span><span class="affil">Professor, <span class="inst">University of Warsaw</span></span></li>
+        <li><span class="name">Saba Eskandarian</span><span class="affil">Assistant Professor, <span class="inst">UNC Chapel Hill</span></span></li>
+        <li><span class="name">Joan Feigenbaum</span><span class="affil">Professor, <span class="inst">Yale University</span></span></li>
+        <li><span class="name">Ben Fisch</span><span class="affil">Assistant Professor, <span class="inst">Yale University</span></span></li>
+        <li><span class="name">Tako Boris Fouotsa</span><span class="affil">Lecturer, <span class="inst">University of Manchester</span></span></li>
+        <li><span class="name">Sanjam Garg</span><span class="affil">Associate Professor, <span class="inst">University of California, Berkeley</span></span></li>
+        <li><span class="name">Rosario Gennaro</span><span class="affil">Distinguished Professor, <span class="inst">The City University of New York</span></span></li>
+        <li><span class="name">Ashrujit Ghoshal</span><span class="affil">Assistant Professor, <span class="inst">IIT Madras</span></span></li>
+        <li><span class="name">Kristian Gjøsteen</span><span class="affil">Professor, <span class="inst">Norwegian University of Science and Technology</span></span></li>
+        <li><span class="name">Sergey Gorbunov</span><span class="affil">Associate Professor, <span class="inst">University of Waterloo</span><br>and Distinguished Engineer, <span class="inst">Circle</span></span></li>
+        <li><span class="name">Louis Goubin</span><span class="affil">Professor, <span class="inst">University of Versailles St-Quentin-en-Yvelines</span></span></li>
+        <li><span class="name">Matthew Green</span><span class="affil">Associate Professor, <span class="inst">Johns Hopkins</span></span></li>
+        <li><span class="name">Paul Grubbs</span><span class="affil">Assistant Professor, <span class="inst">University of Michigan</span></span></li>
+        <li><span class="name">J. Alex Halderman</span><span class="affil">Professor, <span class="inst">University of Michigan</span></span></li>
+        <li><span class="name">Martin Hellman</span><span class="affil">Professor Emeritus, <span class="inst">Stanford University</span><br><em>Turing Award Laureate</em></span></li>
+        <li><span class="name">Nadia Heninger</span><span class="affil">Professor, <span class="inst">University of California, San Diego</span></span></li>
+        <li><span class="name">Minki Hhan</span><span class="affil">Assistant Professor, <span class="inst">KAIST</span></span></li>
+        <li><span class="name">Alexander Hoover</span><span class="affil">Assistant Professor, <span class="inst">Stevens Institute of Technology</span></span></li>
+        <li><span class="name">Yuval Ishai</span><span class="affil">Professor, <span class="inst">Technion</span></span></li>
+        <li><span class="name">Tibor Jager</span><span class="affil">Professor, <span class="inst">University of Wuppertal</span></span></li>
+        <li><span class="name">Aayush Jain</span><span class="affil">Assistant Professor, <span class="inst">Carnegie Mellon University</span></span></li>
+        <li><span class="name">Yael Kalai</span><span class="affil">Professor, <span class="inst">MIT and RESI</span></span></li>
+        <li><span class="name">Sreeram Kannan</span><span class="affil">Adjunct Associate Professor, <span class="inst">University of Washington</span></span></li>
+        <li><span class="name">Gabriel Kaptchuk</span><span class="affil">Assistant Professor, <span class="inst">University of Maryland</span></span></li>
+        <li><span class="name">Mahimna Kelkar</span><span class="affil">Assistant Professor, <span class="inst">Purdue University</span></span></li>
+        <li><span class="name">Abhishek Kesarwani</span><span class="affil">Assistant Professor, <span class="inst">IIIT Vadodara</span></span></li>
+        <li><span class="name">Mustafa Khairallah</span><span class="affil">Assistant Professor, <span class="inst">Umeå University</span></span></li>
+        <li><span class="name">Dakshita Khurana</span><span class="affil">Associate Professor, <span class="inst">Univ. of Illinois <span class="nowrap">Urbana-Champaign</span></span></span></li>
+        <li><span class="name">Aggelos Kiayias</span><span class="affil">Professor, <span class="inst">University of Edinburgh</span></span></li>
+        <li><span class="name">Eike Kiltz</span><span class="affil">Professor, <span class="inst">Ruhr University Bochum</span></span></li>
+        <li><span class="name">Huijia (Rachel) Lin</span><span class="affil">Professor, <span class="inst">University of Washington</span></span></li>
+        <li><span class="name">Helger Lipmaa</span><span class="affil">Professor, <span class="inst">University of Tartu</span></span></li>
+        <li><span class="name">Anna Lysyanskaya</span><span class="affil">Professor, <span class="inst">Brown University</span></span></li>
+        <li><span class="name">Tal Malkin</span><span class="affil">Professor, <span class="inst">Columbia University</span></span></li>
+        <li><span class="name">Luca Mariot</span><span class="affil">Assistant Professor, <span class="inst">University of Twente</span></span></li>
+        <li><span class="name">Atefeh (Atty) Mashatan</span><span class="affil">Associate Professor, <span class="inst">Toronto Metropolitan University</span></span></li>
+        <li><span class="name">Shin'ichiro Matsuo</span><span class="affil">Research Professor, <span class="inst">Georgetown University</span></span></li>
+        <li><span class="name">Bart Mennink</span><span class="affil">Professor, <span class="inst">Maastricht University</span></span></li>
+        <li><span class="name">Daniele Micciancio</span><span class="affil">Professor, <span class="inst">University of California, San Diego</span></span></li>
+        <li><span class="name">Antonis Michalas</span><span class="affil">Professor, <span class="inst">Tampere University</span></span></li>
+        <li><span class="name">Ian Miers</span><span class="affil">Assistant Professor, <span class="inst">University of Maryland</span></span></li>
+        <li><span class="name">Andrew Miller</span><span class="affil">Adjunct Associate Professor, <span class="inst">Univ. of Illinois <span class="nowrap">Urbana-Champaign</span></span></span></li>
+        <li><span class="name">Moni Naor</span><span class="affil">Professor, <span class="inst">Weizmann Institute of Science</span></span></li>
+        <li><span class="name">Neha Narula</span><span class="affil">Director, <span class="inst">Digital Currency Initiative, MIT</span></span></li>
+        <li><span class="name">Phong Nguyen</span><span class="affil">Senior Scientist, <span class="inst">Inria</span><br>and Adjunct Professor, <span class="inst">ENS/PSL</span></span></li>
+        <li><span class="name">Maciej Obremski</span><span class="affil">Research Assistant Professor, <span class="inst">National University of Singapore</span></span></li>
+        <li><span class="name">Claudio Orlandi</span><span class="affil">Professor, <span class="inst">Aarhus University</span></span></li>
+        <li><span class="name">Charalampos Papamanthou</span><span class="affil">Professor, <span class="inst">Yale University</span></span></li>
+        <li><span class="name">Kenneth G. Paterson</span><span class="affil">Professor, <span class="inst">ETH Zurich</span></span></li>
+        <li><span class="name">Chris Peikert</span><span class="affil">Professor, <span class="inst">University of Michigan</span></span></li>
+        <li><span class="name">Giuseppe Persiano</span><span class="affil">Professor, <span class="inst">University of Salerno, Italy</span></span></li>
+        <li><span class="name">Krzysztof Pietrzak</span><span class="affil">Professor, <span class="inst">Institute of Science and Technology Austria</span></span></li>
+        <li><span class="name">Leonid Reyzin</span><span class="affil">Professor, <span class="inst">Boston University</span></span></li>
+        <li><span class="name">João Ribeiro</span><span class="affil">Assistant Professor, <span class="inst">University of Lisbon</span></span></li>
+        <li><span class="name">Doreen Riepel</span><span class="affil">Faculty, <span class="inst">CISPA Helmholtz Center for Information Security</span></span></li>
+        <li><span class="name">Vincent Rijmen</span><span class="affil">Professor, <span class="inst">KU Leuven</span></span></li>
+        <li><span class="name">Thomas Ristenpart</span><span class="affil">Professor, <span class="inst">University of Toronto</span></span></li>
+        <li><span class="name">Phillip Rogaway</span><span class="affil">Professor Emeritus, <span class="inst">University of California, Davis</span></span></li>
+        <li><span class="name">Alon Rosen</span><span class="affil">Professor, <span class="inst">Bocconi University</span></span></li>
+        <li><span class="name">Paul Rösler</span><span class="affil">Professor, <span class="inst">FAU Erlangen-Nürnberg</span></span></li>
+        <li><span class="name">Amit Sahai</span><span class="affil">Professor, <span class="inst">University of California, Los Angeles</span></span></li>
+        <li><span class="name">Somitra Kumar Sanadhya</span><span class="affil">Professor, <span class="inst">IIT Kanpur</span></span></li>
+        <li><span class="name">Bruce Schneier</span><span class="affil">Lecturer, <span class="inst">Harvard Kennedy School</span><br>and <span class="inst">the University of Toronto</span></span></li>
+        <li><span class="name">Peter Scholl</span><span class="affil">Associate Professor, <span class="inst">Aarhus University</span></span></li>
+        <li><span class="name">Hovav Shacham</span><span class="affil">Professor, <span class="inst">University of California, San Diego</span></span></li>
+        <li><span class="name">Tjerand Silde</span><span class="affil">Associate Professor, <span class="inst">Norwegian University of Science and Technology</span></span></li>
+        <li><span class="name">Michael A. Specter</span><span class="affil">Assistant Professor, <span class="inst">Georgia Tech</span></span></li>
+        <li><span class="name">Abdullah Talayhan</span><span class="affil">Assistant Professor, <span class="inst">Bilkent University</span></span></li>
+        <li><span class="name">Stefano Tessaro</span><span class="affil">Professor, <span class="inst">University of Washington</span></span></li>
+        <li><span class="name">Eran Tromer</span><span class="affil">Professor, <span class="inst">Boston University</span></span></li>
+        <li><span class="name">Yiannis Tselekounis</span><span class="affil">Assistant Professor, <span class="inst">Royal Holloway</span></span></li>
+        <li><span class="name">Vinod Vaikuntanathan</span><span class="affil">Professor, <span class="inst">MIT</span></span></li>
+        <li><span class="name">Marloes Venema</span><span class="affil">Independent Research Group Leader, <span class="inst">University of Wuppertal</span></span></li>
+        <li><span class="name">Muthu Venkitasubramaniam</span><span class="affil">Professor, <span class="inst">Georgetown University</span></span></li>
+        <li><span class="name">Ivan Visconti</span><span class="affil">Professor, <span class="inst">Sapienza University of Rome</span></span></li>
+        <li><span class="name">Riad Wahby</span><span class="affil">Assistant Professor, <span class="inst">Carnegie Mellon University</span></span></li>
+        <li><span class="name">Xiao Wang</span><span class="affil">Associate Professor, <span class="inst">Northwestern University</span></span></li>
+        <li><span class="name">Brent Waters</span><span class="affil">Professor, <span class="inst">University of Texas at Austin</span><br>and Director of Cryptography and Information Security, <span class="inst">NTT Research</span></span></li>
+        <li><span class="name">Daniel Wichs</span><span class="affil">Professor, <span class="inst">Northeastern University</span></span></li>
+        <li><span class="name">David J. Wu</span><span class="affil">Assistant Professor, <span class="inst">University of Texas at Austin</span></span></li>
+        <li><span class="name">Yibin Yang</span><span class="affil">Assistant Professor, <span class="inst">University of Toronto</span></span></li>
+        <li><span class="name">Yu Yu</span><span class="affil">Professor, <span class="inst">Shanghai Jiao Tong University</span></span></li>
+        <li><span class="name">Mark Zhandry</span><span class="affil">Associate Professor, <span class="inst">Stanford University</span></span></li>
+        <li><span class="name">Fan Zhang</span><span class="affil">Assistant Professor, <span class="inst">Yale University</span></span></li>
+        <li><span class="name">Philip R. Zimmermann</span><span class="affil">Emeritus Associate Professor, <span class="inst">Delft University of Technology</span></span></li>
+      </ul>
+      <h2>Industry Researchers</h2>
+      <ul>
+        <li><span class="name">Tomer Ashur</span><span class="affil">Chief Scientist, <span class="inst">3MI Labs</span></span></li>
+        <li><span class="name">Sonia Belaïd</span><span class="affil">Senior Cryptography Expert, <span class="inst">CryptoExperts</span></span></li>
+        <li><span class="name">Elette Boyle</span><span class="affil">Senior Scientist, <span class="inst">NTT Research</span></span></li>
+        <li><span class="name">Jeffrey Burdges</span><span class="affil">Researcher, <span class="inst">Parity Technologies</span></span></li>
+        <li><span class="name">Matteo Campanelli</span><span class="affil">Senior Research Scientist, <span class="inst">Offchain Labs</span></span></li>
+        <li><span class="name">Emma Connor</span><span class="affil">Research Scientist, <span class="inst">Meta Platforms</span></span></li>
+        <li><span class="name">Soubhik Deb</span><span class="affil">Head of Research, <span class="inst">Eigen Labs</span></span></li>
+        <li><span class="name">Gaetan Delavignette</span><span class="affil">Head of Product &amp; Research, <span class="inst">Algemetric</span></span></li>
+        <li><span class="name">Youssef El Housni</span><span class="affil">Staff Cryptography Researcher, <span class="inst">Consensys</span></span></li>
+        <li><span class="name">Jonathan Fuchs</span><span class="affil"></span></li>
+        <li><span class="name">Phillip Gajland</span><span class="affil">Research Scientist, <span class="inst">IBM Research</span></span></li>
+        <li><span class="name">Craig Gentry</span><span class="affil"><span class="inst">Cornami</span></span></li>
+        <li><span class="name">Riddhi Ghosal</span><span class="affil"><span class="inst">Nokia</span></span></li>
+        <li><span class="name">Vipul Goyal</span><span class="affil">Senior Scientist, <span class="inst">NTT Research</span><br>and Adjunct Professor, <span class="inst">Carnegie Mellon University</span></span></li>
+        <li><span class="name">Jiaxin Guan</span><span class="affil">Applied Cryptographer, <span class="inst">Zellic</span></span></li>
+        <li><span class="name">Harry Halpin</span><span class="affil"><span class="inst">Nym Technologies</span></span></li>
+        <li><span class="name">Pascal Junod</span><span class="affil">Director, <span class="inst">modulo p</span></span></li>
+        <li><span class="name">Nadim Kobeissi</span><span class="affil"><span class="inst">Symbolic Software</span></span></li>
+        <li><span class="name">Chelsea Komlo</span><span class="affil">Lead Cryptographer, <span class="inst">Bank of New York</span></span></li>
+        <li><span class="name">Hugo Krawczyk</span><span class="affil"></span></li>
+        <li><span class="name">Hunter Lindauer</span><span class="affil">Cryptography Research Engineer, <span class="inst">Eigen Labs</span></span></li>
+        <li><span class="name">Vadim Lyubashevsky</span><span class="affil">Principal Research Scientist, <span class="inst">IBM Research</span></span></li>
+        <li><span class="name">Nathan Manohar</span><span class="affil">Research Scientist, <span class="inst">IBM Research</span></span></li>
+        <li><span class="name">Nicolas Mohnblatt</span><span class="affil">Researcher, <span class="inst">zkSecurity</span></span></li>
+        <li><span class="name">Wilson Nguyen</span><span class="affil">Senior Researcher, <span class="inst">Microsoft Research</span></span></li>
+        <li><span class="name">Trevor Perrin</span><span class="affil"><span class="inst">Encrypted Spaces Foundation</span></span></li>
+        <li><span class="name">Matthieu Rivain</span><span class="affil"><span class="inst">CryptoExperts</span></span></li>
+        <li><span class="name">Tim Ruffing</span><span class="affil"><span class="inst">Blockstream Research</span></span></li>
+        <li><span class="name">Rohit Sinha</span><span class="affil">Head of Cryptography, <span class="inst">Hedera</span></span></li>
+        <li><span class="name">Daniel Starin</span><span class="affil"><span class="inst">Peraton Labs</span></span></li>
+        <li><span class="name">Alin Tomescu</span><span class="affil">Head of Cryptography, <span class="inst">Aptos Labs</span></span></li>
+        <li><span class="name">Kevaundray Wedderburn</span><span class="affil">Researcher, <span class="inst">Ethereum Foundation</span></span></li>
+        <li><span class="name">Zachary Williamson</span><span class="affil">Executive Director, <span class="inst">Aztec Foundation</span></span></li>
+        <li><span class="name">Dionysis Zindros</span><span class="affil"><span class="inst">Common Prefix</span></span></li>
+      </ul>
+      <h2>Students and Postdocs</h2>
+      <ul>
+        <li><span class="name">Dixit Dutt Bohra</span><span class="affil">PhD Student, <span class="inst">IIT Jodhpur</span></span></li>
+        <li><span class="name">Alan Alexander Chung Ma</span><span class="affil">Research Assistant, <span class="inst">CISPA Helmholtz Center for Information Security</span></span></li>
+        <li><span class="name">Shahriar Ebrahimi</span><span class="affil">Research Associate, <span class="inst">The Alan Turing Institute</span></span></li>
+        <li><span class="name">Andrés Fábrega</span><span class="affil">PhD Student, <span class="inst">Cornell University</span></span></li>
+        <li><span class="name">Eli B. Goldin</span><span class="affil">Postdoc, <span class="inst">Princeton University</span></span></li>
+        <li><span class="name">Brian Goncalves</span><span class="affil">PhD Candidate, <span class="inst">Toronto Metropolitan University</span></span></li>
+        <li><span class="name">Jonas Janneck</span><span class="affil">Postdoc, <span class="inst">University of Waterloo</span></span></li>
+        <li><span class="name">Jake Januzelli</span><span class="affil">PhD Student, <span class="inst">Columbia University</span></span></li>
+        <li><span class="name">Paul Lou</span><span class="affil">Postdoctoral Scholar, <span class="inst">Bocconi University</span></span></li>
+        <li><span class="name">Shafik Nassar</span><span class="affil">PhD Student, <span class="inst">University of Texas at Austin</span></span></li>
+        <li><span class="name">Nicholas D. Redmond</span><span class="affil">PhD Student, <span class="inst">University of Memphis</span></span></li>
+        <li><span class="name">István András Seres</span><span class="affil">Postdoc, <span class="inst">Princeton University</span></span></li>
+        <li><span class="name">Freeman Slaughter</span><span class="affil">Postdoctoral Scholar, <span class="inst">University of South Florida</span></span></li>
+        <li><span class="name">Louis Tremblay Thibault</span><span class="affil">PhD Candidate, <span class="inst">ÉTS Montréal and Mila</span></span></li>
+        <li><span class="name">Théophile Wallez</span><span class="affil">Postdoc, <span class="inst">CISPA Helmholtz Center for Information Security</span></span></li>
+        <li><span class="name">Xicheng Wan</span><span class="affil">PhD Student, <span class="inst">Ruhr University Bochum</span></span></li>
+      </ul>
+    </section>
+
+    <footer class="notes">
+      <p class="disclaimer">Endorsers have signed in a personal capacity. The views expressed are their own and do not necessarily reflect those of their employers.</p>
+      <p>If you are a member of the cryptography research community who would like to sign this letter, please contact <a href="mailto:cryptography-letter@berkeley.edu">cryptography-letter@berkeley.edu</a> from your institutional email address.</p>
+    </footer>
+  </main>
+
+
+</body></html>

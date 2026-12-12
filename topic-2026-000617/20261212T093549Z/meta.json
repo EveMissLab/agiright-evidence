@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000617",
+  "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+  "capturedAt": "2026-12-12T09:35:49Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html",
+    "bytes": 1065636,
+    "sha256": "59d6e047c73f43a6e1a7391fb6a6cd3ce1d3f96c891f347147b3b2f204ef47db",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "1CD1EAB262154041922239BF3CCEA051",
+      "status": 200,
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 81013,
+      "afterScrollHeight": 82913,
+      "wantedHeight": 12000
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "301adae32d861480243ab0529456090bac4753a7fd1201042c80f2b73ef9922a",
+    "width": 1366,
+    "height": 12000,
+    "bytes": 2255445,
+    "format": "jpeg",
+    "truncated": true,
+    "feedClipped": false,
+    "firstLoadHeight": 81013,
+    "afterScrollHeight": 82913
+  },
+  "record": {
+    "capturedAt": "2026-12-12T09:35:49Z",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 1065636,
+      "sha256": "59d6e047c73f43a6e1a7391fb6a6cd3ce1d3f96c891f347147b3b2f204ef47db"
+    },
+    "finalUrl": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "httpStatus": 200,
+    "title": "GPT-6.3 Astra System Card - OpenAI Deployment Safety Hub",
+    "rendered": {
+      "textChars": 184630,
+      "textSha256": "4a079fb4848444d1245653ba601718349832c7106752f127b8fcccac4d44fe9c",
+      "htmlSha256": "87cea994f75cdb236bc728b882e19c00ab8bb88af3a57a06ab1ed5d56db6db50"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "301adae32d861480243ab0529456090bac4753a7fd1201042c80f2b73ef9922a",
+      "width": 1366,
+      "height": 12000,
+      "bytes": 2255445,
+      "format": "jpeg",
+      "truncated": true,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261211191758",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261211191758/https://deploymentsafety.openai.com/gpt-6-3-astra"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

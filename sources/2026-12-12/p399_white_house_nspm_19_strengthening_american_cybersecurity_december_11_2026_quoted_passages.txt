@@ -1,0 +1,11 @@
+Source: https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/
+Fetched: 2026-12-12 17:21 (Taipei) by script, 305,748 bytes, SHA-256 06c7be1f4ce26b57780c23f174dc82a4c45ff72152977ce8602e697e970be115.
+Only the passages that the entries quote.
+
+- Strengthening American Cybersecurity in the Era of Super Intelligence
+- Super Intelligence
+- Critical
+- SI-enabled threats
+- SI-enabled threats and the prospect of simultaneous cross-agency incidents
+- good-faith voluntary reporting
+- shall diminish applicable mandatory reporting obligations

@@ -1,0 +1,8 @@
+Source: https://cryptography-letter.ai/
+Fetched: 2026-12-12 17:21 (Taipei) by script, 30,100 bytes, SHA-256 bd0860ef4321396137c7a0bc0fbe908aa6be0c98267c1c94438ecb2c44f41098.
+Only the passages that the entries quote.
+
+- A Statement from Cryptography Researchers
+- change course
+- under narrow safeguards against misuse
+- restrictions that impede defenders can give attackers an advantage

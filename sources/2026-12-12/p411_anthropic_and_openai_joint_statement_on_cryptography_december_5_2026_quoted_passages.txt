@@ -1,0 +1,5 @@
+Source: https://www.anthropic.com/news/joint-statement-cryptography
+Fetched: 2026-12-12 17:34 (Taipei) by script, 140,955 bytes, SHA-256 8a42e31aee61c2f95fd0abf22c00e5e7304e24c9d838b96216bba2e17dde6bf5.
+Only the passages that the entries quote.
+
+- increasing safeguards around our commercial and internal models

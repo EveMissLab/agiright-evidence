@@ -1,0 +1,7 @@
+Source: https://governor.maryland.gov/media/1165 (Executive Order 01.01.2026.23)
+File: md_media_1165.pdf (215,682 bytes, SHA-256 8daae185c1edf472631321f96210bdd03f617d6e57bc2e8e29df3a9a0c068f14, fetched 2026-12-12 by script; text taken with pdftotext; the PDF itself is not copied here).
+Only the passages that the entries quote.
+
+- Declaration of a State of Emergency
+- overwhelming wave of cybersecurity incidents
+- at a rapid pace and sweeping scale

@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000620",
+  "url": "https://cryptography-letter.ai/",
+  "capturedAt": "2026-12-12T09:37:59Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 30100,
+    "sha256": "bd0860ef4321396137c7a0bc0fbe908aa6be0c98267c1c94438ecb2c44f41098",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "94F3A115EAEB717A7606DFF2850668D0",
+      "status": 200,
+      "url": "https://cryptography-letter.ai/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 5870,
+      "afterScrollHeight": 5870,
+      "wantedHeight": 5870
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "8f31d667d9cbc02982fe84909fb1e44086f14ea93cb149a891401d440c9611c6",
+    "width": 1366,
+    "height": 5870,
+    "bytes": 431893,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 5870,
+    "afterScrollHeight": 5870
+  },
+  "record": {
+    "capturedAt": "2026-12-12T09:37:59Z",
+    "url": "https://cryptography-letter.ai/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 30100,
+      "sha256": "bd0860ef4321396137c7a0bc0fbe908aa6be0c98267c1c94438ecb2c44f41098"
+    },
+    "finalUrl": "https://cryptography-letter.ai/",
+    "httpStatus": 200,
+    "title": "A Statement from Cryptography Researchers",
+    "rendered": {
+      "textChars": 10450,
+      "textSha256": "f3a9db5875cdd1bf85f3d48248f56d3fdb95f0c1de2b81b6f8918f3ecff1add6",
+      "htmlSha256": "2dddc1fd5fce0b11b8e2d41b818d14ad8a8b48f2ac535ef3e74e8f0fc742cb4f"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "8f31d667d9cbc02982fe84909fb1e44086f14ea93cb149a891401d440c9611c6",
+      "width": 1366,
+      "height": 5870,
+      "bytes": 431893,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261211150522",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261211150522/https://cryptography-letter.ai/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

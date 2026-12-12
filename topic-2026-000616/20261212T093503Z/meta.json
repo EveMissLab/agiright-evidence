@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000616",
+  "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+  "capturedAt": "2026-12-12T09:35:03Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 305748,
+    "sha256": "06c7be1f4ce26b57780c23f174dc82a4c45ff72152977ce8602e697e970be115",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "999266506B24C3AD70E096DDD1FFEF23",
+      "status": 200,
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 8483,
+      "afterScrollHeight": 8483,
+      "wantedHeight": 8483
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "44b3afb2c7fb3c5d13dd9317b4dbf7154c171bb5425aa114f1d75a01bb21ce73",
+    "width": 1366,
+    "height": 8483,
+    "bytes": 1339197,
+    "format": "jpeg",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 8483,
+    "afterScrollHeight": 8483
+  },
+  "record": {
+    "capturedAt": "2026-12-12T09:35:03Z",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 305748,
+      "sha256": "06c7be1f4ce26b57780c23f174dc82a4c45ff72152977ce8602e697e970be115"
+    },
+    "finalUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+    "httpStatus": 200,
+    "title": "National Security Presidential Memorandum/NSPM-19 – The White House",
+    "rendered": {
+      "textChars": 14824,
+      "textSha256": "da4337ea4c6864acc0dc5b7d64b92cd7eba45c73c6703a777c3a7dabda55284f",
+      "htmlSha256": "0c11d8853402b4810a59083f26a7f87ebb360fd2d8797a375ac0984c69092030"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "44b3afb2c7fb3c5d13dd9317b4dbf7154c171bb5425aa114f1d75a01bb21ce73",
+      "width": 1366,
+      "height": 8483,
+      "bytes": 1339197,
+      "format": "jpeg",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261211221032",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261211221032/https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

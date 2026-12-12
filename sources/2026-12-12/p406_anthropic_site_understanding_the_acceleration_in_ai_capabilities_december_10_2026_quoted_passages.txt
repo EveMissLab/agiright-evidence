@@ -1,0 +1,9 @@
+Source: https://www.anthropic.com/research/acceleration-in-ai-capabilities
+Fetched: 2026-12-12 17:21 (Taipei) by script, 166,173 bytes, SHA-256 05872ad7f245bc0994ae0b6abca797a7964ae57332e950c44e264c3944e7d993.
+Only the passages that the entries quote.
+
+- Understanding the acceleration in AI capabilities
+- do not necessarily represent the views of Anthropic or The Anthropic Institute
+- in the absence of measures to pace the frontier
+- subjective guess
+- better than even chance

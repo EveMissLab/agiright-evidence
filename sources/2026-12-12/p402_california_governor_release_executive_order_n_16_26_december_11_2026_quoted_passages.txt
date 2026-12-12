@@ -1,0 +1,8 @@
+Source: https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/
+Fetched: 2026-12-12 17:21 (Taipei) by script, 316,174 bytes, SHA-256 449ee09b1eb6940472b94dc8d35bd8ccb82c899b18dfd0201ee85f0267fd7bc2.
+Only the passages that the entries quote.
+
+- rogue AI
+- including an emergency shut-off procedure for rogue AI
+- shut-off procedure
+- dozens of recent incidents
