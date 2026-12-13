@@ -1,0 +1,22 @@
+Passages relied on by AGIRight.org Discussion Episode 131 and the December 14 note on topic 625.
+
+Anthropic, Measuring model capabilities for pacing the frontier (December 4, 2026)
+https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+our copy saved 2026-12-14 00:24 Taipei, sha256 994968260c94a45b73271363726a3c32deb18ad7c6ec04fa0044ee12daa66e53
+
+- Note that loss is still a far better metric for model capabilities than total training compute.
+- This is because algorithmic progress has been swift, and has dominated the growth in model capabilities over the last few years.
+- To be clear, compute remains perhaps the most important resource for AI research and development.
+
+New York Senate bill S.10731, bill text (proposed section 1425)
+https://legislation.nysenate.gov/pdf/bills/2025/s10731
+our copy saved 2026-12-14 00:24 Taipei, sha256 22ad65a671f0dc726542808a110b4c910fa1ee4eb3ba76b97c7a56c13c2147c6
+
+- The office shall be empowered to adopt regulations prescribing the circumstances under which, and the procedure by which, it may order that large frontier developers limit computing power as described in this section.
+
+TechCrunch, Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers (December 12, 2026), hand-copied from the page in a connected browser
+https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+our copy saved 2026-12-14 00:27 Taipei, sha256 29c5a0a8e22c4f76b34a49cac9de719831ca736cf71f63ed97d1256aa9ac0f4d
+
+- An OpenAI spokesperson pointed TechCrunch to a statement from Chief Research Officer Mark Chen, who said the company viewed its first partnerships as “pilots towards deeper embedded access.”
+- Anthropic did not address questions regarding how much access evaluators have at present.
