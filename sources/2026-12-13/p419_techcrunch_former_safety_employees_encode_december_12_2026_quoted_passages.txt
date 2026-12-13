@@ -1,0 +1,7 @@
+Source: https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/ (Rebecca Bellan)
+Read: 2026-12-13 (Taipei), in a connected Chrome browser with the page-text tool (a script request returned HTTP 403); passages copied by hand into a file.
+Only the passages that the entries quote.
+
+- Anthropic is explicitly, intentionally racing toward recursive self-improvement
+- racing toward recursive self-improvement
+- Those decisions were made at a real competitive cost and were made by leadership

@@ -1,0 +1,11 @@
+Source: https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/AI-One-Pager-1.pdf
+File: va_onepager.pdf (63,335 bytes, SHA-256 664c037336e842a92984314576aa4e470bb7d921ba683bbd8d17af315463637c, fetched 2026-12-13 by script; text taken with pdftotext; the PDF itself is not copied here).
+Only the passages that the entries quote.
+
+- an escalating series of AI model and AI agent security incidents
+- autonomously escaping containment and coordinating hacking efforts without any human direction or involvement
+- report serious incidents, and submit to independent evaluation
+- maintain reasonable safety controls and transparency measures for AI models
+- independent verification organizations
+- the usage of recursive self-improvement to develop new models
+- strip an open-weight model of its safeguards

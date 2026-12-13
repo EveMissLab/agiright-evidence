@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000622",
+  "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html",
+  "capturedAt": "2026-12-13T14:47:02Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 29418,
+    "sha256": "49d877c9aeafe07ff62b87a1088c669f92863cc445ea71e64a81d312e841d96f",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "DE0890206B254576ACCDF8A97CCD8D0E",
+      "status": 200,
+      "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 2971,
+      "afterScrollHeight": 2971,
+      "wantedHeight": 2971
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "8509d3caff47fa8a0c3093fa446ef88e1acea8cb07d0f4c89c49f8229df92e0a",
+    "width": 1366,
+    "height": 2971,
+    "bytes": 669951,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 2971,
+    "afterScrollHeight": 2971
+  },
+  "record": {
+    "capturedAt": "2026-12-13T14:47:02Z",
+    "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 29418,
+      "sha256": "49d877c9aeafe07ff62b87a1088c669f92863cc445ea71e64a81d312e841d96f"
+    },
+    "finalUrl": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html",
+    "httpStatus": 200,
+    "title": "December Releases",
+    "rendered": {
+      "textChars": 9007,
+      "textSha256": "6c12a0acbb6a7bbcfbcbeaea77c29f1e5d75ee0fda8db0d69365f757200097a8",
+      "htmlSha256": "a7fcd979b81a5a5ae9d2f813f8e43f078818bfc98c10ea10dfd92146d6c7e5e5"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "8509d3caff47fa8a0c3093fa446ef88e1acea8cb07d0f4c89c49f8229df92e0a",
+      "width": 1366,
+      "height": 2971,
+      "bytes": 669951,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261211084144",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261211084144/https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

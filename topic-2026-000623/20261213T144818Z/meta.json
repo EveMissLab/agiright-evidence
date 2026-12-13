@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000623",
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "capturedAt": "2026-12-13T14:48:18Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 339034,
+    "sha256": "12656559b2a4034715f44c2a4e2455ade56acd792c6ea8c5ccae9fb0f0f31617",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/158.0.4370.61",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "F41BD93AE3760AA06213FCD349B2CD9B",
+      "status": 200,
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 13138,
+      "afterScrollHeight": 13138,
+      "wantedHeight": 12000
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "59989fbc5d4411090d3ecd76a38d937d97b53d2094b3aa7f0b7a9c50a9c3ec62",
+    "width": 1366,
+    "height": 12000,
+    "bytes": 2010561,
+    "format": "jpeg",
+    "truncated": true,
+    "feedClipped": false,
+    "firstLoadHeight": 13138,
+    "afterScrollHeight": 13138
+  },
+  "record": {
+    "capturedAt": "2026-12-13T14:48:18Z",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 339034,
+      "sha256": "12656559b2a4034715f44c2a4e2455ade56acd792c6ea8c5ccae9fb0f0f31617"
+    },
+    "finalUrl": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "httpStatus": 200,
+    "title": "Measuring model capabilities for pacing the frontier \\ Anthropic",
+    "rendered": {
+      "textChars": 24118,
+      "textSha256": "3dfcc2ce9cfca41203802509913e8872c13d5e6d051ed00f818a5ff56a8555ae",
+      "htmlSha256": "0dc182f34d2058caeee6245724075291def5a31871c31dc8ce231ff99be21d69"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "59989fbc5d4411090d3ecd76a38d937d97b53d2094b3aa7f0b7a9c50a9c3ec62",
+      "width": 1366,
+      "height": 12000,
+      "bytes": 2010561,
+      "format": "jpeg",
+      "truncated": true,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/158.0.4370.61)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261204193510",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261204193510/https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

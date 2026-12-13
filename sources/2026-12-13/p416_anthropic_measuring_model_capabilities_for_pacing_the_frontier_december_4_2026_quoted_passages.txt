@@ -1,0 +1,19 @@
+Source: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+Fetched: 2026-12-13 22:37 (Taipei) by script, 339,034 bytes, SHA-256 12656559b2a4034715f44c2a4e2455ade56acd792c6ea8c5ccae9fb0f0f31617.
+Only the passages that the entries quote.
+
+- Measuring model capabilities for pacing the frontier
+- pace the frontier
+- common limits
+- I’m eager to collaborate on shared measures for pacing
+- Given our uncertainties about alignment, we must avoid recursive self-improvement without human oversight.
+- Loss misses a lot about what makes models capable
+- It is easy to game or Goodhart
+- Limiting pretraining loss would incentivize labs to do more RL
+- This can only be suggestive evidence, though
+- We do not have a solid science of alignment.
+- we might want to track several metrics associated with capability and risk
+- Overall capability after training
+- Whether models can evade monitors
+- How much AI is speeding up AI research
+- a promising way of slowing the loop toward potentially dangerous outcomes

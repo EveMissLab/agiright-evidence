@@ -1,0 +1,11 @@
+Source: https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html
+Fetched: 2026-12-13 22:37 (Taipei) by script, 29,418 bytes, SHA-256 49d877c9aeafe07ff62b87a1088c669f92863cc445ea71e64a81d312e841d96f.
+Only the passages that the entries quote.
+
+- a first-in-the-nation proposal
+- restrict computing power to dangerous AI models when a State of Emergency is declared
+- enforce a $1 million fine per day on companies that do not comply
+- the world’s largest hub of compute power
+- to force companies to shut down dangerous models or practices
+- restrict compute to dangerous models
+- platforms are strictly liable when their models are used to create CSAM
