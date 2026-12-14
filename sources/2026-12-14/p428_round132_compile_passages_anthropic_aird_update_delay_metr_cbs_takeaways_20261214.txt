@@ -1,0 +1,14 @@
+Passages relied on by AGIRight.org Discussion Episode 132.
+
+Anthropic, AI R&D Risk Update: December 2026 (PDF served from assets.claude.com)
+https://www.anthropic.com/dec-2026-aird-risk-update
+our copy saved 2026-12-11 17:27 Taipei, sha256 10cea2dea77366a26f24b29687c70adffb68ae7647269d84c7554f70372accc3
+
+- We have chosen to delay this training run by at least six weeks, from November 2026 to January 2027, primarily in order to allow time for us to strengthen the security measures protecting its model weights and to make general progress on alignment.
+- We believe AI companies should give independent evaluators access to internal information and systems roughly comparable to that which an employee assessing risk would have. A team from METR now has such access in order to investigate alignment and control risks from our models.
+
+CBS News, 9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview
+https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/
+our copy saved 2026-12-14 20:18 Taipei, sha256 78d29655389b250dab70b479b41f320805278e0f4a6ecbe16e99a2c1d8a8cd51
+
+- Last month, Amodei announced that Anthropic would delay the training process for its next model by six weeks in order to buy researchers more time to improve security.
