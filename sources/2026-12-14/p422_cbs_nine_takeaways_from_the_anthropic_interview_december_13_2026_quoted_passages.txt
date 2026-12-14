@@ -1,0 +1,14 @@
+Source: https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/
+Fetched: 2026-12-14 17:58 (Taipei) by script, 659,617 bytes, SHA-256 f4a451fcce52be9c40de6e317e4aeaeec25a5c129c048957af8c413ce0bd105d.
+Only the passages that the entries quote.
+
+- circuit-breaker
+- slowed down to human speed
+- We don't need to stop the car
+- fundamentally unsafe
+- Maybe we should stop making AI models altogether
+- codes will be broken
+- the next generation of AI models will be able to make better codes
+
+Passages the entries rely on without quoting:
+- Current Anthropic Alignment Science Lead Evan Hubinger

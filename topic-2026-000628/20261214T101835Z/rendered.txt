@@ -1,0 +1,137 @@
+Latest
+Local News
+Live
+Shows
+Face the Nation
+|
+Full Episodes
+Transcripts
+About Us
+Face The Nation Transcripts
+Transcript: Rep. Jim Himes on "Face the Nation with Margaret Brennan," Dec. 13, 2026
+
+Updated on: December 13, 2026 / 3:25 PM EST / CBS News
+
+Add CBS News on Google
+
+The following is the transcript of the interview with Rep. Jim Himes, Democrat of Connecticut, that aired on "Face the Nation with Margaret Brennan" on Dec. 13, 2026.
+
+MARGARET BRENNAN: We begin this morning with Connecticut Congressman Jim Himes. He is the top Democrat on the House Intelligence Committee and joins us from Greenwich. Good morning to you, Congressman.
+
+REPRESENTATIVE JIM HIMES: Good morning, Margaret.
+
+MARGARET BRENNAN: This is supposed to be a pretty busy week here. You have Congress possibly moving on an already delayed defense policy bill, the potential reauthorization of FISA, which allows warrantless surveillance of non-U.S. citizens overseas, are you confident that these big things will get done by the end of the week?
+
+REP. HIMES: I don't know, Margaret. Honestly, I mean, I watched last week once again the Republicans fa-fail to get their agenda advanced across the floor. We got a farm bill done that's worthy of some celebration. But as you point out, yeah, you know we've got the entire military apparatus up in the air right now. The FISA bill, and I have to correct you there because it's really important that people understand this. FISA is absolutely not warrantless surveillance of Americans-- right? It is a-it targets our foreign adversaries–
+
+MARGARET BRENNAN: --right--
+
+REP. HIMES: --And incidentally, picks up some-some American information. But yeah, we have a lot to do, and last week did not give us a lot of comfort that it's going to get done by the Republican majority.
+
+MARGARET BRENNAN: So when it comes to specifically FISA, I know that the Director of National Intelligence, Jay Clayton, and the administration have been pushing for this. One of the things that he argued requires reauthorization of FISA is he says the Iranians have increased plotting against America's leaders, including members of the legislature, and we could see great jeopardy here. What happens if FISA is not reauthorized this week and pushed off until 2027?
+
+REP. HIMES: Yeah, yeah. Look, ideally, it gets reauthorized sooner rather than later because, as you point out, and as I think everybody understands, this is our most important intelligence gathering tool, and it's used to gather intelligence against the Iranians, the Russians, the Chinese, terrorists, cartel leaders, and it is actually technically expired right now–
+
+MARGARET BRENNAN: --yeah–
+
+REP. HIMES: --because it ran out from a legal basis, now it continues its collection because until March it has sort of what's known as a judicial certification. But we can't let it run out if the Republicans can't get their act together this week. You know the Democrats when we take the majority and it'll be Jamie Raskin and I will work together to reauthorize it. And frankly, we'll probably do it better. The Republicans waited till the last minute. They didn't invite Democrats to negotiate. This is a legitimately controversial authority because of the reason that I mentioned, which is it does pick up U.S. person communication. So you know this work should have started two years ago, and here we are at the end of the Congress, and it is still in jeopardy. Not good.
+
+MARGARET BRENNAN: Well, but just to put a fine point, I mean, not all Democrats are on board. You mentioned Jamie Raskin there, who's going to be a key person on the Judiciary Committee. He has objected to reauthorization in the past due to civil liberties concerns. He said that it allows the FBI to continue to violate Americans' most basic rights. You think you've gotten him over that?
+
+REP. HIMES: Well, it's not so much a question of getting over that. Again, Margaret, this is something that is absolutely critical to our national security, and it's appropriately controversial. You know, Jamie's not wrong. In the past, this authority was used improperly, right? And so the conversation is really important, and Jamie and I will have that conversation. You're absolutely right. The authority, because it's legitimately controversial, splits both Democrats and Republicans. This is why the Republicans should have, when they were in charge, sort of started this conversation two years ago. They did not. But come January, if it's not reauthorized, I'm quite look-Jamie and I have talked about this for for months and months and years, frankly, and we'll-we'll come up with a proposal that will hopefully keep this thing alive and protect American civil liberties.
+
+MARGARET BRENNAN: Well, we know it has been disclosed. One of the ways the U.S. government knows about Jensen Huang of Nvidia and his contact with Alice Huang, the woman he was having an affair with, who's the CEO of Megaspeed, is due to FISA in Section 702, and having picked up some conversations there. I raise that because you had that classified session with Jensen Huang on Thursday with other members of the Intelligence Committee, and pretty much everyone walked out frustrated, It seemed. You said the next day you're upset a comprehensive counterintelligence investigation was not immediately conducted. When you did speak with the FBI director Kash Patel about Nvidia, did he give you any insight into his plans? Has the FBI questioned Jensen Huang?
+
+REP. HIMES: Yeah, and you know I was sorry to see the FBI mischaracterize my conversation with Kash Patel. He called me to talk to me about compromise of FBI networks. I asked him about why and what extent the FBI had undertaken a counterintelligence investigation, and his answer was, "Well, we're doing some criminal work right now." Fine, but that doesn't answer the question Margaret, and it's really important that people understand this. Remember, at the beginning of this year, going to March when Marco Rubio, the Secretary of State, sends a memo around saying we have reason to believe that Jensen Huang, the most important CEO on the planet, who holds in his hands this six-month lead that we have over China on AI, has an illicit romantic relationship with somebody with ties to Chinese intelligence. Margaret, a counterintelligence action in that moment, not the next day, not the next hour. In that moment, the FBI calls up Jensen Huang and says, "We have reason to believe that you've got this relationship with somebody with connections to Chinese intelligence." Why is that important? It's important because the next sentence from the FBI agent is, "So if she's with you and has access to your devices, which she-we know she did, she could compromise those devices. If you're having sex with her in a Shanghai or a Beijing hotel room, which he admitted to doing, there's some chance there's video being taken, right? So now you're in a bar in Palo Alto, and some guy comes up to you and shows you video of you having sex with a woman, not your wife, and says, "I need you to do this,"--
+
+MARGARET BRENNAN: --yeah-- 
+
+REP. HIMES --right, I mean, again, that is the conversation that happens the moment we know that this stuff occurred, and it never happened. Nine months go by, or eight months go by, with all of those risks outstanding, and we need to know why that's the case.
+
+MARGARET BRENNAN: And Kash Patel, he didn't explain at all why there was no counterintelligence probe?
+
+REP. HIMES: Again, in the conversation, you know-- 
+
+MARGARET BRENNAN: --He just said he's-- 
+
+REP. HIMES:--the difficult thing here in the conversation with–
+
+MARGARET BRENNAN: Go ahead–
+
+REP. HIMES: --he says we're working on criminal actions, and in fact, there have been indictments of some of these organizations that have been conveying chips to China.
+
+MARGARET BRENNAN: Yeah.
+
+REP. HIMES: But- but again, let's not lose the thread here. We had an eight-month period when Jensen Huang was hanging around with somebody with ties to Chinese intelligence and the FBI never warned them. That to me is the definition of a counterintelligence failure. Now, maybe- maybe they did all that stuff–
+
+MARGARET BRENNAN: –right–
+
+REP. HIMES: --You would have thought that in the last month and a half they might have come to us and said we did this. But look, I don't think it ever happened, and we need to know why it never happened.
+
+MARGARET BRENNAN: Okay. Well, two things: are you going to subpoena that memo that you just referenced Secretary Rubio wrote, when you are chair of the Intelligence Committee, and when you said- you described compr- like, do you know that the Chinese have blackmail? That- that there was damage to national security.
+
+REP. HIMES: So again, because there appears to have been no meaningful counterintelligence action, as I just described, there's no way to know that. There's no way to know that. Look, what we know because he admitted to it in testimony is that he had sex in a hotel room in China, in Shanghai, and in Beijing, right. We know the Chinese are enormously capable. So on-one can make certain assumptions, but part of the problem here is that the FBI has not come to us and said, "Here's what we did the hour that we found out that the most important CEO on the planet was having an affair with a Chinese person with connections to MSS." We haven't had that conversation, but you can make certain assumptions because if you're-if you're the MSS, nothing is more important to you than this possibility that you could get to Jensen Huang.
+
+MARGARET BRENNAN: Okay, yes to the subpoena?
+
+REP. HIMES: Well, Margaret, I get asked that question all the time. Look, we're going to ask for that memo. If it's not forthcoming, we will subpoena it. We need to understand what the government knew in March when Marco Rubio was raising the alarm about this relationship.
+
+MARGARET BRENNAN: Okay. You also put out a pretty stark warning this week, that I don't want to lose sight of. We know that there were at least 17 state benefit sites that went down due to AI-driven cybersecurity incidents. And you wrote an op-ed warning CEOs they're running out of time. You said AI could break the encryption that underpins the entire internet. Everyone needs to upgrade now. What exactly are you forecasting is about to happen?
+
+REP. HIMES: Yeah, an-and I'm glad you asked the question in that order because why do we care so much about chips in China? We care because we have a six month lead, roughly, of the Chinese over the frontier models with these new capabilities. Right now, as we speak, Anthropic and OpenAI inside their labs have frontier models. These AI models, think about you know ChatGPT, but times a million that are capable of breaking encryption. And it's not, you know. we say the internet, the encryption that they're capable of breaking is about bank records, it's about your medical records, it's about the internet. It's about our secrets that we send back and forth to-to embassies abroad and we're madly right now trying to raise the defenses to the capability to break that cryptography. That six month lead is why we can do that, but the point is, if you're not waking up every single morning putting up those defenses, you've got a huge problem.
+
+MARGARET BRENNAN: Understood, Jim Himes, Congressman. Thank you for your time this morning. We'll be right back.
+
+Face The Nation Transcripts More
+Full transcript of "Face the Nation with Margaret Brennan," Dec. 13, 2026
+Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on "Face the Nation with Margaret Brennan," Dec. 13, 2026
+Transcript: Rep. Dan Crenshaw on "Face the Nation with Margaret Brennan," Dec. 13, 2026
+Transcript: Sen. Tammy Duckworth on "Face the Nation with Margaret Brennan," Dec. 13, 2026
+Go deeper with The Free Press
+The Questions Jensen Huang Needs to Answer
+The Iran War and a New World Order in Asia, with Rep. Michael Baumgartner
+
+In:
+
+Jim Himes
+Connecticut
+
+© 2026 CBS Interactive Inc. All Rights Reserved.
+
+Rep. Himes says Democrats will subpoena Marco Rubio if necessary for memo on Jensen Huang
+
+(09:59)
+
+Full transcript of "Face the Nation with Margaret Brennan," Dec. 13, 2026
+"Face the Nation with Margaret Brennan" guests for Dec. 13, 2026
+Duckworth says "a deal can be made" on Iran war funding curbs
+The Questions Jensen Huang Needs to Answer
+Featured
+Politics News
+Iran War Latest
+NFL Scores
+UFC News
+Follow Us On
+YouTube
+Facebook
+Instagram
+X
+Privacy
+Privacy Policy
+Terms of Use
+Minors' Privacy Policy
+More from CBS News
+Newsletters
+Podcasts
+Download Our App
+Brand Studio
+Sitemap
+Company
+About Paramount
+Advertise With Paramount
+Join Our Talent Community
+Help
+Feedback
+Contact the Ombudsman
+
+Copyright ©2026 CBS Interactive Inc. All rights reserved.

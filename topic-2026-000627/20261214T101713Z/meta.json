@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000627",
+  "url": "https://www.pm.gov.au/media/press-conference-miami-usa",
+  "capturedAt": "2026-12-14T10:17:13Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 38596,
+    "sha256": "bba095cec36a6eddd7c0390a88c3a4b9d9dc0c5e3bc7ff727a84b03ff27d3cf3",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.55",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "692981ED7BF0DDBD6BA23AC77D72C929",
+      "status": 200,
+      "url": "https://www.pm.gov.au/media/press-conference-miami-usa",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 989,
+      "afterScrollHeight": 989,
+      "wantedHeight": 989
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "73873f4872dc82feffb0fd4d7151cd35a23c45419feed3cb07ed4d848b205046",
+    "width": 1366,
+    "height": 989,
+    "bytes": 113823,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 989,
+    "afterScrollHeight": 989
+  },
+  "record": {
+    "capturedAt": "2026-12-14T10:17:13Z",
+    "url": "https://www.pm.gov.au/media/press-conference-miami-usa",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 38596,
+      "sha256": "bba095cec36a6eddd7c0390a88c3a4b9d9dc0c5e3bc7ff727a84b03ff27d3cf3"
+    },
+    "finalUrl": "https://www.pm.gov.au/media/press-conference-miami-usa",
+    "httpStatus": 200,
+    "title": "Press conference - Miami, USA | Prime Minister of Australia",
+    "rendered": {
+      "textChars": 3828,
+      "textSha256": "5437c74b6574bce009140ff96ae641a9de2dc2df23d713455c1abb344b2e866a",
+      "htmlSha256": "617d12efbb39b3878501f684b4d3a0657c51ba9b79b70d1663eed94978ac15c1"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "73873f4872dc82feffb0fd4d7151cd35a23c45419feed3cb07ed4d848b205046",
+      "width": 1366,
+      "height": 989,
+      "bytes": 113823,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.55)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261214063035",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261214063035/https://www.pm.gov.au/media/press-conference-miami-usa"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

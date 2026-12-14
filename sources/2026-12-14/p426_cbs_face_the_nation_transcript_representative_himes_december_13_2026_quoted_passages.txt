@@ -1,0 +1,11 @@
+Source: https://www.cbsnews.com/news/jim-himes-connecticut-democrat-face-the-nation-transcript-12-13-2026/
+Fetched: 2026-12-14 18:09 (Taipei) by script, 650,222 bytes, SHA-256 42d35ef98835e487c18698ae697b236347813de5d609a1fca6d4b52b2e73b772.
+Only the passages that the entries quote.
+
+- we're doing some criminal work right now
+- If it's not forthcoming, we will subpoena it.
+- Anthropic and OpenAI inside their labs have frontier models
+- capable of breaking encryption
+
+Passages the entries rely on without quoting:
+- there have been indictments of some of these organizations that have been conveying chips to China

@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000626",
+  "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+  "capturedAt": "2026-12-14T10:16:06Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 654114,
+    "sha256": "84facd106d829b8ff31f7ea87c777e28122bb5932ec4abadbd36bc12c74a7990",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.55",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "973026628BA0886F9F547378A005E54C",
+      "status": 200,
+      "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 11520,
+      "afterScrollHeight": 9630,
+      "wantedHeight": 9630
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "fbf02b521ae7f75041867006865f6de93c8878a38b35626c27df743368fc76ef",
+    "width": 1366,
+    "height": 9630,
+    "bytes": 1395250,
+    "format": "jpeg",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 11520,
+    "afterScrollHeight": 9630
+  },
+  "record": {
+    "capturedAt": "2026-12-14T10:16:06Z",
+    "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 654114,
+      "sha256": "84facd106d829b8ff31f7ea87c777e28122bb5932ec4abadbd36bc12c74a7990"
+    },
+    "finalUrl": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+    "httpStatus": 200,
+    "title": "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI - CBS News",
+    "rendered": {
+      "textChars": 14319,
+      "textSha256": "b116158604308b9074ea38ef55e2f28cb8ab77a0a9037064f088c641256a7561",
+      "htmlSha256": "5e995f5404e5ca05640e60d41d558fef76e4c84db4634bc29f8738e815d1abe8"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "fbf02b521ae7f75041867006865f6de93c8878a38b35626c27df743368fc76ef",
+      "width": 1366,
+      "height": 9630,
+      "bytes": 1395250,
+      "format": "jpeg",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.55)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261214042956",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261214042956/https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+Source: https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/
+Fetched: 2026-12-14 17:58 (Taipei) by script, 654,114 bytes, SHA-256 bad0aa10ba4a7e2375a64207f222918e7e6411e55afa93a878a5f8a511a05e76.
+Only the passages that the entries quote.
+
+- I absolutely believe that we have to stay ahead of China
+- you can imagine like a snowball effect
+- our process of making the next AI model
+- maybe 20 or 30%
+- More like it's been the thing that happens
+- Yes
+- We really do earnestly believe AI could kill all humans!
+- No
+- No.
+- the chance is much lower than that
+- we believe that step has very close to a zero percent chance
+- rogue internal deployment
+- could operate inside Anthropic's systems without being detected
+- strong covert capabilities
+- future, much more powerful models that might be capable of causing catastrophic harm
+
+Passages the entries rely on without quoting:
+- It's not something that happens for reasons that are outside the industry's control. You do have control.

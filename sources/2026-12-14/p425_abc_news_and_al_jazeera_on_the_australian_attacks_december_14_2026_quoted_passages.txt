@@ -1,0 +1,8 @@
+Source: https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640 ; https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate
+Fetched: 2026-12-14 18:09 (Taipei) by script, 396,676 bytes, SHA-256 ad797399b4dd46744715bda2ed2aa4111fff36267c012f2bc04df20857f7201e.
+Only the passages that the entries quote.
+
+- no evidence linking our models to the Australian incidents we examined
+
+Passages the entries rely on without quoting:
+- Other targets of the suspected AI-enabled attacks

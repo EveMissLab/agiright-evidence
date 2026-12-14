@@ -1,0 +1,5 @@
+Sources: https://www.pm.gov.au/media/remarks-miami-usa and https://www.pm.gov.au/media/remarks-miami-usa-1
+Fetched: 2026-12-14 18:10 (Taipei) by script, 28,336 bytes, SHA-256 847c8d9256e4fef928673db3cc83cb482cf898de5813bf8dedb0dad8089161f6 ; 2026-12-14 18:10 (Taipei) by script, 27,509 bytes, SHA-256 91c221b9ef4c7ffee3c600c5fabe0ef8afacf4b7c6ccc61484e79b99dc58de46.
+Only the passages that the entries quote.
+
+- issues around oversight and regulation of AI
