@@ -1,0 +1,11 @@
+Source: https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp
+Fetched: 2026-12-15 18:44 (Taipei) by script, 83,819 bytes, SHA-256 8745444f6f2b77f1d15f1f60a8483802e4208dcee326a3603528264442878198.
+Only the passages that the entries quote.
+
+- incorporating prominent and direct access to millions of WhatsApp users
+- steps to reverse and prohibit access to WhatsApp for a number of competing agents
+- Meta is abusing its dominant position
+
+Passages the entries rely on without quoting:
+- Meta launched its own AI agent, Muse, in the UK on 23 November 2026, incorporating prominent and direct access to millions of WhatsApp users, while taking steps to reverse and prohibit access to WhatsApp for a number of competing agents.
+- Other jurisdictions, such as the European Commission, are also investigating Meta over similar concerns and have imposed their own interim measures to preserve access to WhatsApp for rival AI agents.

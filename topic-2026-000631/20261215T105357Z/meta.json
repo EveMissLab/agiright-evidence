@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000631",
+  "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+  "capturedAt": "2026-12-15T10:53:57Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 76719,
+    "sha256": "af8ef996eb8c428100df41038d932e1c61765c37ae05fc92b0a1cd04c1935d64",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.55",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "8E727EFB74BB28183292EE18CAADC139",
+      "status": 200,
+      "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 5015,
+      "afterScrollHeight": 5015,
+      "wantedHeight": 5015
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "1367c354454117711799409ce3b800ab20b74c5d3eafdbebb036ce7916af08e5",
+    "width": 1366,
+    "height": 5015,
+    "bytes": 762771,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 5015,
+    "afterScrollHeight": 5015
+  },
+  "record": {
+    "capturedAt": "2026-12-15T10:53:57Z",
+    "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 76719,
+      "sha256": "af8ef996eb8c428100df41038d932e1c61765c37ae05fc92b0a1cd04c1935d64"
+    },
+    "finalUrl": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+    "httpStatus": 200,
+    "title": "CMA orders Meta to allow rival AI agents access to WhatsApp - GOV.UK",
+    "rendered": {
+      "textChars": 6562,
+      "textSha256": "6b1d79d6a80ea38c7831ff4eb205653ee3f3eaee4228037b9cc51c9669d45988",
+      "htmlSha256": "d8baaff4c9037110304457406531528c95c384fc2166c9b6235682028ece1da6"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "1367c354454117711799409ce3b800ab20b74c5d3eafdbebb036ce7916af08e5",
+      "width": 1366,
+      "height": 5015,
+      "bytes": 762771,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.55)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261214191333",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261214191333/https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

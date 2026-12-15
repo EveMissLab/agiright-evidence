@@ -1,0 +1,8 @@
+Source: https://x.com/ShakeelHashim/status/2132769112711675985
+Read: in the connected Chrome (get_page_text and the page title), December 15, 2026. Text file saved by hand on 2026-12-15 18:43 (Taipei) as saved, 862 bytes, SHA-256 568b3c352b8b9e5ec7e0391fc9ddd5f5950d6ad754736ff347e5e4c4ea5f46b0.
+Only the passages that the entries quote.
+
+- Anthropic’s position is that we should not do full recursive self-improvement,
+- mirroring what OpenAI said yesterday
+- new or improved ways to break widely used cryptography
+- He didn’t directly answer,

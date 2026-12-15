@@ -1,0 +1,9 @@
+Source: https://www.thebureau.news/p/bipartisan-group-of-senators-demand
+Fetched: 2026-12-15 18:50 (Taipei) by script, 196,809 bytes, SHA-256 f8cbb127cc9b813d9f605043b97cef36e2e344246ae518ab661ac3c218feffc0.
+Only the passages that the entries quote.
+
+
+
+Passages the entries rely on without quoting:
+- Four U.S. senators on Monday demanded that Commerce Secretary Howard Lutnick immediately suspend or revoke active licenses covering Nvidia AI chips and servers destined for China or intermediaries in Southeast Asia, and determine whether the company or its current or former leaders materially misled federal officials. The senators want a written commitment before Lutnick testifies Thursday before the Senate Banking Committee .
+- The December 14 letter , signed by Democrats Elizabeth Warren and Andy Kim and Republicans Jim Banks and John Kennedy

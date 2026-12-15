@@ -1,0 +1,11 @@
+Source: https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html
+Fetched: 2026-12-15 18:50 (Taipei) by script, 757,879 bytes, SHA-256 762d731ef3ed972a2abfaaa89d7a182de05ce78bee63a0117ca93bf08e3ea97b.
+Only the passages that the entries quote.
+
+
+
+Passages the entries rely on without quoting:
+- Nvidia has told Chinese customers it is suspending shipments of several AI chips it is permitted to sell to China under U.S. export controls, two people familiar with the matter said
+- The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, the people said on condition of anonymity.
+- The people did not say why Nvidia had paused shipments or how long the halt would last. Nvidia did not respond immediately to a request for comment.
+- U.S. Commerce Secretary Howard Lutnick is due to testify before the Senate Banking Committee on December 17 about Nvidia and U.S. controls on exports of advanced AI chips to China.

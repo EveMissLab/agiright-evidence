@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000630",
+  "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+  "capturedAt": "2026-12-15T10:53:00Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 403,
+    "contentType": "text/html",
+    "bytes": 562,
+    "sha256": "a6a34aee1d36817957a65128fe16dd1bd7f3c9802de47a6b0bcacbfb883162b1",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.55",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "60D6AEC11323547EDE439F65F3199DF7",
+      "status": 403,
+      "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "df31403e941fbf2b6b6681d24af6e2d9ce277cc756e1319567dca16ead8858ea",
+    "width": 1366,
+    "height": 900,
+    "bytes": 18113,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-15T10:53:00Z",
+    "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+    "raw": {
+      "status": 403,
+      "contentType": "text/html",
+      "bytes": 562,
+      "sha256": "a6a34aee1d36817957a65128fe16dd1bd7f3c9802de47a6b0bcacbfb883162b1"
+    },
+    "finalUrl": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+    "httpStatus": 403,
+    "title": "Access Denied",
+    "rendered": {
+      "textChars": 306,
+      "textSha256": "e69fca3d4699f2fa7d3bfca0f4d423b9eb511e26acd3ccd7c37656a0ebfe16f7",
+      "htmlSha256": "871b49f39b83d15555a146b2e321a09990ca99cdb4d8a0c304071552cab204b3"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "df31403e941fbf2b6b6681d24af6e2d9ce277cc756e1319567dca16ead8858ea",
+      "width": 1366,
+      "height": 900,
+      "bytes": 18113,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.55)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

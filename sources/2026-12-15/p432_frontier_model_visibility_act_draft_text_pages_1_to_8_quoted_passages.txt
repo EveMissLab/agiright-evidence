@@ -1,0 +1,11 @@
+Source: the 11-page draft linked as Full bill text from the Banks release (Senate Legislative Counsel Draft Copy of WAL26765 1PY, page footers dated 12/9/2026)
+Read: in a PDF viewer in the connected Chrome, pages 1 to 8 only, passages transcribed by hand from the displayed pages; pages 9 to 11 not read. Text file saved by hand on 2026-12-15 19:03 (Taipei) as saved, 12,123 bytes, SHA-256 bc5256b3dbfdfb42497dd44994048148162b6026599e869b88e36568ebb4f124.
+Only the passages that the entries quote.
+
+- covered act or practice
+- initiating or continuing the training or development of a model
+- continuing the training
+- in a manner that creates an imminent or substantial covered national security risk
+- the use of models to accelerate the research and development of models
+- circumvents, evades, or attempts to disable safeguards, monitoring, or controls
+- with limited prior review, approval, or human oversight

@@ -1,0 +1,39 @@
+Source: https://openai.com/index/preserving-human-understanding/
+Fetched: 2026-12-15 18:38 (Taipei) by script, 404,468 bytes, SHA-256 35df7f625db23edb949dbe538d5ec4a99459b7ec0998bf41ad42ed87e1b16704.
+Only the passages that the entries quote.
+
+- Preserving human understanding in the age of superintelligence
+- RSI
+- could produce better outcomes than any human or group of humans could achieve
+- delegation can become dependence
+- We should be willing to accept slower progress with less efficient systems
+- the consequences of being wrong
+- demands a higher standard of understanding
+- We should work to expand human comprehension and limit AI capabilities relative to it
+- democratic governance in a world where power is concentrated
+- reliable measures of human understanding
+- work that less capable AIs or humans can reliably evaluate
+- already struggling with models producing verbose, slop writing and artifacts
+- should inform when further development must slow or pause
+- remains an open question
+- may evolve
+- as-described in good faith will not cause safety incidents, including sandbox escape
+- a closed development loop
+- does not by itself constitute full RSI
+- can still create significant risks and require pacing
+- Human involvement is necessary but not sufficient for meaningful control
+- We are not pursuing full recursive self-improvement
+- maintaining human understanding of AI-assisted research doesn’t happen by default
+- even when doing so slows progress
+- capable of conducting large-scale experiments and proposing new approaches to AI development
+- critically reviewed by humans
+- quantitative metrics
+- move in lockstep
+- work towards shared rules on pacing development
+- a starting point
+- would rather never build superintelligence
+
+Passages the entries rely on without quoting:
+- Full recursive self-improvement is a closed development loop in which AI systems design, train, and use successive generations of models, without humans assessing the research and deciding which results to adopt or scale.
+- Naming one of our research teams “RSI” has created confusion about whether we intend for AI systems to build their successors without human direction or oversight. To clarify our focus, we are renaming that team Research Intelligence.
+- But before incorporating a method into large-scale training, a human research owner should present the experimental evidence and answer questions from researchers with relevant expertise.

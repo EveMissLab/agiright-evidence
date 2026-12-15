@@ -1,0 +1,19 @@
+Source: https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/
+Read: in the connected Chrome (get_page_text), December 15, 2026; scripts had got 403. Text file saved by hand on 2026-12-15 18:43 (Taipei) as saved, 4,854 bytes, SHA-256 b21ac589f80f70d479d5577e979e4fa660cb41d0bc9c8fadecb1591d789ed832.
+Only the passages that the entries quote.
+
+- closed models
+- explicitly excludes open-weight models
+- a black box to the federal government
+- AI is moving fast
+- we cannot protect against its risks if we can’t see them
+- covered developer
+- covered national security risk
+- covered national security risks
+- no more than 30 days at a time
+- no longer have to rely on the self-reports of lab executives
+- into that critical window
+
+Passages the entries rely on without quoting:
+- Requires developers to notify Commerce within 72 hours after learning of a material event involving an acute or imminent national security risk.
+- Requires annual reports to Congress and requires Commerce to alert relevant congressional committees within 48 hours of receiving an acute risk notification.

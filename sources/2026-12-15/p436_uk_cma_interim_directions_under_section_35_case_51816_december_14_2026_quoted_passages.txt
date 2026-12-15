@@ -1,0 +1,13 @@
+Source: https://assets.publishing.service.gov.uk/media/6b202bde78006c37f8f0c960/directions_made_under_section_35_of_the_CA98.pdf
+Fetched: 2026-12-15 18:44 (Taipei) by script, 137,516 bytes, SHA-256 71edfc7271c9265575d299047825bcde0c25be8308d9d3082519a2d0b4d0a60d; text extracted with pdftotext.
+Only the passages that the entries quote.
+
+- Interim Directions made under Section 35 of the Competition Act 1998
+- including by imposing punitive or retaliatory measures
+- imposing punitive or retaliatory measures
+
+Passages the entries rely on without quoting:
+- Meta must permit third-party general-purpose AI assistants and AI agents to deliver messages to users with UK (+44) telephone numbers on terms and conditions, including as to fees and charges, no less favourable than those applicable to other businesses using the WhatsApp Business Platform on 8 December 2026.
+- Within five working days of the date on which these directions come into force, Meta must vary its Terms for WhatsApp Business Platform to permit delivery of messages by third-party general-purpose AI assistants and AI agents to users with UK (+44) telephone numbers.
+- if neither (i) nor (ii) has occurred, three years from the date they are made.
+- 17.30 GMT 14 December 2026

@@ -1,0 +1,9 @@
+Source: https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk
+Fetched: 2026-12-15 18:44 (Taipei) by script, 86,393 bytes, SHA-256 2005ca755277ff6eda2cf1b718ee2ead88fff9271917f933bc83441391679ce2.
+Only the passages that the entries quote.
+
+- deliver messages
+- no less favourable
+
+Passages the entries rely on without quoting:
+- The interim measures require Meta to allow rival AI assistants and agents to deliver messages to WhatsApp users in the UK on terms and conditions, including fees and charges, no less favourable than those applicable to other businesses using the WhatsApp Business Platform on 8 December 2026, being the day before the date on which the CMA notified Meta of its investigation.

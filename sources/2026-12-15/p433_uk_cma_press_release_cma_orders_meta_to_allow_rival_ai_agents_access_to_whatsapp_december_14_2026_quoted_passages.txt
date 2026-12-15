@@ -1,0 +1,11 @@
+Source: https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp
+Fetched: 2026-12-15 18:38 (Taipei) by script, 76,719 bytes, SHA-256 9a50e6aae98fbb315dfefe440d02998076a01bfe68ad33c031686c228331cc6a.
+Only the passages that the entries quote.
+
+- CMA orders Meta to allow rival AI agents access to WhatsApp
+- may be abusing
+- Meta’s imminent threat to remove rival AI agents from WhatsApp
+- do not prejudge its outcome
+
+Passages the entries rely on without quoting:
+- Under sections 35A and 35B of the Competition Act 1998, the CMA may impose financial penalties where an undertaking fails, without reasonable excuse, to comply with interim measures directions. These may include a fixed penalty of up to 5% of the undertaking’s worldwide turnover, daily penalties of up to 5% of its daily worldwide turnover, or a combination of both.

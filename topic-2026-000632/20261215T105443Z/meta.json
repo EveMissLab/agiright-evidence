@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000632",
+  "url": "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-and-children",
+  "capturedAt": "2026-12-15T10:54:43Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 66406,
+    "sha256": "1c6d4e817a46d62d304a7039b499d20856fca9e17f141a39ad01a95805c856f3",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.55",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "58144AE7CBB878275C7D3D9E997707D7",
+      "status": 200,
+      "url": "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-and-children",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 1656,
+      "afterScrollHeight": 1656,
+      "wantedHeight": 1656
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "e04663caf4d2ee7de5c434be4c509a0adb064588103ee705ec05594d3c03a95b",
+    "width": 1366,
+    "height": 1656,
+    "bytes": 402071,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 1656,
+    "afterScrollHeight": 1656
+  },
+  "record": {
+    "capturedAt": "2026-12-15T10:54:43Z",
+    "url": "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-and-children",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 66406,
+      "sha256": "1c6d4e817a46d62d304a7039b499d20856fca9e17f141a39ad01a95805c856f3"
+    },
+    "finalUrl": "https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-and-children",
+    "httpStatus": 200,
+    "title": "Thematic Brief on AI and Children | Independent International Scientific Panel on AI",
+    "rendered": {
+      "textChars": 2442,
+      "textSha256": "224d580a398fed51c65c48e41e43233eb3dbda25f88d7477d5c8398106f4abbb",
+      "htmlSha256": "0eb580c8818494f3a1ef8a28d827d0c1bd2875d99c16862d9ff13051eadfaf02"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "e04663caf4d2ee7de5c434be4c509a0adb064588103ee705ec05594d3c03a95b",
+      "width": 1366,
+      "height": 1656,
+      "bytes": 402071,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.55)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+Source: https://www.un.org/independent-international-scientific-panel-ai/en/thematic-brief/ai-and-children
+Fetched: 2026-12-15 18:38 (Taipei) by script, 66,406 bytes, SHA-256 1c6d4e817a46d62d304a7039b499d20856fca9e17f141a39ad01a95805c856f3.
+Only the passages that the entries quote.
+
+- significant risks of harm
+- sufficient to inform timely policy and governance decisions
+- AI systems are rarely designed with children in mind
+- warranted by the evidence

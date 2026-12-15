@@ -1,0 +1,16 @@
+Source: https://www.un.org/independent-international-scientific-panel-ai/sites/default/files/2026-12/press-release-the-impact-of-ai-on-childrens-rights-and-safety.pdf
+Read: in the connected Chrome's PDF viewer, both pages, December 15, 2026; scripts had got 403. Text file saved by hand on 2026-12-15 18:41 (Taipei) as saved, 5,208 bytes, SHA-256 5c42dda8ca0759abb78cea0a250148f54b9924d8f83cba963cb2894ef4cb9944.
+Only the passages that the entries quote.
+
+- Mounting evidence shows AI is harming children's rights and safety
+- independent scientific panel finds
+- The Impact of AI on Children's Rights and Safety
+- The brief focuses on risks of harm
+- Keeping them safe and respecting their rights go together
+- Safeguards are rarely evaluated independently, and claimed protections do not always work
+- are not subject to UN review or approval
+
+Passages the entries rely on without quoting:
+- The brief identifies 10 key risks of harm: Child sexual exploitation and abuse Harmful content Emotional dependence on human-like AI Data extraction and privacy invasion Engagement-driven compulsive use Education and learning harms Undermining meaningful participation Inequalities and injustices Age-inappropriate AI systems and products Environmental harms
+- Surveys cited in the brief find that 72 per cent of 9- to 16-year-olds in Europe have used generative AI, with similar levels in Latin America and Nigeria, though with considerable inequalities.
+- Its 40 members serve in their personal capacity for a three-year term and were selected through an open global call that drew more than 2,600 applications.
