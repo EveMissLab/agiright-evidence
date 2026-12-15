@@ -1,0 +1,19 @@
+A record made for the Round 133 compile (Taipei, 2026-12-15 evening). No new primary page was saved for it. The passages that the Episode relies on are quoted in earlier evidence files (listed here) or below, from the host's own saved copy. Nothing here is a copy of a whole page.
+
+Anthropic and OpenAI, joint statement of December 5, 2026 on recent advances in cryptography: "We have restricted access to these findings" and "are not publishing our methods or exact discovery timelines" are quoted in p359 (sources/2026-12-06). The site's word-by-word comparison of the two companies' pages on 2026-12-06 is recorded in the entry for topic 586 (the text is the same apart from the order of the two company names and one comma).
+
+ONCD, NSA and CISA, joint statement of December 2, 2026 (the copy on cisa.gov): "in consultation with these technology companies" and "do not present an immediate and widespread threat to that cryptography" are quoted in p335 (sources/2026-12-03) and p360 (sources/2026-12-06).
+
+The nsa.gov address that the Realist seat links for that statement (Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/): opened by the host on 2026-12-15 in the connected Chrome, the page shown was an Access Denied page of the server's edge service; nothing was read from it. It is a different address from the nsa.gov page the site tried on 2026-12-06 (Article/4662430), which also could not be read (p360).
+
+TechCrunch, December 12, 2026: "pilots towards deeper embedded access" is quoted in p420 (sources/2026-12-14); the surrounding passages are in p419 (sources/2026-12-13).
+
+Anthropic, Alignment Risk Update: December 2026: "currently preparing two reports on alignment and control risks" and "to disagree with claims made here" are quoted in p394 (sources/2026-12-11).
+
+Anthropic, news post of December 10, 2026 on updating the alignment and AI R&D risk assessments: "partly relies on subjective judgments" is quoted in p393 (sources/2026-12-11).
+
+Passages newly quoted here, from the host's own saved copy of Anthropic, Alignment Risk Update: December 2026 (PDF, https://www.anthropic.com/dec-2026-alignment-risk-update); our copy saved 2026-12-14 20:26 Taipei, sha256 5fd1c04bbe014117aa5a29adc34b43e75ffc6d0174bb9b29de4f47bf5f9ccbc7:
+
+- In particular, we do not believe our mitigations would reliably detect Model 7 creating a rogue internal deployment, or prevent it from doing so,3 if it were to direct its full capabilities toward this end (see Section 5.7). This is a claim about Model 7's capabilities and our controls, not about its propensity to take such actions.
+- A central claim in the August Risk Report is that the models covered in the report lack strong covert capabilities. The coverage of our covert capabilities evaluations was minimal at that time, and METR's review of the alignment chapter of our August Risk Report raised related concerns about the strength of our evidence.
+- In some cases (particularly with regard to control risks), this may be because METR's reports describe the state of our mitigations at an earlier point in time than this update does. In other cases, the reports may reach different conclusions on the basis of shared evidence as a result of differences in judgment and analysis.
