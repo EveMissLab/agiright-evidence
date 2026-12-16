@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000634",
+  "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+  "capturedAt": "2026-12-16T09:08:27Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 82205,
+    "sha256": "1363e20a8d14af88fd4806e4a0979ac1b769781d81181b6dc87f8faba450d7d5",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.55",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "DC578DE0CB08528DFCABCC9715AB44A0",
+      "status": 200,
+      "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 17001,
+      "afterScrollHeight": 17001,
+      "wantedHeight": 12000
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "47bf65d6508de58b6a7921e85570a40dbfcbdc608ee1eafaec00154d6f799910",
+    "width": 1366,
+    "height": 12000,
+    "bytes": 1926229,
+    "format": "jpeg",
+    "truncated": true,
+    "feedClipped": false,
+    "firstLoadHeight": 17001,
+    "afterScrollHeight": 17001
+  },
+  "record": {
+    "capturedAt": "2026-12-16T09:08:27Z",
+    "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 82205,
+      "sha256": "1363e20a8d14af88fd4806e4a0979ac1b769781d81181b6dc87f8faba450d7d5"
+    },
+    "finalUrl": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+    "httpStatus": 200,
+    "title": "Active concealment of information",
+    "rendered": {
+      "textChars": 30734,
+      "textSha256": "05ead1e9865cf5b8cd79d50e420ae25940df7c349b0d7a05bf8889c4ca631871",
+      "htmlSha256": "261a91d7d2c83d641926eef145ef54116dd8000ad05e4454c574ba2fc1aabed5"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "47bf65d6508de58b6a7921e85570a40dbfcbdc608ee1eafaec00154d6f799910",
+      "width": 1366,
+      "height": 12000,
+      "bytes": 1926229,
+      "format": "jpeg",
+      "truncated": true,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.55)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261216071719",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261216071719/https://alignment.anthropic.com/reports/active-concealment-of-information/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

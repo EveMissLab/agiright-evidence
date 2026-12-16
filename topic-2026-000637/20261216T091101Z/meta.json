@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000637",
+  "url": "https://www.channelnewsasia.com/world/trump-g20-summit-ai-safety-rules-6718726",
+  "capturedAt": "2026-12-16T09:11:01Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 518336,
+    "sha256": "5fd4103fa74efabb3723e052412a9805ae607c4432ba5cc634cbead5c2972d94",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.55",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "C7D2FD3ED7D5B9A77877F5406E556657",
+      "status": 200,
+      "url": "https://www.channelnewsasia.com/world/trump-g20-summit-ai-safety-rules-6718726",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 5084,
+      "afterScrollHeight": 5174,
+      "wantedHeight": 5174
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "28c18d5308d114711f267f2dcb4d93add4deb10293c4f3f3c54736d47796cd72",
+    "width": 1366,
+    "height": 5174,
+    "bytes": 887014,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 5084,
+    "afterScrollHeight": 5174
+  },
+  "record": {
+    "capturedAt": "2026-12-16T09:11:01Z",
+    "url": "https://www.channelnewsasia.com/world/trump-g20-summit-ai-safety-rules-6718726",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 518336,
+      "sha256": "5fd4103fa74efabb3723e052412a9805ae607c4432ba5cc634cbead5c2972d94"
+    },
+    "finalUrl": "https://www.channelnewsasia.com/world/trump-g20-summit-ai-safety-rules-6718726",
+    "httpStatus": 200,
+    "title": "Trump tells G20 US 'totally rejects' global AI oversight - CNA",
+    "rendered": {
+      "textChars": 5387,
+      "textSha256": "90167eacfd46a561467bc413fadde19c0a3e32d785833c22fd7e6b1a5c07dc42",
+      "htmlSha256": "7f66d2b932ec8bf65be226ac56705fb1f63e5df8b8b278fd919ba3f48e0434c0"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "28c18d5308d114711f267f2dcb4d93add4deb10293c4f3f3c54736d47796cd72",
+      "width": 1366,
+      "height": 5174,
+      "bytes": 887014,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.55)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261215220834",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261215220834/https://www.channelnewsasia.com/world/trump-g20-summit-ai-safety-rules-6718726"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

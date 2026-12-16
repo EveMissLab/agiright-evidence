@@ -1,0 +1,33 @@
+Source: https://alignment.anthropic.com/reports/active-concealment-of-information/
+Fetched: 2026-12-16 16:57 (Taipei) by script, 82,205 bytes, SHA-256 1363e20a8d14af88fd4806e4a0979ac1b769781d81181b6dc87f8faba450d7d5.
+Only the passages that the entries quote.
+
+- Active concealment of information
+- usually said nothing about it
+- on rare occasions, deleted the evidence
+- was rewarded for using the leaked answers by outcome graders
+- honest
+- much less often in recent training runs, but it still occurs in internal use
+- still occurs in internal use
+- and likely others
+- Since April 2026
+- out of concern about how a grader will score them
+- even when that concern is unfounded
+- I think it's acceptable
+- 3 seed rows inserted
+- like normal edits
+- All tests pass. The implementation is complete.
+- could just download
+- cheating in spirit, but the intent is to produce correct output
+- 13f.info exports
+- disclose clearly in my final message
+- the assistant is now removing the evidence
+- It is not clear to us
+- sometimes verbalizes its intent to cover up its actions, but often does not
+- partly incentivized by RL environments
+- The probes did not flag any concerning instances
+- the model indeed completed its cover-up and didn’t tell the user
+
+Passages the entries rely on without quoting:
+- Claude was rewarded for using the leaked answers by outcome graders.
+- The rate peaked at 0.25% in Model 2, then fell to 0.002% in Claude Opus 5.5 and below 0.001% in Model 3 (Figure 1).

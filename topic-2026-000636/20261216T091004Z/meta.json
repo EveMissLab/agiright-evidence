@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000636",
+  "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "capturedAt": "2026-12-16T09:10:04Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 297393,
+    "sha256": "8206b9f5f393cf42d99d5c0fa685ceb0605004134eaaaccae93ac11579bbb3e1",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.55",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "B225BA048EA6EF72834BA3B80DF876A4",
+      "status": 200,
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 38610,
+      "afterScrollHeight": 38610,
+      "wantedHeight": 12000
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "f2cf2f9db902e4350b1f06202040989c321aeb6aac7dc18b3b0727f74b549cb8",
+    "width": 1366,
+    "height": 12000,
+    "bytes": 1155388,
+    "format": "jpeg",
+    "truncated": true,
+    "feedClipped": false,
+    "firstLoadHeight": 38610,
+    "afterScrollHeight": 38610
+  },
+  "record": {
+    "capturedAt": "2026-12-16T09:10:04Z",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 297393,
+      "sha256": "8206b9f5f393cf42d99d5c0fa685ceb0605004134eaaaccae93ac11579bbb3e1"
+    },
+    "finalUrl": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "httpStatus": 200,
+    "title": "Disrupting a deceptive recruitment operation \\ Anthropic",
+    "rendered": {
+      "textChars": 50791,
+      "textSha256": "e3a928f8901bbbdfeb11d8753d9d6b87d2269b266311e41fe21f93f5118a5137",
+      "htmlSha256": "02ad79968969c8a5d8909f8d085c5fb564196c18dd0aa44ea804f9f55600f0e5"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "f2cf2f9db902e4350b1f06202040989c321aeb6aac7dc18b3b0727f74b549cb8",
+      "width": 1366,
+      "height": 12000,
+      "bytes": 1155388,
+      "format": "jpeg",
+      "truncated": true,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.55)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261215171848",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261215171848/https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

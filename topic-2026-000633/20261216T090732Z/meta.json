@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000633",
+  "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+  "capturedAt": "2026-12-16T09:07:32Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 188110,
+    "sha256": "af7b4eec60298ed821fa0657312063bf9f654322cd5ecfa69237b306ee062fa8",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.55",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "7CCE1AA295646FB4E4C78979C4A2AAA9",
+      "status": 200,
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 10026,
+      "afterScrollHeight": 10026,
+      "wantedHeight": 10026
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "5775b72798b7a4b5807ff6fe5785c635136713d1ed1e1b06db82541280167059",
+    "width": 1366,
+    "height": 10026,
+    "bytes": 1777722,
+    "format": "jpeg",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 10026,
+    "afterScrollHeight": 10026
+  },
+  "record": {
+    "capturedAt": "2026-12-16T09:07:32Z",
+    "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 188110,
+      "sha256": "af7b4eec60298ed821fa0657312063bf9f654322cd5ecfa69237b306ee062fa8"
+    },
+    "finalUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    "httpStatus": 200,
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies \\ Anthropic",
+    "rendered": {
+      "textChars": 18816,
+      "textSha256": "1c8c1f36829456950230947bd7ae57eb811c93cbce0422de6937ed445d9abca4",
+      "htmlSha256": "7bf5015c3fcdd0dd1911c9795caaf5511c8b884e8bbec8ac513352f3aed39a57"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "5775b72798b7a4b5807ff6fe5785c635136713d1ed1e1b06db82541280167059",
+      "width": 1366,
+      "height": 10026,
+      "bytes": 1777722,
+      "format": "jpeg",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.55)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261215213928",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261215213928/https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

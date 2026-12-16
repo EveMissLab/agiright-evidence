@@ -1,0 +1,35 @@
+Source: https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
+Fetched: 2026-12-16 16:57 (Taipei) by script, 297,436 bytes, SHA-256 7e17090567eabacf15012559cd03e2340c5f45e1314c111ecdf767c12ae3140b.
+Only the passages that the entries quote.
+
+- Disrupting a deceptive recruitment operation
+- Disrupting the use of Claude in a deceptive recruitment operation
+- for Russia’s war in Ukraine
+- each detected and disrupted activity on our respective services
+- was serving as a front
+- the operation never intended to make the one-time payment in full
+- were meant to be enlisted as frontline soldiers when they arrived in Russia
+- amounts to human trafficking
+- back office
+- Inauthentic Behavior and Human Exploitation
+- would have seemed routine for a small software company
+- we have evidence suggesting
+- Anthropic has not directly contacted any individuals targeted by this operation
+- unlocks
+- multi-hop
+- developed and managed by Skala Technologies LLC
+- travel readiness
+- Export to FSB
+- No single company can stop this activity alone
+- No single company can stop this activity alone.
+- lost mode
+- DEVICE IS LOCKED
+- company fee
+- could not confirm whether these sums corresponded to actual payouts
+- We did not see evidence that any bribes were paid
+- Do not mention Russia, especially military topics
+- we found no evidence that either government entity directs or finances the company
+- We did not see Claude being used to write articles for these sites
+
+Passages the entries rely on without quoting:
+- Based on the records we examined, about 190 people entered the recruitment pipeline in September 2026, when we first detected and disrupted the activity. At least 61 were processed for visas, and at least 15 were recorded as having arrived in Russia. One person was recorded as having enlisted in the Russian Armed Forces.

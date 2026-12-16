@@ -1,0 +1,41 @@
+Source: https://www.anthropic.com/news/policy-principles-embedded-evaluators
+Fetched: 2026-12-16 16:57 (Taipei) by script, 188,183 bytes, SHA-256 096d963773aae2d01339e54ea41a4921ce90a1e403dfde4a3b7879afdf645568.
+Only the passages that the entries quote.
+
+- Policy principles for embedding independent evaluators in frontier AI companies
+- the public should not have to take developers at their word
+- since embedded a team from METR
+- to pass such laws in 2027
+- pass such laws in 2027
+- independent verification organizations (IVOs)
+- is still experimental
+- can’t afford to wait for the field to mature
+- an imperfect metric
+- a snapshot of our current views
+- only recently begun to embed
+- every
+- will have to rely more on their own judgment
+- will be more subjective than, say, a financial audit
+- may sometimes reasonably disagree
+- without waiting for them
+- should not be binding on their own
+- although in an emergency that may have to happen after the fact
+- likely means broad access rather than a narrow set of pre-approved items
+- a few narrow categories entirely, such as privileged material and customer data
+- such as an independent board or court
+- an independent board or court
+- may need to weigh
+- without the developer’s editorial control, even when those findings are unfavorable
+- but not to hide unfavorable findings
+- may shop for lenient ones
+- may be incentivized to soften their findings to win future work
+- may not be possible everywhere in the short run
+- still working through
+- what levels of risk and evidence should justify different types of government action
+- how to judge the quality of an IVO’s work
+- who should settle disputes over access and redactions
+- should not stop governments from acting
+
+Passages the entries rely on without quoting:
+- We think embedded evaluation laws should apply to frontier developers that pass set thresholds for either AI revenue or spending on AI development, and cover any of their models trained with more than 10²⁵ FLOPs, although we acknowledge that this is an imperfect metric.
+- Governments should have the authority to intervene before a catastrophe occurs, and IVOs can give them independent evidence to decide whether action is justified.

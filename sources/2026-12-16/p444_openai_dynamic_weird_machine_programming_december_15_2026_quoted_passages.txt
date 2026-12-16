@@ -1,0 +1,34 @@
+Source: https://openai.com/index/dynamic-weird-machine-programming/
+Fetched: 2026-12-16 16:57 (Taipei) by script, 421,217 bytes, SHA-256 9d4ed553e7e4b5cc8db164a24c6890eae4b1faafe404cfebd4e83c675b74908a.
+Only the passages that the entries quote.
+
+- Dynamic Weird Machine Programming
+- Driving a live heap corruption exploit with a reasoning model
+- primitive
+- Some vulnerabilities that security teams considered too difficult to exploit
+- may now be reliably exploitable with AI
+- reliably exploitable
+- can dynamically customize its payload and exploit techniques for the current live target
+- achieved code execution in every trial
+- achieved code execution in every trial under conditions where a conventional exploit consistently failed
+- every trial
+- consistently failed
+- vulnerable
+- weeks or months of expert human time, or may simply be impossible
+- no longer has to create a single exploit that works for every configuration
+- can fundamentally change the in-the-wild realistic exploitability of a given vulnerability
+- another couple days
+- every run
+- every run we observed
+- without knowing it was Rocky Linux ahead of time
+- No “final version” of the exploit ever needs to exist
+- in a sense, somewhat adaptable to live versions of the vulnerable target
+- incredibly good
+- combine tiny mistakes into a serious compromise
+- Operators should, of course, upgrade to the appropriate fixed release
+- to have time to patch before comparable capabilities become widely available
+- may release open-source skills or test harnesses
+
+Passages the entries rely on without quoting:
+- On our Rocky Linux test server under heavy load, the hardcoded exploit stopped in every run we observed.
+- The issue is tracked as CVE-2026-123007. F5 released fixes for NGINX Open Source in versions 1.31.9 and 1.30.7.

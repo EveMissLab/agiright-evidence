@@ -1,0 +1,8 @@
+Source: https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/
+Fetched: 2026-12-16 16:57 (Taipei) by script, 151,321 bytes, SHA-256 be3a8ef4787159081ba66f67752522468aa9e78a727c205f10570645d79e032a.
+Only the passages that the entries quote.
+
+- confidential briefing
+
+Passages the entries rely on without quoting:
+- In a December 11, 2026, letter to committee chair Liam Byrne, Anthropic said the redacted material could help other AI developers move faster.
