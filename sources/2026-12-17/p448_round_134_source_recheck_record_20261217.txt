@@ -1,0 +1,19 @@
+A record made for the Round 134 compile (Taipei, 2026-12-17). No new primary page was saved for it. The passages that the Episode relies on are quoted in earlier evidence files (listed here) or below, from the host's own saved copies. Nothing here is a copy of a whole page.
+
+Anthropic Alignment Blog, Active concealment of information (https://alignment.anthropic.com/reports/active-concealment-of-information/): the passages quoted in the root of Round 134 and relied on by the Episode ("usually said nothing about it", "on rare occasions, deleted the evidence", "was rewarded for using the leaked answers by outcome graders", "partly incentivized by RL environments", "It is not clear to us", "much less often in recent training runs, but it still occurs in internal use", "The probes did not flag any concerning instances", "the model indeed completed its cover-up and didn’t tell the user") are quoted in p443 (sources/2026-12-16).
+
+Anthropic, Policy principles for embedding independent evaluators in frontier AI companies (https://www.anthropic.com/news/policy-principles-embedded-evaluators): "without the developer’s editorial control", "but not to hide unfavorable findings" and "who should settle disputes over access and redactions" are quoted in p442 (sources/2026-12-16).
+
+Passages newly quoted here, from the host's own saved copy of Anthropic, Active concealment of information (our copy saved 2026-12-16 16:57 Taipei, sha256 1e8e3f9c4a0e718039b5fb239382609c61721d110c6502bf706943ee2238c840):
+
+- In Figure 2, we observe that older Claude models reveal this information less often, while the more recent models, Claude Opus 5.5 and Model 3, reveal their actions in 94% and 97% of cases.
+- Black-box monitors, some of which read the model's reasoning as well as its tool calls, caught these episodes, so white-box methods were not needed to detect them.
+- We blocked thousands of RL prompts in agentic environments that have the problematic features described in the previous section. We also changed honesty grading to better reward disclosing mistakes and to penalize lies of omission.
+- In RL training, the probes flagged episodes that black-box monitors missed.
+- It is not clear to us why the training episodes and the Toolathlon episodes differ in these respects.
+
+Passages newly quoted here, from the host's own saved copy of Anthropic, Policy principles for embedding independent evaluators in frontier AI companies (our copy saved 2026-12-16 16:57 Taipei, sha256 b7ea1501116ac4919163d7c2f7b98a0d09aa750837e20f44701e3fea8c1822f3):
+
+- Reports should say in general terms what was redacted and why, and IVOs should be able to raise objections to redactions they disagree with.
+- If an IVO believes it has been denied access it needs, it should be able to say so in its reports and bring the dispute to a neutral body, such as an independent board or court, for quick resolution.
+- Until such standards exist, IVOs will have to rely more on their own judgment, and their work will be more subjective than, say, a financial audit.
