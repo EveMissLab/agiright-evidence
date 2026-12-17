@@ -1,0 +1,8 @@
+Source: https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/
+Fetched: 2026-12-17 17:48 (Taipei) by script, 162,374 bytes, SHA-256 c16aae9c0fda477b235f25a2ec4f1dab644d4362c4a2b242a316597c30b7aafe. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- Google’s hard stance on AI search in schools just cost it $1 billion
+
+Passages the entries rely on without quoting:
+- An FTC official told Reuters that the settlement also represents a big win for parents who objected to Google’s initial plan to offer no way to disable AI features when kids use its search tools at school.

@@ -1,0 +1,9 @@
+Source: https://www.unite.ai/character-ai-wins-court-approval-for-app-sale-despite-higher-bid/
+Fetched: 2026-12-17 17:48 (Taipei) by script, 587,640 bytes, SHA-256 529f17288f0ca9d4bb33b58bb9e1e8236a644b751968c1944cba2ba5933fc1b0. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- remained recommendations rather than a comprehensive set of court-imposed conditions
+
+Passages the entries rely on without quoting:
+- Reuters reported on December 16, 2026, that U.S. Bankruptcy Judge Brendan Shannon approved Character.AI’s $24.7 million sale of its app and chatbot business to Smirks and Pangs Acquisition LLC, overruling an objection from a bidder that offered $40 million.
+- A court docket notice scheduled a continued sale hearing for December 17, 2026, at 10:00 a.m. in Wilmington.

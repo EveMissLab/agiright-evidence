@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000641",
+  "url": "https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html",
+  "capturedAt": "2026-12-17T10:16:04Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 724999,
+    "sha256": "0ace5e84debaba1aa3b8c47f24d35ea332f81a12891adaebf8fac48721161795",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.55",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "1D9E8B89E7D2B52FD48365EFAF8C6790",
+      "status": 200,
+      "url": "https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 3029,
+      "afterScrollHeight": 3466,
+      "wantedHeight": 3466
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "6949bf74b0f6894d0ff60c297cdd50783d96c43bf70f4899f65197bcfaa22cf9",
+    "width": 1366,
+    "height": 3466,
+    "bytes": 917822,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 3029,
+    "afterScrollHeight": 3466
+  },
+  "record": {
+    "capturedAt": "2026-12-17T10:16:04Z",
+    "url": "https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 724999,
+      "sha256": "0ace5e84debaba1aa3b8c47f24d35ea332f81a12891adaebf8fac48721161795"
+    },
+    "finalUrl": "https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html",
+    "httpStatus": 200,
+    "title": "Trump tells Reuters that he and Xi discussed AI guardrails",
+    "rendered": {
+      "textChars": 5016,
+      "textSha256": "b378c2d65bdcada302e0691a83e7eae79653094bd0c4a5aee3f98c3da5fb6268",
+      "htmlSha256": "137dcf98db49d08bdbb2d16ca40c065f63055bee407f4407a5716b615843c8ee"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "6949bf74b0f6894d0ff60c297cdd50783d96c43bf70f4899f65197bcfaa22cf9",
+      "width": 1366,
+      "height": 3466,
+      "bytes": 917822,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.55)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

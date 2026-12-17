@@ -1,0 +1,28 @@
+Source: https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/final-ai-bill-of-rights-a-framework-for-the-future.pdf
+Fetched: 2026-12-17 17:49 (Taipei) by script, 252,859 bytes, SHA-256 344399de1e1378d02edfe94edadfcdc1b752ac295348ea33a0b8ff96e20ab6bd. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- A Framework for the Future
+- the United States Congress cannot sit on the sidelines or simply hope that companies will act responsibly
+- those who develop and deploy AI must be held accountable for how the technology affects the American people
+- Right to Be Safe from AI Threats
+- a mandatory, time-bound review process
+- before frontier models are deployed
+- The American people cannot rely on private sector self-policing
+- transparent and subject to meaningful oversight, including regulation of potentially dangerous recursive self-improvement (RSI) capabilities, independent testing, audits, continuous monitoring, and immediate disclosure of serious security incidents
+- such as nuclear, biological, chemical, RSI and cyber capabilities, need to be reviewed by qualified government officials, not just private sector auditors
+- Developers must maintain the ability to safely control, slow down, pause or shut down models and agents that pose unacceptable risks
+- must also protect whistleblowers who expose AI safety risks, abuse, and misuse
+- agents must not access systems, data, or accounts without authorization
+- that the AI agents they encounter online are not human
+- states must retain the ability to enact strong consumer protections
+- promote international collaboration on safety
+- draw firm lines around AI's use in warfare, surveillance, and by America's adversaries
+- America cannot afford to lose the AI race to the Chinese Communist Party (CCP) or other competitors
+- No American should ever be forced to accept a life-altering decision made by a machine alone
+- Only communities that want data centers should have them
+- the absolute right to reject or place conditions on them
+- NDAs that keep local communities out of the loop on data center agreements and shield tech companies from accountability should be banned
+- ban character AI companions for minors
+- In general, students in elementary school or younger should not be exposed to AI products in the classroom
+- Token fees on AI systems can generate revenues that help the American people

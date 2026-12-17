@@ -1,0 +1,10 @@
+Source: https://storage.courtlistener.com/recap/gov.uscourts.deb.203004/gov.uscourts.deb.203004.357.0.pdf
+Fetched: 2026-12-17 18:02 (Taipei) by script, 1,239,267 bytes, SHA-256 a95722be7573d6b8fc99790f1287f34b40900cfc329071d66d404c6bdec7ddd5. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- approximately 190 million individuals who created an account
+- approximately 12 million active monthly users
+- have always been excluded from the platform
+- excludes all the data of users under age 18
+- Actual Notice and Opt in Consent
+- not sufficient to protect the privacy of the consumers

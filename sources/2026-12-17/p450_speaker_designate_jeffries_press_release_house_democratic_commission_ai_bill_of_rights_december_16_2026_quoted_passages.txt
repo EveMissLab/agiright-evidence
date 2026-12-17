@@ -1,0 +1,21 @@
+Source: https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation
+Fetched: 2026-12-17 17:48 (Taipei) by script, 47,864 bytes, SHA-256 5ae0b707e4a45b1d5379b9a6dbc9f8905b2365349aca9407cd232a10d2790459. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- SPEAKER-DESIGNATE JEFFRIES, HOUSE DEMOCRATIC COMMISSION ON AI AND THE INNOVATION ECONOMY RELEASE AI BILL OF RIGHTS
+- has released its AI Bill of Rights
+- AI Bill of Rights
+- outlines a broad policy approach
+- outlines a broad policy approach for the 120th Congress and will help drive the legislative agenda as it relates to AI policy
+- The House of Representatives will vote on the AI Bill of Rights resolution early in the 120th Congress.
+- will vote on the AI Bill of Rights resolution early in the 120th Congress
+- early in the 120th Congress
+- Republicans have abdicated their responsibility to keep Americans safe from artificial intelligence threats
+- House Democrats will use our historic majority to protect people by holding hearings, using our subpoena power and passing bills on the reforms needed to guarantee AI safety
+- Our country will not fully benefit from AI unless the existential risks facing the American people are addressed with urgency
+- will inform the decisive Congressional legislation House Democrats will advance starting on January 3
+- following high-profile events like the Hugging Face attack, we have an even clearer sense of its risks
+- Bipartisan Task Force on AI
+
+Passages the entries rely on without quoting:
+- Speaker-Designate Jeffries announced the creation of House Democrats’ AI Commission in 2025 after Republicans abandoned the Bipartisan Task Force on AI.

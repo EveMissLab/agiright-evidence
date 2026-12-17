@@ -1,0 +1,27 @@
+Source: https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law
+Fetched: 2026-12-17 17:52 (Taipei) by script, 1,004,222 bytes, SHA-256 610b41bb22e7c81f9f05c72cd033765388ebea87476704da3b4312f2a3b73c31. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children
+- Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search
+- Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent
+- a record $1 billion
+- Parents, not technology companies, get to decide when and how their children interact with powerful new technologies.
+- deceptively and unfairly integrated Gemini-powered chatbot features into Google Search for children without giving parents the ability to turn the SI feature off
+- The $1 billion penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule
+- without adequately notifying parents and schools and obtaining their consent
+- pushed out the same version of its Gemini chatbot that it deployed to teens without including any additional safeguards
+- ignored warnings from employees
+- never explicitly indicated the service would be turned on by default
+- would allow them to seek and get information on such topics as vaping and sexual encounters
+- Gemini-powered Search AI mode cannot be disabled by parents or schools
+- to provide a version of its search service that does not include any SI-powered chatbot modes to users under the age of 13
+- that does not include any SI-powered chatbot modes
+- any personal information collected from any child through Gemini, unless it has notified and obtained parental consent to retain such information, or where deletion of such information is managed by schools
+- Google Search Web mode, a version of Google Search that does not include any Gemini-powered chat services
+- charging higher prices or otherwise retaliating against parents or schools who choose Google Search Web mode
+- The Commission vote authorizing the staff to file the complaint and stipulated final order was 2-0
+- Stipulated orders have the force of law when approved and signed by the District Court judge.
+
+Passages the entries rely on without quoting:
+- The FTC filed the complaint and stipulated final order in the U.S. District Court for the Northern District of California.

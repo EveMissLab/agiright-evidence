@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000640",
+  "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+  "capturedAt": "2026-12-17T10:15:20Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 1004222,
+    "sha256": "6c6234c67538195600b1955898de3bad02ff019b32092832d250209b91414562",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.55",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "ACA2F01918B2BA58A0684B29ED19A675",
+      "status": 403,
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "0207ebb2c3cc2351ee1c29254a063690a888f45ab8f0668c12adf97d4e9f7200",
+    "width": 1366,
+    "height": 900,
+    "bytes": 152500,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-17T10:15:20Z",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 1004222,
+      "sha256": "6c6234c67538195600b1955898de3bad02ff019b32092832d250209b91414562"
+    },
+    "finalUrl": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+    "httpStatus": 403,
+    "title": null,
+    "rendered": {
+      "textChars": 385,
+      "textSha256": "14173c130fdf77f301d823937c30d60c8b5e7a8279a4b90e17ea6e069d96cbc6",
+      "htmlSha256": "8b2876053bb0f40331e2a54fdb0a60d46f45d4416ffb5086749af9e6813af353"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "0207ebb2c3cc2351ee1c29254a063690a888f45ab8f0668c12adf97d4e9f7200",
+      "width": 1366,
+      "height": 900,
+      "bytes": 152500,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.55)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261216182839",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261216182839/https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

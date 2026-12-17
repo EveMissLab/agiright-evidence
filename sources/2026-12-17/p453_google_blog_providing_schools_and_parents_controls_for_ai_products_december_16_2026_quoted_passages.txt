@@ -1,0 +1,12 @@
+Source: https://blog.google/products-and-platforms/products/education/ai-products-controls/
+Fetched: 2026-12-17 17:52 (Taipei) by script, 438,192 bytes, SHA-256 4abd971cf275e6b0230dcb4e3b2e1cd919f0fc2a067b0b6e1b6dbb85aed95dbb. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- Providing schools and parents controls for AI products
+- following an agreement with the Federal Trade Commission (FTC), we’re giving schools and families more control
+- an agreement with the Federal Trade Commission
+- In the coming months
+- In the coming months, K-12 school administrators globally can choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs
+- We continue to believe that responsibly designed, student-appropriate AI features in Search can have a positive impact on students’ learning
+- we are piloting Guided Learning in Search
+- as we’ve previously announced, Gemini will be off by default for schools

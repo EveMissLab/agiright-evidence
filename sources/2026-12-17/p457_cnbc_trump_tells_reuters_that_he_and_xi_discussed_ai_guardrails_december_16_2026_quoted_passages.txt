@@ -1,0 +1,17 @@
+Source: https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html
+Fetched: 2026-12-17 17:48 (Taipei) by script, 724,999 bytes, SHA-256 0ace5e84debaba1aa3b8c47f24d35ea332f81a12891adaebf8fac48721161795. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- Trump tells Reuters that he and Xi discussed AI guardrails
+- Published Wed, Dec 16 2026 6:20 PM EST
+- a great conversation
+- inclined to do something
+- My feeling is that if he does them, I want to do them
+- You don't have a three-hour dinner and ... not have some very good things happen, and some good feelings.
+- The non-elite chips - we would love to do that
+- They felt it was too bad. President Xi has a lot of respect for Jensen
+
+Passages the entries rely on without quoting:
+- China's official Xinhua news agency said the two countries had agreed to cooperate in the chip sector for mutual benefit, but it remained unclear whether they had made progress toward extending the trade truce before its January 10 expiry.
+
+Page data in the HTML (structured data, read from the saved page): author Reuters; datePublished 2026-12-16T23:20:43+0000.

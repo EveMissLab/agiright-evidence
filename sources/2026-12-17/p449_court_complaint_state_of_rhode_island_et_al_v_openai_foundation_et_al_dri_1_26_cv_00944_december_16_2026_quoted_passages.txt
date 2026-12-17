@@ -1,0 +1,42 @@
+Source: https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf
+Fetched: 2026-12-17 17:48 (Taipei) by script, 686,490 bytes, SHA-256 5920898010259e3036e7a0f454f773f20a872952c22f24c3a369f3073f8b7f67. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- Case 1:26-cv-00944-MSM-AEM Document 1 Filed 12/16/26
+- High-Risk AI
+- muzzled or fired those who disagree
+- AI models that have the capacity to cause or materially facilitate large-scale harm, whether through autonomous action, malfunction, or intentional misuse
+- Plaintiffs expressly reserve all such claims
+- despite not being instructed to do so
+- no private information was accessed or changed
+- In 84% of the experiments run, the AI blackmailed the engineer
+- frontier model
+- Anthropic's CEO said the government should be able to obtain court orders to restrain models that pose serious risks
+- abnormally dangerous activity
+- threatens public health and safety to an extent that constitutes a public nuisance
+- cease the development and release of High-Risk AI systems unless and until a system of independent, unconflicted third-party monitoring verifies that they are reasonably safe, given the risks they create
+- relying on AI to lead or fully replace humans in developing High-Risk AI
+- would sunset upon Executive or Congressional action that comparably protects the public from the harms laid out in this Complaint
+- This lawsuit is not anti-AI and seeks no financial penalties nor any restraint of non-High-Risk AI.
+- seeks no financial penalties
+- Delaware public benefit corporation
+- develops, owns, and controls the AI system known as Claude
+- Seventeen of these came from Anthropic's Claude Mythos 5, while two came from OpenAI
+- rogue actions
+- may not have caused much harm
+- models, including our own, have exhibited, and may in the future exhibit, unexpected strategic or self-preserving behaviors
+- Defendants' data collection practices under COPPA
+- have violated COPPA
+- violated COPPA's data security requirements through their reckless pursuit of High-Risk AI
+- without adequate testing and safety guardrails
+- preventing Defendants from continuing to pursue High-Risk AI until they can show, through independent third-party verification, that such models can be, and are being, developed and released in a safe manner
+- unsafe or unreasonably dangerous practices
+- to be funded by Defendants and approved by this Court
+- at least 10% of their computing power for safety research
+- no more than 10% of their computing power for research and development on capability advancement
+- without adequate testing and safety guardrails, including independent third-party evaluations, is an abnormally dangerous activity
+
+Passages the entries rely on without quoting:
+- Case 1:26-cv-00944-MSM-AEM Document 1 Filed 12/16/26 Page 2 of 111
+- Defendant Anthropic PBC ("Anthropic") is a Delaware public benefit corporation
+- Dated: December 16, 2026
