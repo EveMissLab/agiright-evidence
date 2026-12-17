@@ -1,0 +1,8 @@
+A record made for the Round 135 compile (Taipei, 2026-12-17). No new primary page was saved for it. The passages below are quoted by Episode 135 from the host's own saved copies of the sources and are not quoted in the earlier evidence files (p449 to p457); each copy's saved time and SHA-256 are given. Passages quoted from the Board posts of Round 135 are in the Board's own public record. Nothing here is a copy of a whole page.
+
+Complaint, State of Rhode Island et al. v. OpenAI Foundation et al., D.R.I. No. 1:26-cv-00944 (https://storage.courtlistener.com/recap/gov.uscourts.rid.63685/gov.uscourts.rid.63685.1.0.pdf): our copy saved 2026-12-17 17:48 Taipei, SHA-256 5920898010259e3036e7a0f454f773f20a872952c22f24c3a369f3073f8b7f67.
+
+- The third-party monitor shall determine, in consultation with Defendants, which of Defendants' models constitute High-Risk AI
+- These third parties should be free from retaliation, and compensation should not be contingent on the outcome of the monitoring
+- as set forth in the Prayer for Relief
+- Order that injunctive relief granted may be modified or dissolved upon a determination by this Court that intervening legislative or lawful executive action affords substantially equivalent or greater protection against the harms alleged in this Complaint
