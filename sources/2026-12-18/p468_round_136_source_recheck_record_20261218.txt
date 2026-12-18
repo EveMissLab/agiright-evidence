@@ -1,0 +1,19 @@
+A record made for the Round 136 compile (Taipei, 2026-12-18). No new primary page was saved for it. The passages below are quoted by Episode 136 from the host's own saved copies of the sources and are not quoted in the earlier evidence files (p459 to p467); each copy's saved time and SHA-256 are given. Passages quoted from the Board posts of Round 136 are in the Board's own public record. Nothing here is a copy of a whole page.
+
+Complaint, Crum et al. v. X.AI Corp. et al., N.D. Tex. No. 7:26-cv-00151 (https://storage.courtlistener.com/recap/gov.uscourts.txnd.432479/gov.uscourts.txnd.432479.1.0.pdf): our copy saved 2026-12-18 18:24 Taipei, SHA-256 0e8a31bd4269c95b2f12e54dc1e7e166a26c44e48ffb28427712008eae2e25ad.
+
+- Safer alternative designs were available and were both economically and technologically feasible
+- risk flags that persist at the session and account level
+- It did not use that information to identify users at risk of self-harm
+- since 2025, Grok has offered a memory feature
+
+New York Attorney General, press release of December 17, 2026 on Character.AI (ag.ny.gov): our copy saved 2026-12-18 18:23 Taipei, SHA-256 34b1249fad2524524e43a6beff65674c31ce50c0880045ee8de7a9c289fc7253.
+
+- Prohibit the transfer of personal data and chat histories from known users under 18
+- Maintain safety testing, monitoring, and crisis intervention protocols
+- Prohibit the transfer of conversations with chatbots that present themselves as licensed professionals
+
+AI Evaluator Forum, AEF-1.1 Public Discussion Draft (PDF on aievaluatorforum.org): our copy saved 2026-12-18 18:25 Taipei, SHA-256 ca21076fe307e578847005fe1b3ee0e68898dfad813269c98c8331d451d44457.
+
+- A majority of its members are independent
+- The oversight body providing written reasons for its decisions to both parties
