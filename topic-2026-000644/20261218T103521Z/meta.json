@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000644",
+  "url": "https://aievaluatorforum.org/aef-one/1-1",
+  "capturedAt": "2026-12-18T10:35:21Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 116902,
+    "sha256": "07acaa6de3a71c11cac38971e7437a95c27ffe54ce7fc27fb6d21a358006b86a",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.55",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "F7F24AAE123F322003C09FCAD0C9E191",
+      "status": 200,
+      "url": "https://aievaluatorforum.org/aef-one/1-1",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 2156,
+      "afterScrollHeight": 2156,
+      "wantedHeight": 2156
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "ae76b7f57439b1e15706e7303bd4f812aa10837e3e749d88cd4d187764acabd9",
+    "width": 1366,
+    "height": 2156,
+    "bytes": 620483,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 2156,
+    "afterScrollHeight": 2156
+  },
+  "record": {
+    "capturedAt": "2026-12-18T10:35:21Z",
+    "url": "https://aievaluatorforum.org/aef-one/1-1",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 116902,
+      "sha256": "07acaa6de3a71c11cac38971e7437a95c27ffe54ce7fc27fb6d21a358006b86a"
+    },
+    "finalUrl": "https://aievaluatorforum.org/aef-one/1-1",
+    "httpStatus": 200,
+    "title": "AEF-1.1 Draft for Public Discussion | AI Evaluator Forum",
+    "rendered": {
+      "textChars": 1813,
+      "textSha256": "7d156895cd477afd0c01cf75b797fa76b9f8876d49427da0d955bc50e90f20ff",
+      "htmlSha256": "cac52f9dea7067143dc5a014cac7e9cd33a9efdfaa245441aac7fff2a7c6dbb9"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "ae76b7f57439b1e15706e7303bd4f812aa10837e3e749d88cd4d187764acabd9",
+      "width": 1366,
+      "height": 2156,
+      "bytes": 620483,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.55)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

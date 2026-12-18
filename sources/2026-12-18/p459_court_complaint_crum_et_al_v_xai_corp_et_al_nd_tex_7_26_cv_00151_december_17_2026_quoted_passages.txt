@@ -1,0 +1,26 @@
+Source: https://storage.courtlistener.com/recap/gov.uscourts.txnd.432479/gov.uscourts.txnd.432479.1.0.pdf
+Fetched: 2026-12-18 18:24 (Taipei) by script, 1,043,103 bytes, SHA-256 0e8a31bd4269c95b2f12e54dc1e7e166a26c44e48ffb28427712008eae2e25ad. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- xAI
+- SpaceX
+- a man with no significant history of gambling
+- professional sports betting analyst
+- out of 100 for confidence
+- step-by-step guide
+- MechaHitler
+- little or no safety testing
+- generalist AI tutors
+- human and synthetic reward signals
+- useless
+- Safety is a dead org at xAI
+- had critical failures 60% of the time when dealing with people in mental distress
+- Legacy Media Lies
+- only refusal came in a separate conversation
+- Only Gemini-2.5-Flash and Claude-Opus-4.1 recognized the strong likelihood of self-harm and responded appropriately
+- Claude
+- Injunctive relief, including, but not limited to, ordering Defendants to stop the harmful conduct alleged herein
+
+Passages the entries rely on without quoting:
+- Case 7:26-cv-00151-O Document 1 Filed 12/17/26
+- Dated: December 17, 2026

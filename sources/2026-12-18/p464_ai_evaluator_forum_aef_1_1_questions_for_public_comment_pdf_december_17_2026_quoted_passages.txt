@@ -1,0 +1,5 @@
+Source: https://aievaluatorforum.org/AEF-1.1_Questions_for_Public_Comment.pdf
+Fetched: 2026-12-18 18:25 (Taipei) by script, 51,668 bytes, SHA-256 4e5ddb6ce9a92eed15fe67ab96ae091fbe3903eefdfad5b77912e04fd3da5ddf. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- Should the independent oversight body sit within the system provider’s governance, outside any system provider (e.g., at AEF or a multi-stakeholder institution), or either?

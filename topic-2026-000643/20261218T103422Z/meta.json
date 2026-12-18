@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000643",
+  "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-critical-protections-children-and-consumers",
+  "capturedAt": "2026-12-18T10:34:22Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 51029,
+    "sha256": "34b1249fad2524524e43a6beff65674c31ce50c0880045ee8de7a9c289fc7253",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.55",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "C89EF676B9329F9D1DDAB3E046AC1B41",
+      "status": 200,
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-critical-protections-children-and-consumers",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 3170,
+      "afterScrollHeight": 3170,
+      "wantedHeight": 3170
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "b283da45e7d39fe10031f7912fda50e5c37ed91c0aa4e73803404c60ea5ea310",
+    "width": 1366,
+    "height": 3170,
+    "bytes": 509993,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 3170,
+    "afterScrollHeight": 3170
+  },
+  "record": {
+    "capturedAt": "2026-12-18T10:34:22Z",
+    "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-critical-protections-children-and-consumers",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 51029,
+      "sha256": "34b1249fad2524524e43a6beff65674c31ce50c0880045ee8de7a9c289fc7253"
+    },
+    "finalUrl": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-critical-protections-children-and-consumers",
+    "httpStatus": 200,
+    "title": "Attorney General James Secures Critical Protections for Children and Consumers in Character.AI Bankruptcy",
+    "rendered": {
+      "textChars": 7648,
+      "textSha256": "7195742f05594c6956faf5e570b40a3498143d8e6c1eb2a1fdff3dc1c3f087f7",
+      "htmlSha256": "4b215d23634943dcb0349d60efeb93d570daa7336c969627806d604f87a15305"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "b283da45e7d39fe10031f7912fda50e5c37ed91c0aa4e73803404c60ea5ea310",
+      "width": 1366,
+      "height": 3170,
+      "bytes": 509993,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.55)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

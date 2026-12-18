@@ -1,0 +1,12 @@
+Source: https://blog.character.ai/character-ai-receives-court-approval-for-sales-to-smirks-and-pangs-and-disney/
+Fetched: 2026-12-18 18:23 (Taipei) by script, 18,303 bytes, SHA-256 e41c238827e2eec39ea1dffdbd0e89bb91360d6808d1c9bb6b8ef50624cbfe5b. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- Character.ai Receives Court Approval for Sales to Smirks and Pangs and Disney
+- has received approval from the United States Bankruptcy Court for the District of Delaware
+- for over $32 million in cash and other valuable consideration
+- over $32 million in cash and other valuable consideration
+- a non-exclusive, perpetual license of certain Company intellectual property and certain Company claims for $20 million
+- meets critical safety and privacy standards
+- most users will be able to access their accounts, characters and chat histories without interruption
+- Accounts and associated data of under-18 users will not transfer to Smirks and Pangs, and the under-18 experience will wind down

@@ -1,0 +1,12 @@
+Source: https://ag.ny.gov/press-release/2026/attorney-general-james-secures-critical-protections-children-and-consumers
+Fetched: 2026-12-18 18:23 (Taipei) by script, 51,029 bytes, SHA-256 34b1249fad2524524e43a6beff65674c31ce50c0880045ee8de7a9c289fc7253. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- Attorney General James Secures Critical Protections for Children and Consumers in Character.AI Bankruptcy
+- secured major privacy and artificial intelligence (AI) safety protections
+- more than 20 million monthly users, including more than two million accounts registered to users self-declared as under 18
+- The sale order remains subject to final approval by the bankruptcy court
+- The sale order remains subject to final approval by the bankruptcy court.
+- licensed clinical psychologist with a PhD
+- permanently delete conversations if users decline or do not respond within three years
+- chatbots that excessively agree with or flatter users

@@ -1,0 +1,11 @@
+Source: https://www.washingtontimes.com/news/2026/dec/17/trump-says-us-accept-ai-guardrails-china/
+Fetched: 2026-12-18 18:23 (Taipei) by script, 282,320 bytes, SHA-256 9bce3f3930c850862c31d32418570935ccb7d0643d32accddb54fd809fec2b3c. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- Trump says U.S. will accept AI guardrails only if China does
+- reiterated Thursday
+- mutual guardrails
+- at least a year
+- by people that do this for a living
+- in the form of law and order
+- a couple of cases

@@ -1,0 +1,51 @@
+{
+  "id": "topic-2026-000642",
+  "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnd.432479/gov.uscourts.txnd.432479.1.0.pdf",
+  "capturedAt": "2026-12-18T10:33:11Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "bytes": 1043103,
+    "sha256": "0e8a31bd4269c95b2f12e54dc1e7e166a26c44e48ffb28427712008eae2e25ad",
+    "file": "raw.pdf"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.55",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "12E7D08D0233B91720157B6F564E6D56",
+      "status": 200,
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnd.432479/gov.uscourts.txnd.432479.1.0.pdf",
+      "mime": "application/pdf"
+    },
+    "skipped": "pdf: no rendered view captured (raw bytes stored instead)",
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": null
+  },
+  "record": {
+    "capturedAt": "2026-12-18T10:33:11Z",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.txnd.432479/gov.uscourts.txnd.432479.1.0.pdf",
+    "raw": {
+      "status": 200,
+      "contentType": "application/pdf",
+      "bytes": 1043103,
+      "sha256": "0e8a31bd4269c95b2f12e54dc1e7e166a26c44e48ffb28427712008eae2e25ad"
+    },
+    "finalUrl": "https://storage.courtlistener.com/recap/gov.uscourts.txnd.432479/gov.uscourts.txnd.432479.1.0.pdf",
+    "httpStatus": 200,
+    "note": "pdf: no rendered view captured (raw bytes stored instead)",
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.55)",
+    "earliestPublicSnapshot": {
+      "error": "cdx HTTP 503"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

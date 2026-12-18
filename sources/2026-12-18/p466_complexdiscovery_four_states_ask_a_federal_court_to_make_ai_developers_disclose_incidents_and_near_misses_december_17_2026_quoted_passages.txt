@@ -1,0 +1,7 @@
+Source: https://complexdiscovery.com/four-states-ask-a-federal-court-to-make-ai-developers-disclose-incidents-and-near-misses/
+Fetched: 2026-12-18 18:23 (Taipei) by script, 315,763 bytes, SHA-256 80a54beec01d27adf3325a2e3af77bfb9e4dae04cee064332ccb04858bb14220. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- Four states ask a federal court to make AI developers disclose incidents and near misses
+- about 14 hours of direct testimony
+- The docket lists responses as due Dec. 30, 2026

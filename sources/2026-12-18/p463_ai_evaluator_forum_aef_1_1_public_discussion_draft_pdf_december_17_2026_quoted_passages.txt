@@ -1,0 +1,16 @@
+Source: https://aievaluatorforum.org/AEF-1.1_Public_Discussion_Draft.pdf
+Fetched: 2026-12-18 18:25 (Taipei) by script, 224,985 bytes, SHA-256 ca21076fe307e578847005fe1b3ee0e68898dfad813269c98c8331d451d44457. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- This draft is not final and should not be cited as an AEF standard
+- Draft for public discussion. December 2026. Not for citation.
+- The evaluator retained editorial control over how it presented the results of its evaluation
+- The system provider did not have authority to redact results in a way that concealed concerning findings
+- must only be used as is necessary to protect privacy or trade secrets, restrict information hazards, or ensure factual accuracy about the terms of the agreement or the provider’s actions
+- should remove the sensitive detail rather than the finding it supports
+- conceals generally poor performance, unmitigated system issues, or other concerning findings
+- based on disagreements over how to interpret them
+- Any evaluation agreement was overseen by an independent oversight body with full visibility into disputes and results
+- A majority of its members
+- prioritize the integrity of the evaluation and public safety over the provider’s commercial interests
+- Anthropic

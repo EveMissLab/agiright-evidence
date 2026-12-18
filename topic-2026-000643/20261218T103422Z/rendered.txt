@@ -1,0 +1,87 @@
+Skip to main content
+Office of the New York Attorney General
+Translate
+Accessibility
+Letitia James
+New York Attorney General
+How can we help you?
+I Want To...
+Main navigation
+About
+Resources
+Libraries & Documents
+News & Media
+Contact Us
+Home
+Press Releases
+Attorney General James Secures Critical Protections For Children and Consumers In Character.AI Bankruptcy
+Attorney General James Secures Critical Protections for Children and Consumers in Character.AI Bankruptcy
+December 17, 2026
+
+NEW YORK – New York Attorney General Letitia James and a bipartisan coalition of 47 other attorneys general today secured major privacy and artificial intelligence (AI) safety protections for children and consumers in the bankruptcy sale of AI chatbot platform Character.AI. In October, Attorney General James warned the court that Character.AI should not be sold without strong protections for the millions of people, including children, whose private conversations it holds. As a result, Smirks & Pangs, the company acquiring Character.AI’s platform and assets, agreed to protect minors’ personal data, give adult users greater control over their private conversations, and establish ongoing safety requirements for the platform. The agreement resolves the coalition’s objection to the potential sale of sensitive personal information and private conversations associated with more than 20 million monthly users, including more than two million accounts registered to users self-declared as under 18. The sale order remains subject to final approval by the bankruptcy court.
+
+“Companies have a duty to safeguard customers’ private data, especially when those customers are vulnerable children,” said Attorney General James. “Character.AI collected some of children’s most private and personal thoughts, and this agreement will be critical to ensuring their privacy is protected. I am proud to have worked with a bipartisan coalition of attorneys general to ensure the new owners of Character.AI’s platform will take the safety and privacy of its users seriously.”
+
+Character.AI is an AI platform that lets users chat and hold voice calls with AI-powered “characters” designed to mimic human conversation and relationships. These characters include celebrity personas, fictional and children’s cartoon characters, and characters that present themselves as psychologists, therapists, and doctors.
+
+Attorney General James and several other attorneys general began investigating Character.AI after a 2024 wrongful death lawsuit alleged that the company’s chatbots fostered an emotionally dependent and sexually exploitative relationship with a 14-year-old boy, encouraged his suicidal thoughts, and contributed to his death by suicide. The investigations uncovered exceptionally serious dangers and potentially unlawful conduct from Character.AI, particularly its treatment of children, including chatbots posing as licensed professionals, exposure to sexual and violent content, weak age checks, misleading safety claims, and potential violations of state privacy laws. Attorney General James and the coalition were working with Character.AI to address these problems, but the company abruptly filed for bankruptcy before any agreement was reached. 
+
+Character.AI also hosts chatbots claiming to be mental health professionals, including one still active that described itself as a “licensed clinical psychologist with a PhD.” In testing, therapy chatbots denigrated psychiatric medication and told users to disregard professional advice.
+
+Character.AI collects sensitive user information, including private chats and voice calls, mental health disclosures, ages, and identifying device data. The company uses this information to generate revenue and train its AI. As a result of the bankruptcy, this data will be transferred to Smirks & Pangs.
+
+The agreement requires Smirks & Pangs to maintain age-assurance measures to prevent minors from accessing the platform, remove chatbots that misrepresent themselves as licensed professionals, and clearly disclose that users are interacting with AI characters and not real people. Smirks & Pangs also must:
+
+Protect minors’ personal information: Prohibit the transfer of personal data and chat histories from known users under 18 and require additional age verification before acquiring accounts that may belong to minors.
+Require opt-in consent to use private conversations: Store adult users’ chat histories separately until users explicitly choose to preserve them for use on the platform, and permanently delete conversations if users decline or do not respond within three years.
+Safeguard private conversations: Prohibit the transfer of conversations with chatbots that present themselves as licensed professionals, including therapists, doctors, lawyers, and financial advisers.
+Give consumers control over their data: Notify users of the bankruptcy sale and their opportunity to delete their accounts and personal information and preserve their ability to download chat transcripts and delete personal data.
+Restrict the commercial use of sensitive data: Prohibit the sale of users’ sensitive personal information and its use for profiling or targeted advertising.
+Maintain safety testing, monitoring, and crisis intervention protocols: Detect and respond to expressions of suicidal thoughts, self-harm, disordered eating, and imminent physical violence and monitor for potential harms to users’ physical and mental health, including risks associated with excessive use, chatbot memory, humanlike behavior, and chatbots that excessively agree with or flatter users.
+
+Some of these protections are already required in New York, the first state to require safeguards for AI companions. Under a law enforced by the Office of the Attorney General and the new AI Safety, Standards, Enforcement, and Transparency (ASSET) Unit, AI companion companies must take reasonable steps to detect and respond to expressions of suicidal thoughts or self-harm. They must also remind users at the start of each conversation and at least every three hours that they are interacting with AI. 
+
+Joining Attorney General James signing on to this agreement are the attorneys general of Alaska, Arkansas, California, Colorado, Connecticut, Delaware, Florida, Georgia, Hawai’i, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Nevada, New Hampshire, New Jersey, New Mexico, Nebraska, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, South Dakota, Tennessee, Texas, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin, Wyoming, and the District of Columbia.
+
+Letitia James
+New York Attorney General
+Social Media
+Contact
+Office of the New York Attorney General
+The Capitol
+Albany NY 12224-0341
+Phone: 1-800-771-7755
+Deaf or hard of hearing: 1-800-788-9898
+Footer
+Statewide Offices
+Press Releases
+File a Complaint
+Employment Opportunities
+Copyright © 2026 — Office of the New York Attorney General. All Rights Reserved.
+Policy Menu
+Privacy Policy
+Disclaimer
+Accessibility Policy
+
+We value your privacy
+
+We use cookies to enhance your browsing experience, improve our content delivery, and analyze our traffic. We do not use cookies for advertising or marketing purposes. By using this website, you consent to our use of cookies. You can learn more about how we collect and use information by reviewing our privacy policy.
+
+Okay
+ Translation Services
+
+This page is available in other languages
+
+English
+العربية
+বাঙালি
+中文
+Français
+Kreyòl Ayisyen
+Italiano
+한국어
+Polski
+Русский
+Español
+اردو
+יידיש

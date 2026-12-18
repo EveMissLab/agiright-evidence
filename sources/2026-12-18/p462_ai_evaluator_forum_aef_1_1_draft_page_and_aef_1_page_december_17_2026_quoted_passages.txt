@@ -1,0 +1,10 @@
+Source: https://aievaluatorforum.org/aef-one/1-1 and https://aievaluatorforum.org/aef-one
+Fetched: 2026-12-18 18:25 (Taipei) by script, 116,902 bytes, SHA-256 07acaa6de3a71c11cac38971e7437a95c27ffe54ce7fc27fb6d21a358006b86a; 2026-12-18 18:23 (Taipei) by script, 92,754 bytes, SHA-256 6f58d85c36583e55b5e05e6e2f7a4395d0f1235714e2882399e43afa1b7920a9. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- AEF-1.1 Draft for Public Discussion
+- Individual submissions will not be published.
+- the conditions of the evaluation and the evaluator's own view of the risk its findings imply
+- the access, time, redactions, pressures, and disputes that shaped the evaluation
+- was released in December 2025 and has been widely adopted
+- expands upon

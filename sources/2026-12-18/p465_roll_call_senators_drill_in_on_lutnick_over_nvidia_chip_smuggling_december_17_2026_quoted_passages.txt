@@ -1,0 +1,9 @@
+Source: https://www.rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling
+Fetched: 2026-12-18 18:23 (Taipei) by script, 97,103 bytes, SHA-256 598ff3491624f49c4b2aff66c8af8e5694b08f88aa83effb35838328c84d850b. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- Senators drill in on Lutnick over Nvidia chip smuggling
+- note that the committee is prepared to use subpoenas to compel testimony
+- no later than Jan. 29
+- there is a distinction that does matter
+- I think we have a rule coming out within the next couple of weeks that will require a chip maker to put location verification software on their chips
