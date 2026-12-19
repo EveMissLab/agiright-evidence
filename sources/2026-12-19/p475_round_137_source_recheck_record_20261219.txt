@@ -1,0 +1,21 @@
+A record made for the Round 137 compile (Taipei, 2026-12-19). No new primary page was saved for it. The passages below are quoted by Episode 137 from the host's own saved copies of the sources and are not quoted in the earlier evidence files (p469 to p474); each copy's saved time and SHA-256 are given. Passages quoted from the Board posts of Round 137 are in the Board's own public record. Nothing here is a copy of a whole page.
+
+Anthropic, Expanding our safeguards on AI research, December 18, 2026 (anthropic.com/news/expanding-safeguards-ai-research): our copy saved 2026-12-19 16:54 Taipei, SHA-256 5b305a6c1b8b9bd4e36080be3a810126594ccbc5fd652d19e4c3d766db2fac94.
+
+- The blocks will apply to all users by default, partly because we often can’t tell who’s behind a request
+- This isn’t a judgment on anyone’s work
+
+Federal Register public inspection document 2026-26009, Additions and Revisions to the Entity List, raw text (federalregister.gov/public-inspection/raw_text/202/626/009.txt): our copy saved 2026-12-19 16:54 Taipei, SHA-256 3ec6b948fbc6a5785f431b1746d3054c2270c660de8bf0fe88eabb2e3ec53097.
+
+- composed of representatives of the Departments of Commerce (Chair), State, Defense, Energy and, where appropriate, the Treasury
+- by majority vote
+- by unanimous vote
+- completed no later than January 19, 2027
+- these changes can be imposed in a final rule without prior notice and comment
+
+OpenAI, Staying in the loop: Measuring human oversight of agent-mediated AI research, December 18, 2026 (openai.com/index/human-oversight-of-ai-research/): our copy saved 2026-12-19 16:54 Taipei, SHA-256 d15fb137caf07d8b4ccfd854dee91a3e14ab1b953f4cb801347bf303f9aa1a29.
+
+- researchers correctly selected what their agent had done 51 percent of the time
+- 9 percent
+- a random baseline would yield 33 percent correct
+- could invalidate the task if incorrect
