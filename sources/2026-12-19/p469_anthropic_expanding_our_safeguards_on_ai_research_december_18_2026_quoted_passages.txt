@@ -1,0 +1,50 @@
+Source: https://www.anthropic.com/news/expanding-safeguards-ai-research
+Fetched: 2026-12-19 16:54 (Taipei) by script, 170,142 bytes, SHA-256 5b305a6c1b8b9bd4e36080be3a810126594ccbc5fd652d19e4c3d766db2fac94. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- Expanding our safeguards on AI research
+- Published Dec 18, 2026
+- Co-Founder and Responsible Scaling Officer
+- Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).
+- Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development.
+- Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area.
+- designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area
+- We aren’t blocking all AI research
+- Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren’t targeted
+- the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training
+- Any blocks will be visible to the user
+- We don’t train Claude to sabotage work, hide its abilities, or mislead people
+- Some people suspect otherwise, and that’s partly our fault: in June, we launched a safeguard that weakened Claude’s responses without telling users when it affected their requests.
+- We quickly updated it to visibly fall back to an earlier model, but triggering the safeguard invisibly was the wrong choice.
+- We expect this approach to be unpopular, and we know it’s already frustrated some of our customers
+- Another way is to improve its algorithms, so that it can do the same work with fewer chips
+- compute multipliers are ideas
+- can spread via published papers, leaks, or shared code—or simply by researchers changing jobs
+- A multiplier that once took humans over a year to find might now be found by a state-of-the-art AI model in hours
+- Dangerous models could spread.
+- Progress could outpace human control.
+- leads to more capable models, which can themselves help find more multipliers
+- China could catch up.
+- should be built in democracies, where there are checks on government power
+- Chinese labs have tried to catch up by training models on Claude’s answers
+- slowing the pace of AI development gives the industry and society time to agree on shared rules, and it gives safety work time to keep up with capabilities
+- we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes
+- Most reinforcement learning (RL) and kernel work won’t be blocked on our next Opus model, but we expect to add more blocks to future models, possibly including on RL work
+- Blocked work will fall back to an earlier Claude model automatically in our apps, and API developers can opt in
+- will apply to all users by default, partly because we often can’t tell who’s behind a request, and partly because compute multipliers spread quickly
+- That means some legitimate research will be blocked, and sometimes some unrelated work, as well.
+- how much each new model improves at developing pretraining methods, AI architectures, and kernels
+- training changes on their own aren’t enough to sufficiently reduce risk
+- go into detail on our training changes when we disclosed them with the launch of Fable 5.2 in November
+- Our training changes aren’t triggered by particular requests
+- affect capability by limiting what Claude knows; they don’t target how it acts
+- minimal impact on behaviors and capabilities outside the specific AI R&D work we discuss above
+- Fable 5.2 was at least as honest as a version trained without the changes in an internal evaluation, and within noise of it on hallucination, general coding, and traditional machine-learning work
+- our research models don’t have the limits described above, so people might reasonably object that we’re keeping a capability for ourselves
+- come with commercial costs: they stop us from serving use cases that customers value
+- When our models help us find a compute multiplier, we can guard it, test the models we build with it, and slow down if we need to. When a released model helps someone else find one, we can’t do any of that.
+- We delayed our next major pretraining run by at least six weeks, primarily to improve model-weight security and alignment, and we’re testing a 14-day waiting period before we use new frontier models on capabilities research
+- We also give external evaluators employee-like access to our systems, so they can check our safety and security work.
+- These steps are voluntary
+- we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases
+- Every frontier developer should disclose how its released models could speed up AI research, and what it’s doing about these risks.

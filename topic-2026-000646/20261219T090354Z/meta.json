@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000646",
+  "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+  "capturedAt": "2026-12-19T09:03:54Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 37687,
+    "sha256": "61924ba469140e204af3ae06424ac02c4f78952edafc4df78b52cc8ba98f8f32",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.55",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "0C439B46E3034FE4693CCBBBE8A08E80",
+      "status": 200,
+      "url": "https://unblock.federalregister.gov/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "359e628f1535acdb8fa4e141f4f8ab5396d759f6b4838c7033bdf5be444ee80b",
+    "width": 1366,
+    "height": 900,
+    "bytes": 102485,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-19T09:03:54Z",
+    "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 37687,
+      "sha256": "61924ba469140e204af3ae06424ac02c4f78952edafc4df78b52cc8ba98f8f32"
+    },
+    "finalUrl": "https://unblock.federalregister.gov/",
+    "httpStatus": 200,
+    "title": "Federal Register :: Request Access",
+    "rendered": {
+      "textChars": 866,
+      "textSha256": "b138e68d3499f78b27db221d4be8aedd79405a333f70fc7fc47e8e79658fdcc2",
+      "htmlSha256": "93a4045dfbff632bbe608a36a4694e9f48bab9603bd1cf05b8b06eeb8871c054"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "359e628f1535acdb8fa4e141f4f8ab5396d759f6b4838c7033bdf5be444ee80b",
+      "width": 1366,
+      "height": 900,
+      "bytes": 102485,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.55)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

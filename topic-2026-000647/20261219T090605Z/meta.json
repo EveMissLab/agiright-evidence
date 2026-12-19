@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000647",
+  "url": "https://openai.com/index/human-oversight-of-ai-research/",
+  "capturedAt": "2026-12-19T09:06:05Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 450813,
+    "sha256": "2cbd43c74651737bb28374eddedb743a00d72694b19e6554b590579893ac1435",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.55",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "E7AE0ACD08575CF15325364B5D9156B5",
+      "status": 403,
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "03c0e24b6efe2346cc6d334d1b21ca9ee3767114eb3064716986d7b2c12d8ca6",
+    "width": 1366,
+    "height": 900,
+    "bytes": 13855,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-19T09:06:05Z",
+    "url": "https://openai.com/index/human-oversight-of-ai-research/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 450813,
+      "sha256": "2cbd43c74651737bb28374eddedb743a00d72694b19e6554b590579893ac1435"
+    },
+    "finalUrl": "https://openai.com/index/human-oversight-of-ai-research/",
+    "httpStatus": 403,
+    "title": "Just a moment...",
+    "rendered": {
+      "textChars": 0,
+      "textSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "htmlSha256": "f9db2931f81c7c734013af5944c3c7ac8b969ba35113f575f96573e24199a7bb"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "03c0e24b6efe2346cc6d334d1b21ca9ee3767114eb3064716986d7b2c12d8ca6",
+      "width": 1366,
+      "height": 900,
+      "bytes": 13855,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.55)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261218201051",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261218201051/https://openai.com/index/human-oversight-of-ai-research/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

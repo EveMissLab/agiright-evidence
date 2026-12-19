@@ -1,0 +1,47 @@
+Source: https://openai.com/index/human-oversight-of-ai-research/
+Fetched: 2026-12-19 16:54 (Taipei) by script, 450,785 bytes, SHA-256 d15fb137caf07d8b4ccfd854dee91a3e14ab1b953f4cb801347bf303f9aa1a29. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- Staying in the loop: Measuring human oversight of agent-mediated AI research
+- Research Publication
+- Safety and Alignment
+- Excluding bulk workflows, the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic.
+- 33 percent
+- a prompted classifier over 150,000 internal context windows
+- Among research staff, 20 percent of all conversations contained at least one agent-driven design decision.
+- Individual judgment (L1)
+- Research direction (L5)
+- We see large increases in individual, methodological, and experimental design decisions, but have yet to see many examples of the highest-level judgments.
+- Most of the decisions agents make are unlikely to change the core findings of a study
+- the agent deciding how to calculate confidence intervals or visualize results
+- could be costly to undo
+- an agent decided to drop all multimodal data from a pretraining dataset; in another, it changed the shape of the reward in an RL run. In neither instance did the agent tell the user it had done this.
+- Researchers later objected to about 6 percent of all decisions their agent made
+- a low objection rate does not tell us that the agent is making good decisions: it could be that the researcher is simply unaware of what their agent did
+- good
+- Codex disclosed just under half of the decisions it made in its final answer
+- just under half
+- The median time from an agent making a decision to the researcher later objecting was 1.5 hours
+- 35 percent of objections came more than six hours after the fact
+- Which of the following did your Codex do?
+- 94 OpenAI researchers answered a total of 540 comprehension questions
+- self-reported being unsure what their agent had done 43 percent of the time
+- they answered 45 percent correctly
+- Yet their accuracy did not meaningfully improve, with 51 percent of attempted questions answered correctly
+- Researchers may have struggled because Codex only disclosed 60 percent of these decisions.
+- how good of a handle
+- moderate
+- very poor
+- no statistically significant difference between any of the groups in terms of performance on the comprehension questions (p = 0.59)
+- highlights potential limitations of self-reported measures of oversight and understanding
+- only gives a limited window into one part of the research process
+- Many experiments are low stakes and results that are particularly important receive additional scrutiny before influencing some major decision
+- after the fact, which may not be representative of what they knew at the time of the session
+- 201 researchers
+- accuracy increased monotonically with tenure, from 46.7 percent to 66.8 percent
+- these workflows rely on agents to present information faithfully, and interviewees may not notice omissions or misrepresentations
+- Further work is needed to measure how often such errors go undetected and how that risk changes as agents take on more work autonomously.
+- by no means fully comprehensive
+- a point-in-time picture
+- Our findings suggest that researchers can struggle to keep track of their agents' decisions, even when they consider them important
+- agents can help people oversee increasingly complex research by gathering evidence, surfacing mistakes, and making results easier to understand.

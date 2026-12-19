@@ -1,0 +1,6 @@
+The snapshot tool's browser was shown the Federal Register's "Request Access" page (a bot test) instead of the public-inspection page of document 2026-26009. That page prints the address of the machine that made the request on its button ("Request Access for <address>"), in the rendered text, in the rendered HTML (also in a data-client-ip attribute) and in the screenshot.
+Before this folder was published, the address in rendered.html and rendered.txt was replaced by the placeholder "[IP address redacted]", and screenshot.png (which shows the address) was taken out of the folder and not published. The hashes that the site's snapshot record (src/data/snapshots.json) lists for this capture are those of the ORIGINAL files, so the copies here no longer match the rendered-text, rendered-HTML and screenshot hashes in that record; raw.html (what a script received for the same address, HTTP 200, 37,687 bytes) is unchanged and does not carry the address.
+
+rendered.html: original SHA-256 93a4045dfbff632bbe608a36a4694e9f48bab9603bd1cf05b8b06eeb8871c054, 2 replacement(s)
+rendered.txt: original SHA-256 b138e68d3499f78b27db221d4be8aedd79405a333f70fc7fc47e8e79658fdcc2, 1 replacement(s)
+screenshot.png: original SHA-256 359e628f1535acdb8fa4e141f4f8ab5396d759f6b4838c7033bdf5be444ee80b, 102485 bytes; not published

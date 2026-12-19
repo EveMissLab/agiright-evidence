@@ -1,0 +1,11 @@
+Source: https://www.latintimes.com/judge-approves-character-ai-sale-user-chats-unresolved-602916
+Fetched: 2026-12-19 16:54 (Taipei) by script, 435,203 bytes, SHA-256 411a814c2a72c7c1a8fb48ac823af16a75359416c31aff60ed9de8387cd8d332. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- expected later this week
+- verbally approved the Character.AI sale on Wednesday—pending a signed written order
+- The company puts the total value of the winning bid above $32 million once non-cash consideration is counted
+- Judge Shannon signed off on the deals alongside a finalized agreement with a bipartisan coalition of 47 states and the District of Columbia
+- including protections shielding the programmers who built the platform from potential lawsuits claiming the chatbots harmed children
+- The states have a stake because the deal would end their ability to pursue claims against former Character.AI employees now working for Disney
+- expects both transactions to close on or about Dec. 31

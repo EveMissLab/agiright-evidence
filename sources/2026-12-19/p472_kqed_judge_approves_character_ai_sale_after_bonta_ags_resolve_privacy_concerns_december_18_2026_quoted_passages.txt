@@ -1,0 +1,9 @@
+Source: https://www.kqed.org/news/12114814/judge-approves-character-ai-sale-after-bonta-ags-resolve-privacy-concerns
+Fetched: 2026-12-19 16:56 (Taipei) by script, 227,362 bytes, SHA-256 2aa558b9200c515ca512239358521992ed770266a4e469d38e73ae7abce54506. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- Judge Approves Character.AI Sale After Bonta, AGs Resolve Privacy Concerns
+- A federal judge approved the sales of Character.AI’s platform, data and intellectual property on Thursday following a week of hearings in a Delaware bankruptcy court
+- The judge authorized the sale of the platform at a hearing on Wednesday
+- also cleared Disney’s bid to purchase the company’s intellectual property on Thursday, despite concerns from the Committee of Unsecured Creditors
+- claimed that legal releases provided to former Character.AI employees could protect them from future lawsuits

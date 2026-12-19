@@ -1,0 +1,14 @@
+Source: https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/
+Fetched: 2026-12-19 16:54 (Taipei) by script, 647,546 bytes, SHA-256 a56f4c2a46e8c3a4ebd1dc32ddf4421d0eeae2119901a510ad326aa169a6a650. Text extracted by script (pdftotext for PDF files).
+Only the passages that the entries quote.
+
+- Nvidia board offers Congress new details on why Jensen Huang was rehired, talks with Trump administration
+- obtained by CBS News
+- was the right person to lead NVIDIA and that his reinstatement was in the best interests of the Company and its stockholders
+- role in national and economic security
+- occurred at their request
+- The Board had no discussions in that period with either official about reinstating Jensen
+- reinstating Mr. Huang did not pose a national security risk
+- convinced
+- does not fully answer my questions about the Board's decision to reinstate Mr. Huang
+- does not name the President
