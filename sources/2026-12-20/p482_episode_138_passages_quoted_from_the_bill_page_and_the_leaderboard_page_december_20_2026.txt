@@ -1,0 +1,7 @@
+Source: New York State Senate bill page 2025-S8623B (text of print B, matter in brackets is old law to be omitted) and the PSI Bench leaderboard page of Scale Labs; passages quoted in Episode 138 that are not in p476 to p481.
+Addresses: https://www.nysenate.gov/legislation/bills/2025/S8623/amendment/B ; https://labs.scale.com/leaderboard/psi-bench
+Fetched: nysenate_s8623b.html: 2026-12-20 21:32 (Taipei) by script, 175,749 bytes, SHA-256 a24873d23dd469758c8dd6a5c7759ca14cc108c5bc3648988fddea8cf4f32d7d; scale_psi_leaderboard.html: 2026-12-20 21:43 (Taipei) by script, 105,536 bytes, SHA-256 0f2086a2eb048aba8889d08ee0a2c37a4a50eda627eafcb388e5aefe186eec1e. Text extracted by script.
+Only the passages that Episode 138 quotes.
+
+- THIS PRICE WAS SET BY AN ALGORITHM USING YOUR PERSONAL DATA
+- False completion claims
