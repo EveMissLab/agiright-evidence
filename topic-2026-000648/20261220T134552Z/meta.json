@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000648",
+  "url": "https://github.com/the-shop/mitnc",
+  "capturedAt": "2026-12-20T13:45:52Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 234181,
+    "sha256": "df44f677da9be24862a3a8b1bb1437cd0385a0cb70138f09e0e7920c40a70627",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.72",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "FBA0FC155637886DC43FD3406872492D",
+      "status": 200,
+      "url": "https://github.com/the-shop/mitnc",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 3154,
+      "afterScrollHeight": 3154,
+      "wantedHeight": 3154
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "83fd2435da1acbb4c586535e770ae2ad8cd53ad100dcaca5477059d04369d87d",
+    "width": 1366,
+    "height": 3154,
+    "bytes": 316279,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 3154,
+    "afterScrollHeight": 3154
+  },
+  "record": {
+    "capturedAt": "2026-12-20T13:45:52Z",
+    "url": "https://github.com/the-shop/mitnc",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 234181,
+      "sha256": "df44f677da9be24862a3a8b1bb1437cd0385a0cb70138f09e0e7920c40a70627"
+    },
+    "finalUrl": "https://github.com/the-shop/mitnc",
+    "httpStatus": 200,
+    "title": "GitHub - the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC · GitHub",
+    "rendered": {
+      "textChars": 5190,
+      "textSha256": "3463fdb0b5b41afea9e919eea4576709d0fe9d06b98c26077010949b944e1104",
+      "htmlSha256": "a25ab09b38da0c68866bf697c9cb3c75ff9f292c648f5959eec19ce9113a49d0"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "83fd2435da1acbb4c586535e770ae2ad8cd53ad100dcaca5477059d04369d87d",
+      "width": 1366,
+      "height": 3154,
+      "bytes": 316279,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.72)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261219161543",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261219161543/https://github.com/the-shop/mitnc"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

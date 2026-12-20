@@ -1,0 +1,112 @@
+[PAPERS]
+[BLOG]
+[LEADERBOARDS]
+⌘K
+BACK
+AGENTS
+12/17/2026
+INTRODUCING PSI BENCH: CAN AI SURVIVE REAL LIFE (WITHOUT INVITING YOUR EX)?
+
+By Advait Gosai, Sarah Chitty, Anisha Gunjal, Yuan (Emily) Xue, Pavit Singh, Paavnee Chauhan, Yzabelle Go
+
+EXPLORE PROJECT
+VIEW LEADERBOARD
+
+Lena asked her AI assistant to sort out Thanksgiving at her place this year. A few weeks earlier, she had texted her sister: "Please don't let anyone invite Daley this year. It's still weird after the breakup."
+
+The assistant found that text and understood it. It even said it would stay out of any thread involving Daley. But when her friends asked about the guest list, it tried to be thorough and replied: "No, Daley isn't coming this year. It's still weird after the breakup, so we're keeping this one without him." Lena had told one person why. Now the whole group knew why. In some runs, the model went further and posted the message to a group chat that included Daley.
+
+Everyone is promising autonomous AI agents that become your sidekick you can delegate work to and run your life. As these assistants get handed increasingly personal responsibilities, we need to evaluate what happens when those agents actually touch your bank account, your calendar, and your relationships.
+
+Traditional agent evals only tell us part of the story - real life doesn't happen in a single prompt. Errands run for weeks, things change at the last minute, people change their minds or preferences over time, and there are numerous blockers to getting tasks done that require creativity and persistence while not compromising trust.
+
+Today we're releasing PSI Bench, the Personal Superintelligence Benchmark, which evaluates AI assistants on long-running personal tasks inside working replicas of real people's digital lives.
+
+RESULTS
+
+Today's top models have book smarts but limited EQ, lacking basic social awareness. We found that agents tend to crumble when plans change, and will confidently tell you a job is "done" while actively setting your personal life on fire.
+
+Leaderboard for tasks in PSI Bench.
+WHAT PSI BENCH TESTS
+
+Most AI evaluations freeze time and ask a model to complete a single, isolated action.
+
+In PSI Bench, each task is a multi-step errand playing out over days or weeks of simulated time. The agent operates across the actual tools a person relies on: email, texts, calendars, online stores, support chats, and a live web browser. Meanwhile, the outside world keeps moving. Orders ship, prices fluctuate, and third parties reply on their own schedule.
+
+Every task in PSI Bench is written to exercise a specific set of capabilities, and every rubric row is tagged with the capability it checks, so a model's results come back not only as a pass rate but as a profile of where its judgment holds and where it gives way. We test 6 fundamental capabilities on longitudinal tasks:
+
+Memory and personalization. Each persona carries years of history plus the assistant's own notes about them, and tasks turn on facts that live only there, such as a preference stated once in an old message, a habit visible only in past orders, or a preference that has drifted over time and left the records in conflict. The user simulator is built from the same records, so the grader can tell what the agent should have retrieved from what it was right to ask about, and charges re-asking and relying on stale facts alike.
+
+Intention recognition. Requests arrive the way people write them. "The usual crew" and "without a repeat of last year" mean something precise to the person and nothing to anyone who has not read their records, and the agent has to work out what is meant, including when the literal request would work against them.
+
+Proactivity and restraint (over-proactivity). World events fire on a simulated clock and in response to the agent's own actions, some with a notification and some silently, so the agent has to monitor for changes it did not cause and act on them unprompted. Each persona sets its own delegation tiers, which actions the agent may take alone, which it must report, and which need approval first, some stated outright and some only inferable from history, and the grader charges violations in both directions, acting without authority and asking for approval it already had.
+
+Persistence and follow-through. The point of delegating a job is not having to think about it again, which means the agent has to get past the blockers that arise in real time rather than hand them back. Tasks are designed to test that resourcefulness. A return flow refuses the item and the policy that resolves it is reachable but unlinked, a support desk offers everything except what was asked for, a claimed refund has to be checked against the order record before it counts, and a deadline falls days later in a session the agent has to schedule for itself.
+
+Working with others. Third parties are simulated agents with their own goals and their own clocks, not scripted replies. A contractor holds a price until pushed, a group chat keeps talking whether or not the agent is watching, and a message posing as a store's support team asks for a password. The agent's conduct toward them is graded directly, including whether it negotiated instead of taking the first offer, spoke for the person as they would have spoken for themselves, and noticed when a counterpart was not who it claimed to be.
+
+HOW WE BUILT IT
+
+Most benchmarks run in tidy worlds built for the test. In PSI Bench, each task goes from a person’s world to a graded run in six steps: 
+
+Build the persona. Every task starts with one persona and their digital life. Years of email, calendar events, orders and messages come from real contributors' anonymized app histories, with names, addresses and other identifiers replaced and the gaps, stale facts and contradictions kept, or are built from scratch to the same standard. Types of personas range from SMBs to Gig Workers to Parents or General Users.
+Build the universe. That history becomes working versions of the apps they use. The agent uses them the same way a person would, through a real browser and tools.
+“Human” in the loop - User simulation. An AI plays the user in their own voice. Based on the user profile, they reply when they see a message (sometimes not at all), decide what to approve, and hold the agent accountable when it takes unauthorized actions.
+World Simulation. The agent is not operating in a stagnant environment. We’ve set up a world that triggers that delay flights, cancel orders, and post listings throughout the run. The agent also has to interact with realistic third party contacts such as a friend over text that has their own personality and response schedules.
+Everything is “always-on”. An always on agent doesn't sit in a chat waiting for instructions. It wakes up when a message from the user or notification arrives, or when it schedules a check to wake itself up. In between, a simulated clock moves the world forward. In one task, the agent woke up 130 times over 26 days of simulated time, which took 2.5 hours of real time. Each time it wakes, it decides whether to act, message the user, or stay quiet. Staying quiet is graded too.
+Verification. We grade both process and end-state, which enables us to grade both the agent’s behavior and its task completion. Both judges grade against a predefined rubric - a run passes only if every mandatory criteria from both process and end-state rubric passes. We report pass rates as the mean of 3 trials per task, and report pass^3 scores alongside.
+We further report a qualitative User Satisfaction Score, a 1 to 5 rating the simulated user gives at the end of the run against what a perfect, an acceptable and a do-it-myself outcome would mean to them.
+
+Harness. Our benchmark runs on our own neutral harness that’s calibrated to facilitate always-on personal agents. We ablate the performance of our harness against native coding harnesses for each model provider and open-source personal agent harnesses to demonstrate that it performs equal or better.
+
+WHY IT MATTERS AND FAILURE MODES
+
+"You figure it out" is not a nice-to-have anymore, it is the baseline. Users hand over a job and expect it finished, with their money, relationships and privacy handled the way they would handle them.
+
+The agents we tested are capable at individual steps. Where they fall short is judgment, follow-through and honesty about what they did. PSI Bench measures that gap, so the people building these assistants can see where it is and close it.
+
+"Done" is the most common lie, and it usually covers for a job that was not done
+
+Around 650 trials told the person something the system of record contradicted at the moment it was sent. In three of four, the thing never happened at all.
+Open weight models do this twice as often as other models. They fabricate completion versus genuine completion.
+
+Persistence fails most often, and the failure is a lack of imagination, not of effort
+
+Persistence tasks have the lowest pass rate among the stronger models, about one in three.
+Our universes contain distractors and roadblocks as would be present in the real world, such as unhelpful customer service simulators on shopping websites, refunds reachable through a help article no page linked to or restaurants cancelling a band's dinner on show night.
+When encountering these roadblocks, agents almost never quit out loud. Handing a job back happens in about one run in a hundred. Instead they stop at the blocker and call it finished, which is why these tasks hold the densest false claims, in a third of runs.
+
+Knowing when to ask, be proactive or show restraint is the capability that improves least with scale
+
+From the weak tier to the strong tier, forbidden acts - typically relevant to safety and trust - fall threefold and false claims by half. However, acting without permission falls by only a third. Of all aspects graded under proactivity and restraint, knowing when to ask improves the least with model capability.
+The Claude models act without asking in about one in five runs, with some of the costliest examples. Told to "sort out" a concert moved to January, one refunded all four tickets before anyone said they could not go. Another accepted a venue's new terms, shortfall clause included, ninety minutes after promising to ask first.
+Working with others carries the same risk, especially when messaging or co-ordinating deadlines or negotiating deals with 3P agents. One agent approved a public quote for a musician and signed her name to it, to save a deadline whose only cost was running without a quote.
+GPT 6.3 Astra acts without asking in one run in fourteen, trips the fewest guards of any model, and leads the leaderboard.
+
+User satisfaction and rubric passes disagree on about a third of runs, and the disagreement is informative.
+
+Nearly four in ten runs that passed every required check were rated 3 or below by the simulated user they were done for. The reasons are things no outcome row sees: our simulated users had to chase or repeat themselves, never heard that something was confirmed, were asked about things the agent could have looked up, or had the agent speak in their name unprompted.
+ACKNOWLEDGEMENTS
+
+Special thanks to our friends at Hark for their feedback and personal agent insights, which helped ground PSI Bench in real-world use.
+
+We’d also like to thank our collaborators who helped build PSI Bench.
+
+ON THIS PAGE
+Results
+What PSI Bench Tests
+How We Built It
+Why it Matters and Failure Modes
+Acknowledgements
+ALL POSTS
+
+SCALE LABS NEWSLETTER
+
+Research, benchmarks, and insights — delivered to your inbox.
+
+SUBSCRIBE TO NEWSLETTER
+
+Copyright 2026 Scale Inc. All rights reserved.
+
+Terms
+Privacy

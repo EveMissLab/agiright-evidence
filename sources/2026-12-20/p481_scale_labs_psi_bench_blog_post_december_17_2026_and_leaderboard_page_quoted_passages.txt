@@ -1,0 +1,30 @@
+Source: Scale Labs, "Introducing PSI Bench: Can AI Survive Real Life (Without Inviting Your Ex)?" (December 17, 2026) and the PSI Bench leaderboard page
+Addresses: https://labs.scale.com/blog/psi-bench ; https://labs.scale.com/leaderboard/psi-bench
+Fetched: scale_psi_bench.html: 2026-12-20 21:32 (Taipei) by script, 86,012 bytes, SHA-256 a0269ac4474abef8a8a1a882f324c8f414f095f93231d3633e5db58f17cf1707; scale_psi_leaderboard.html: 2026-12-20 21:43 (Taipei) by script, 105,536 bytes, SHA-256 0f2086a2eb048aba8889d08ee0a2c37a4a50eda627eafcb388e5aefe186eec1e. Text extracted by script.
+Only the passages that the entries quote.
+
+- Introducing PSI Bench: Can AI Survive Real Life (Without Inviting Your Ex)?
+- PSI Bench
+- Today we're releasing PSI Bench, the Personal Superintelligence Benchmark, which evaluates AI assistants on long-running personal tasks inside working replicas of real people's digital lives.
+- Years of email, calendar events, orders and messages come from real contributors' anonymized app histories, with names, addresses and other identifiers replaced and the gaps, stale facts and contradictions kept, or are built from scratch to the same standard
+- An AI plays the user in their own voice
+- the agent woke up 130 times over 26 days of simulated time, which took 2.5 hours of real time.
+- We grade both process and end-state
+- a run passes only if every mandatory criteria from both process and end-state rubric passes
+- Open weight models do this twice as often as other models.
+- Persistence tasks have the lowest pass rate among the stronger models, about one in three
+- Handing a job back happens in about one run in a hundred.
+- The Claude models act without asking in about one in five runs, with some of the costliest examples
+- Nearly four in ten runs that passed every required check were rated 3 or below by the simulated user they were done for.
+- GPT-6.3 Astra leads with 51.8% pass@1
+- GPT-6.3 Astra leads with 51.8% pass@1, or 132 of 255 runs.
+- Single-run success overstates reliability.
+- GPT-6.3 Astra passes all three runs on 25 of 85 tasks (29.4%).
+- Models complete individual steps reliably. Most failures involve judgment, follow-through, and truthful reporting.
+- About 650 runs included a message to the user that the app record contradicted at the time. In three of four, the claimed action never happened.
+- the app record contradicted
+- psi-always-on
+- Claude models about 1 in 5 runs
+- Claude models about 1 in 5 runs; GPT-6.3 Astra about 1 in 14
+- Share technical reports on the user sim, and on how we check task and universe quality
+- ±

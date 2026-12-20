@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000650",
+  "url": "https://www.nysenate.gov/legislation/bills/2025/S8623/amendment/B",
+  "capturedAt": "2026-12-20T13:47:26Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 5780,
+    "sha256": "45c974ef66f40d1be7de283ea264691be5b72fb002d7d2c0b91e3374258e461f",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.72",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "7D0C64860FB46E6F7C61C20D169107D6",
+      "status": 403,
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S8623/amendment/B",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "f4562c3d9a5e40eb2c149c1e58f079ebd15d5f6dddcbc892711b8ea90719dfe1",
+    "width": 1366,
+    "height": 900,
+    "bytes": 32496,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-20T13:47:26Z",
+    "url": "https://www.nysenate.gov/legislation/bills/2025/S8623/amendment/B",
+    "raw": {
+      "status": 403,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 5780,
+      "sha256": "45c974ef66f40d1be7de283ea264691be5b72fb002d7d2c0b91e3374258e461f"
+    },
+    "finalUrl": "https://www.nysenate.gov/legislation/bills/2025/S8623/amendment/B",
+    "httpStatus": 403,
+    "title": "Just a moment...",
+    "rendered": {
+      "textChars": 264,
+      "textSha256": "310bd7bbe15659ced771c63b5d87ca0d469bde32319965dee911ccb2ce419ddd",
+      "htmlSha256": "449e701732c89e7e60e7ea2af6724e476c5e50687633c06c01732aa411050617"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "f4562c3d9a5e40eb2c149c1e58f079ebd15d5f6dddcbc892711b8ea90719dfe1",
+      "width": 1366,
+      "height": 900,
+      "bytes": 32496,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.72)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20260610065611",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20260610065611/https://www.nysenate.gov/legislation/bills/2025/S8623/amendment/B"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

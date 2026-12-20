@@ -1,0 +1,13 @@
+Source: Gothamist (New York Public Radio), Brigid Bergin, "NY Gov. Hochul vetoes balcony solar and surveillance pricing bills" (December 19, 2026, 9:23 p.m. ET)
+Addresses: https://gothamist.com/news/ny-gov-hochul-vetoes-balcony-solar-and-surveillance-pricing-bills
+Fetched: gothamist_hochul_veto.html: 2026-12-20 21:32 (Taipei) by script, 705,518 bytes, SHA-256 9e854144e35394ebae8ec7bbb28811c8dfe5145cd20bbf25b2226584b358fafa. Text extracted by script.
+Only the passages that the entries quote.
+
+- NY Gov. Hochul vetoes balcony solar and surveillance pricing bills
+- would have prohibited companies from using a customer’s personal data, including their demographic information, credit score and past purchases, to adjust the cost of goods and services.
+- was a strong supporter of the bill
+- would have been responsible for enforcement had it become law
+- scrapping transparency for prohibitions
+- personalized discounts
+- The City Council passed its own ban on surveillance pricing last month
+- The governor had 194 bills on her desk as of Saturday.

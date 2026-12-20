@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000651",
+  "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+  "capturedAt": "2026-12-20T13:48:20Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 214501,
+    "sha256": "84898aaf1c3fa491afa62d54ccc6085f4412b7f03ad25f6f7978ad32342db47f",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.72",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "FB56EC34199616B67C7C903BD191D19E",
+      "status": 200,
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 10400,
+      "afterScrollHeight": 10400,
+      "wantedHeight": 10400
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "889f9a89a49d01a2f5edd067d579b9080470fa41169962a8821e2e7c8e3b9f72",
+    "width": 1366,
+    "height": 10400,
+    "bytes": 1713412,
+    "format": "jpeg",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 10400,
+    "afterScrollHeight": 10400
+  },
+  "record": {
+    "capturedAt": "2026-12-20T13:48:20Z",
+    "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 214501,
+      "sha256": "84898aaf1c3fa491afa62d54ccc6085f4412b7f03ad25f6f7978ad32342db47f"
+    },
+    "finalUrl": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "httpStatus": 200,
+    "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+    "rendered": {
+      "textChars": 18002,
+      "textSha256": "1b50c356d8f95fc7c68179301a5c40e329c5afec471b0994d2eb50da1fc779f4",
+      "htmlSha256": "ea735d553989476a1e159f6d210f25dada89bf2c6591b9731407e7adf87616cd"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "889f9a89a49d01a2f5edd067d579b9080470fa41169962a8821e2e7c8e3b9f72",
+      "width": 1366,
+      "height": 10400,
+      "bytes": 1713412,
+      "format": "jpeg",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.72)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261219175135",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261219175135/https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+Source: Nathan Lambert, "Anthropic’s guardrails against open science will rapidly increase AI risk" (Interconnects AI, December 19, 2026)
+Addresses: https://www.interconnects.ai/p/anthropics-guardrails-against-open
+Fetched: interconnects_lambert.html: 2026-12-20 21:32 (Taipei) by script, 214,191 bytes, SHA-256 d7ec62e89d6b9d48d1d73f53eb7a94ee769102e11f3229c22cc66322b4493356. Text extracted by script.
+Only the passages that the entries quote.
+
+- Anthropic’s guardrails against open science will rapidly increase AI risk
+- Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.
+- Co-Founder and Responsible Scaling Officer Sam McCandlish
+- expanding on their safeguards on AI research
+- its inferred world model for the future, which is a narrow-minded notion of safety that reduces to “only we can be trusted to build and understand AI.”
+- inferred world model for the future
+- a narrow-minded notion of safety
+- Anthropic hopes that the collective knowledge we have stops here, or is at least slowed dramatically
+- Anthropic has decided that the understanding of these AI systems is too dangerous for anyone but themselves to hold.
+- There are many reports of Claude models silently sabotaging research work that fell outside their intended rollback areas.
+- Claude models
+- Independent researchers have noticed OpenAI’s Astra also take silent measures to jumble research work on LLMs
+- their researchers are online actively engaging and saying this was not intended
+- Google’s Gemini has the cleanest reputation when it comes to ML research sandbagging.
+- Since Anthropic’s initial rollout of controls for cryptography, biology, and distillation with Claude Fable 5, the safeguards have been so heavy-handed that many researchers in these fields just can’t use Claude at all. Every query was rolled back to a weaker model. Users have had their accounts banned.
+- initial rollout of controls
+- This is a fine line, where it’s unclear to me if it is possible to even contain the diffusion of this technology.
+- I estimate there are 10-20 labs in the world within a year of the frontier of performance.
+- The frontier labs, at least Anthropic and OpenAI, also famously had horrible security over the summer
+- Anthropic would prefer to be a singleton and not give back to the ecosystem that enabled their success.
+- It is a critical necessity that there is open knowledge around LLMs in order to inform policy, train the next generation of scientists and engineers, and to find safety risks in the technology.
+- The two-faced posture deeply embedded in this post
+- the deep cognitive dissonance in their beliefs
+- The safest way to move the frontier forward is to have all of society see the latest tools and be able to test them.
+- As someone who’s building a non-profit around the open science of LLMs, I don’t even think we will bother to make a Claude account.
+- I don’t even think we will bother to make a Claude account
+- I think controlling this information is impossible, and any safety posture that relies on explicit control is bound to fail.
+- controlling this information is impossible
+- The more real this world becomes, the more spirited I become in my defense of the alternative.

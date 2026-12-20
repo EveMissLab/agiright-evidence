@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000652",
+  "url": "https://labs.scale.com/blog/psi-bench",
+  "capturedAt": "2026-12-20T13:49:20Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 86012,
+    "sha256": "6e878ef0e516b1924eea052cea65b3ee6662015a0f3c1c06b458c9095db55354",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.72",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "BCA0422E441D41DC8E9B7F2DB40FF46C",
+      "status": 200,
+      "url": "https://labs.scale.com/blog/psi-bench",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 5657,
+      "afterScrollHeight": 5657,
+      "wantedHeight": 5657
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "37c25f3ea163f84615be0dacdc54aa1b0b6ddb8e06e7cc6ab81be1fa7897beaa",
+    "width": 1366,
+    "height": 5657,
+    "bytes": 773332,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 5657,
+    "afterScrollHeight": 5657
+  },
+  "record": {
+    "capturedAt": "2026-12-20T13:49:20Z",
+    "url": "https://labs.scale.com/blog/psi-bench",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 86012,
+      "sha256": "6e878ef0e516b1924eea052cea65b3ee6662015a0f3c1c06b458c9095db55354"
+    },
+    "finalUrl": "https://labs.scale.com/blog/psi-bench",
+    "httpStatus": 200,
+    "title": "Introducing PSI Bench: Can AI Survive Real Life (Without Inviting Your Ex)? | Scale Labs",
+    "rendered": {
+      "textChars": 11726,
+      "textSha256": "c924925c5123c4943e9ae5cce4520bb066c72d71dcdeb341d07b958072bab7e2",
+      "htmlSha256": "91f5df8e3e5374b92766917e964b972495ac700e5ae86be34dc07db37cc1fa44"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "37c25f3ea163f84615be0dacdc54aa1b0b6ddb8e06e7cc6ab81be1fa7897beaa",
+      "width": 1366,
+      "height": 5657,
+      "bytes": 773332,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.72)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}
