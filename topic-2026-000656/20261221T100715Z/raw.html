@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:locale" content="en_GB" /> 
+    <meta property="og:site_name" content="SchoolDash" />
+
+    <meta property="og:title" content="What schools and colleges say about AI" />
+    <meta property="og:description" content="An AI-enabled survey of AI use in England's schools" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://www.schooldash.com/blog-2612.html#20261220" />
+    <meta property="og:image" content="https://www.schooldash.com/images/blog/20261220_og.png" />
+    <meta property="og:image:alt" content="An AI-enabled survey of AI use in England's schools" />
+
+    <title>SchoolDash - Blog (December 2026)</title>
+
+    <!-- Google tag -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4J7YXNFPWW"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4J7YXNFPWW');</script>
+
+    <!-- Load stylesheets -->
+    <link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" integrity="sha384-1q8mTJOASx8j1Au+a5WDVnPi2lkFfwwEAa8hDDdjZlpLegxhjVME1fgjWPGmkzs7" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap-theme.min.css" integrity="sha384-fLW2N01lMqjakBkx3l/M9EahuwpSfeNvV63J5ezn3uZzapT0u7EYsXMjQV+0En5r" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/nvd3/1.8.4/nv.d3.min.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="style/schooldash.min.css">
+
+    <!-- Load JavaScript libraries -->
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/d3/3.5.16/d3.min.js"></script>
+    <script type="text/javascript" src="https://code.jquery.com/jquery-2.2.1.min.js" integrity="sha256-gvQgAFzTH6trSrAWoH1iPo9Xc96QxSZ3feW6kem+O00=" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js" integrity="sha384-0mSbJDEHialfmuBBQP6A4Qrprq5OVfW37PRR3j5ELqxss1yVqOtnepnHVP9aJ7xS" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/nvd3/1.8.4/nv.d3.min.js"></script>
+    <script type="text/javascript" src="code/d3.layout.cloud.min.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBYFkc_Et6YSMyxwLcTJNwBRNCTSsP48v4&libraries=visualization"></script>
+
+  </head>
+
+  <body>
+
+    <!-- Start of Bootstrap container -->
+    <div class="container">
+
+      <!-- Navbar -->
+      <nav class="navbar navbar-default">
+        <div class="container-fluid">
+          <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+              <span class="sr-only">Toggle navigation</span>
+              <span class="icon-bar"></span>
+              <span class="icon-bar"></span>
+              <span class="icon-bar"></span>
+            </button>
+            <a class="pull-left" href="index.html"><img id="sdLogoSmall" alt="SchoolDash" width="120" height="50" src="images/logo_sml.png"></a>
+          </div>
+          <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+            <ul class="nav navbar-nav">
+              <li><a href="index.html"><span class="glyphicon glyphicon-home"></span>&nbsp;Home</a></li>
+              <li class="active"><a href="blog.html"><span class="glyphicon glyphicon-comment"></span>&nbsp;Blog</a></li>
+              <li><a href="stories.html"><span class="glyphicon glyphicon-book"></span>&nbsp;Stories</a></li>
+              <li><a href="dashboards.html"><span class="glyphicon glyphicon-dashboard"></span>&nbsp;Dashboards</a></li>
+              <li><a href="insights.html"><span class="glyphicon glyphicon-eye-open"></span>&nbsp;Insights</a></li>
+              <li><a href="about.html"><span class="glyphicon glyphicon-info-sign"></span>&nbsp;About</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Page heading -->
+      <div class="row">
+        <div class="col-md-12">
+          <img id="pageHeadingLogo" alt="SchoolDash" width="300" height="90" src="images/logo.png">
+        </div>
+      </div>
+
+      <!-- Main page -->
+      <div class="row">
+
+        <div class="col-md-8 blog-main">
+
+          <div class="blog-post">
+            <a id="20261220"></a>
+
+            <h2 class="blog-post-title">What schools and colleges say about AI</h2>
+            <p class="blog-post-meta">20th December 2026 by <a href="about.html#contact">Timo Hannay</a> <small>[<a href="#20261220">link</a>]</small></p>
+
+            <p class="blog-post-meta"><strong>Update 20th December 2026:</strong> See also <a href="https://as.ft.com/r/813be752-da02-4b02-b8d4-08efd40ff08d" target="_blank">this coverage</a> from the <em>Financial Times</em>.</p>
+
+            <p class="blog-post-meta">It doesn't take a superintelligence to work out that AI<sup><a href="#footnote1a">1</a></sup> is having a profound effect on our world. Having mastered the once distinctly human crafts of mathematical research, computer coding and self-glorifying LinkedIn profiles, it is set to disrupt many other domains, not least education. In response, we see <a href="https://committees.parliament.uk/oralevidence/18421/pdf" target="_blank">parliamentary enquiries</a>; guideline <a href="https://www.gov.uk/government/publications/keeping-children-safe-in-education--2" target="_blank">updates</a> and <a href="https://www.jcq.org.uk/knowledge-hub/ai-use-in-assessments-your-role-in-protecting-the-integrity-of-qualifications/" target="_blank">addenda</a>; proposed changes to school <a href="https://www.gov.uk/government/news/new-curriculum-will-make-school-unmissable" target="_blank">curricula</a> and <a href="https://www.gov.uk/government/consultations/changes-to-gcses-from-2029/part-1-proposals-for-all-reformed-gcses" target="_blank">qualifications</a>; not to mention calls for <a href="https://www.gov.uk/government/consultations/introducing-an-edtech-and-ai-product-safety-certification-scheme" target="_blank">safety certificates</a> and <a href="https://pf.global/insights/seldon-bunting-report" target="_blank">an AI policy in every school</a>.</p>
+            <p class="blog-post-meta">But none of this tells us much about what's actually happening in schools, so we decided to take a look. How? By using AI of course. Specifically, by having it analyse relevant documents from school and college websites.</p>
+            <p class="blog-post-meta">In summary, we found that:
+              <ul>
+                <li>Most secondary schools and colleges in England (88%) mentioned AI on their websites, but only about a third (32%) did so substantively, with their own policies, rules, guidance or activities. Colleges (both sixth-form and FE) led (56%), while special schools trailed (21%).</li>
+                <li>Fewer than one in four (23%) had a standalone AI policy. More often, AI appeared in other policies, especially those to do with safeguarding or exams.</li>
+                <li>Where schools took a position, they overwhelmingly allowed students to use AI, though usually with conditions. Outright bans were very rare (under 1%).</li>
+                <li>Safeguarding and assessment dominated: 70% mentioned AI-related risks to children, led by deepfakes and sexual imagery. Most AI policies set rules for AI in assessed work.</li>
+                <li>The tone was mostly balanced or procedural. Few institutions were overtly enthusiastic (4%) or alarmed (7%).</li>
+                <li>Schools with more disadvantaged pupils published less about AI (24% in the top third by FSM<sup><a href="#footnote2a">2</a></sup> had substantive AI coverage, versus 38% in the bottom third), but were just as likely to mention it in the curriculum. The North East and Yorkshire lagged other regions even after allowing for their high FSM rates.</li>
+                <li>More than a third of state schools' AI policies came from their parent trusts, while the policies of most independent schools or state colleges were their own.</li>
+                <li>Microsoft Copilot was the tool most often named as being used. State and special schools warned about ChatGPT more often than they suggested using it.</li>
+              </ul>
+            </p>
+            <p class="blog-post-meta">For further details, read on.</p>
+
+            <p class="blog-post-meta">&nbsp;</p>
+            <p class="blog-post-meta"><strong>Computer users</strong></p>
+
+            <p class="blog-post-meta">We crawled the websites of all 6,349 registered secondary schools and colleges (sixth-form and further education) in England. These included both state and independent institutions, as well as both mainstream and special ones. Most of this took place in late October 2026 and resulted in a cache of about 2.73 million pages and documents, with just over 600 further pages topped up in early December 2026. So the results that follow represent a snapshot during the 2026 autumn term. (For more details on a slightly earlier implementation of more or less the same method, please see our <a href="blog-2606.html#20260618">June 2026 report on school enrichment activities</a>.)</p>
+            <p class="blog-post-meta">Not every school or college website yielded useful information. Furthermore, even for institutions that provided plenty of pages or documents, our failure to find mentions of certain AI-related activities doesn't necessarily mean that they weren't taking place (though at the very least it could be an indication that whatever information does exist is hard to find). For 638 (10.0%) of institutions no AI-related terms were found. Of these, 50 yielded no text at all (the whole website was blocked to crawlers, otherwise unreachable or apparently empty), while the other 588 provided text content that contained no AI terms that we could find.</p>
+            <p class="blog-post-meta">For the other 5,711 institutions, we programmatically assembled dossiers containing the main AI-related content. This was picked using the 'embeddings similarity'<sup><a href="#footnote3a">3</a></sup> to nine AI sub-topics (policy, assessment, student rules, safety, parents, teaching, staff, strategy, courses), plus passages within 1,500 characters of AI-related keywords found in other documents. The dossiers were passed to a large language model (LLM; specifically <code>claude-sonnet-5-5</code>), along with instructions about what information to extract in the form of a prompt containing a series of rubrics. (The more powerful but more expensive <code>claude-opus-5-5</code> model was tested too, but produced very similar accuracy. The cheaper <code>claude-haiku-5-5</code> model was also tested, but had a significantly higher error rate.)</p>
+
+            <p class="blog-post-meta">&nbsp;</p>
+            <p class="blog-post-meta"><strong>What are you talking about?</strong></p>
+
+            <p class="blog-post-meta"><a href="#figure1a">Figure 1</a> shows the proportions of schools and colleges that mentioned AI in either substantive or incidental ways. Among all schools and colleges (leftmost column; 6,349 institutions), 32% made substantive mentions (eg, AI-related policies or activities), 56% made only incidental references (eg, in the context of safeguarding or activities not specifically about AI)<sup><a href="#footnote4a">4</a></sup>, and 12% made essentially no mention.</p>
+            <p class="blog-post-meta">Note that those include special schools and colleges (second column), which tended to show lower rates of AI-related content. If we look only at mainstream state secondary schools (third column; 3,405), 33% made substantive mentions, 60% made incidental mentions, and only 8% made no mention. For mainstream <em>independent</em> schools and colleges (fourth column; 1,007), 40% made substantive mentions, only 47% made incidental mentions, and 13% made no mention at all. Finally, for mainstream state <em>colleges</em> (rightmost column; 172 FE and 124 sixth-forms), 56% made substantive mentions, 42% made incidental mentions, and only 2% made no mention at all.</p>
+            <p class="blog-post-meta">Thus colleges talked about AI more than schools; and state schools were less likely to talk about it substantively than independent ones, though they were also less likely not to mention it at all. The bottom line: most schools mentioned AI on their websites, but not substantively, while a majority of colleges did have substantive content.</p>
+            <p class="blog-post-meta">(Hover over the columns to see corresponding values.)</p>
+
+            <!-- Figure 1 start -->
+            <div class="sdFig figGridlinesOn figZerolineThick">
+              <div class="figTitle"><a id="figure1a"></a>Figure 1: Proportions of secondary school and college websites mentioning AI</div>
+              <!-- Figure 1 div -->
+              <div id="fig1a" style="width:700px;height:500px;"></div>
+              <div class="figFootnote">
+                <div><strong>Sample sizes:</strong> All 6,349; special schools and colleges 1,641; mainstream state schools 3,405; mainstream independent schools and colleges 1,007; mainstream state colleges 296.</div>
+                <div><strong>Sources:</strong> School and college websites; SchoolDash analysis.</div>
+              </div>
+            </div>
+            <!-- Figure 1 end -->
+
+            <p class="blog-post-meta"><a href="#figure2a">Figure 2</a> shows how institutions deemed to have substantive mentions of AI break down by the kinds of mentions found. Across <a class="figLink fig2a_group_all">all institutions</a>, only about half of those with substantive mentions (17% of all institutions) had a standalone policy, but most mentioned AI in other policies, as safeguarding risks, with regard to assessment, or in the context of curriculum or activities. Broadly similar patterns applied across <a class="figLink fig2a_group_spe">special schools and colleges</a>, <a class="figLink fig2a_group_sta">mainstream state schools</a>, <a class="figLink fig2a_group_ind">mainstream independent schools and colleges</a>, and <a class="figLink fig2a_group_col">mainstream state colleges</a>. Dedicated AI clubs were rare: just 34 institutions (0.5%) mentioned one. About 8% described other AI enrichment, such as workshops, talks or coding and robotics activities (19% of state colleges), and 6% mentioned AI partnerships with outside organisations (20% of state colleges).</p>
+            <p class="blog-post-meta">(Use the menu below to switch between types of institution. Hover over the columns to see corresponding values.)</p>
+
+            <!-- Figure 2 start -->
+            <div class="sdFig figGridlinesOn figZerolineThick">
+              <div class="figTitle"><a id="figure2a"></a>Figure 2: Types of substantive AI content on school and college websites</div>
+              <!-- Figure 2 control form -->
+              <div><form class="form-inline"><fieldset><div>
+                <label for="fig2a_group"><small>Show:&nbsp;</small></label>
+                <select id="fig2a_group">
+                  <option value="all" selected>All</option>
+                  <option value="spe">Special schools and colleges</option>
+                  <option value="sta">Mainstream state schools</option>
+                  <option value="ind">Mainstream ind. schools and colleges</option>
+                  <option value="col">Mainstream state colleges</option>
+                </select>
+              </div></fieldset></form></div>
+              <!-- Figure 2 div -->
+              <div id="fig2a" style="width:700px;height:500px;"></div>
+              <div class="figFootnote">
+                <div><strong>Note:</strong> Percentages are of all institutions in each group. The first column shows those whose websites mentioned AI substantively; the other columns show those that also have each type of content. An institution can appear in more than one of these columns, so they can sum to more than the first.</div>
+                <div><strong>Sample sizes:</strong> All 6,349; special schools and colleges 1,641; mainstream state schools 3,405; mainstream independent schools and colleges 1,007; mainstream state colleges 296.</div>
+                <div><strong>Sources:</strong> School and college websites; SchoolDash analysis.</div>
+              </div>
+            </div>
+            <!-- Figure 2 end -->
+
+            <p class="blog-post-meta"><a href="#figure3a">Figure 3</a> shows a similar breakdown for institutions classified as having only incidental mentions of AI. Across <a class="figLink fig3a_group_all">all institutions</a>, a small proportion appeared to have an AI policy (though obviously not deemed substantive, usually because we found only references to a policy, not the policy itself). Notice that <a class="figLink fig3a_group_sta">mainstream state schools</a> in this group were much more likely to mention AI in the context of exams and assessment than <a class="figLink fig3a_group_ind">mainstream independent schools and colleges</a> were. This seems to reflect the common habit among state schools of hosting <a href="https://www.jcq.org.uk/knowledge-hub/ai-use-in-assessments-your-role-in-protecting-the-integrity-of-qualifications/" target="_blank">JCQ guidance</a>, often with little else to complement it.</p>
+            <p class="blog-post-meta">(Use the menu below to switch between types of institution. Hover over the columns to see corresponding values.)</p>
+
+            <!-- Figure 3 start -->
+            <div class="sdFig figGridlinesOn figZerolineThick">
+              <div class="figTitle"><a id="figure3a"></a>Figure 3: Types of incidental AI content on school and college websites</div>
+              <!-- Figure 3 control form -->
+              <div><form class="form-inline"><fieldset><div>
+                <label for="fig3a_group"><small>Show:&nbsp;</small></label>
+                <select id="fig3a_group">
+                  <option value="all" selected>All</option>
+                  <option value="spe">Special schools and colleges</option>
+                  <option value="sta">Mainstream state schools</option>
+                  <option value="ind">Mainstream ind. schools and colleges</option>
+                  <option value="col">Mainstream state colleges</option>
+                </select>
+              </div></fieldset></form></div>
+              <!-- Figure 3 div -->
+              <div id="fig3a" style="width:700px;height:500px;"></div>
+              <div class="figFootnote">
+                <div><strong>Note:</strong> Percentages are of all institutions in each group. The first column shows those whose websites mention AI only incidentally; the other columns show those that also have each type of content. An institution can appear in more than one of these columns, so they can sum to more than the first.</div>
+                <div><strong>Sample sizes:</strong> All 6,349; special schools and colleges 1,641; mainstream state schools 3,405; mainstream independent schools and colleges 1,007; mainstream state colleges 296.</div>
+                <div><strong>Sources:</strong> School and college websites; SchoolDash analysis.</div>
+              </div>
+            </div>
+            <!-- Figure 3 end -->
+
+            <p class="blog-post-meta">&nbsp;</p>
+            <p class="blog-post-meta"><strong>The state of secondaries</strong></p>
+
+            <p class="blog-post-meta">This section will focus a bit more (though not exclusively) on mainstream state secondary schools. These represent the biggest category of institutions and probably the one that the largest number of readers are interested to learn about.</p>
+            <p class="blog-post-meta"><a href="#figure4a">Figure 4</a> shows how references to AI vary by the proportions of pupils <a class="figLink fig4a_view_fsm">eligible for free school meals</a> (FSM) and by <a class="figLink fig4a_view_reg">region</a>. Schools in the top third by  <a class="figLink fig4a_view_fsm">FSM</a> made substantive references much less often, though they were just as likely to make <em>some</em> reference to AI. Among the <a class="figLink fig4a_view_reg">regions</a>, substantive mentions ranged from 18% in the North East and 25% in Yorkshire to about 40% in the East Midlands, East of England and South East. The North East also had the most schools with no mention at all (14%). These variations are only slightly explained by the different FSM rates in each region: the North East and Yorkshire still showed far fewer substantive mentions of AI even after allowing for their relatively high FSM rates.</p>
+
+            <p class="blog-post-meta">(Use the menu below to switch between FSM levels and regions. Click on the legend to show or hide categories. Hover over the columns to see corresponding values.)</p>
+
+            <!-- Figure 4 start -->
+            <div class="sdFig figGridlinesOn figZerolineThick">
+              <div class="figTitle"><a id="figure4a"></a>Figure 4: Proportions of mainstream state secondary school websites mentioning AI, by FSM level and region</div>
+              <!-- Figure 4 control form -->
+              <div><form class="form-inline"><fieldset><div>
+                <label for="fig4a_view"><small>Show:&nbsp;</small></label>
+                <select id="fig4a_view">
+                  <option value="fsm" selected>By free school meals (FSM) level</option>
+                  <option value="reg">By region</option>
+                </select>
+              </div></fieldset></form></div>
+              <!-- Figure 4 div -->
+              <div id="fig4a" style="width:700px;height:500px;"></div>
+              <div class="figFootnote">
+                <div><strong>Note:</strong> FSM levels are thirds of mainstream state secondary schools by the proportion of pupils eligible for free school meals: low (below 21.2%), medium (21.2% to 34.5%) and high (34.5% or more). 13 schools with no FSM data are excluded from the FSM breakdown.</div>
+                <div><strong>Sample sizes:</strong> All 3,405. FSM: low 1,127; medium 1,133; high 1,132. Region: North East 167; North West 466; Yorkshire and The Humber 318; East Midlands 291; West Midlands 421; East of England 387; London 502; South East 515; South West 338.</div>
+                <div><strong>Sources:</strong> School websites; Department for Education; SchoolDash analysis.</div>
+              </div>
+            </div>
+            <!-- Figure 4 end -->
+
+            <p class="blog-post-meta">However, high-FSM schools didn't appear to be doing less with AI in the classroom. They were just as likely as other schools to mention AI in the curriculum (44% in each FSM tertile) and to describe AI training for staff (about 20%). The gap was in what they published: compared with low-FSM schools, they were less likely to have a standalone AI policy (18% versus 24%), to give students guidance on AI (44% versus 55%) or to set rules for AI in assessed work (45% versus 57%).</p>
+            <p class="blog-post-meta">There were some regional twists too. The North East, lowest on most measures, had the highest share of schools mentioning AI in the curriculum (54%). London was below average on substantive content (29% versus 33%), but led on clubs and enrichment (11% versus 8%) and was above average on staff training (23% versus 20%).</p>
+            <p class="blog-post-meta"><a href="#figure5a">Figure 5</a> shows the incidence of policies (aside from specific AI policies) that mentioned AI. Safeguarding policies that included AI were found for around half of <a class="figLink fig5a_group_sta">mainstream state schools</a>, with other policy types showing lower incidences. <a class="figLink fig5a_group_ind">Mainstream independent schools and colleges</a> showed only 12.7% for exams policies (versus 37.5% for state schools), relying more heavily on behaviour (20.8% versus 11.2%) and IT policies (17.4% versus 12.3%). <a class="figLink fig5a_group_spe">Special schools and colleges</a> seemed to place a greater emphasis on online safety, while for <a class="figLink fig5a_group_col">mainstream state colleges</a>, exams and assessment policies were almost as common as safeguarding ones, with online safety and RSHE (Relationships, Sex and Health Education) policies hardly featuring at all. For many schools, this was the only form their AI policy took: 55% of mainstream state schools mentioned AI in other policies but had no standalone AI policy.</p>
+            <p class="blog-post-meta">(Use the menu below to switch between types of institution. Hover over the bars to see corresponding values.)</p>
+
+            <!-- Figure 5 start -->
+            <div class="sdFig figGridlinesOn figZerolineThick">
+              <div class="figTitle"><a id="figure5a"></a>Figure 5: Non-AI policies that mention AI</div>
+              <!-- Figure 5 control form -->
+              <div><form class="form-inline"><fieldset><div>
+                <label for="fig5a_group"><small>Show:&nbsp;</small></label>
+                <select id="fig5a_group">
+                  <option value="all">All</option>
+                  <option value="spe">Special schools and colleges</option>
+                  <option value="sta" selected>Mainstream state schools</option>
+                  <option value="ind">Mainstream ind. schools and colleges</option>
+                  <option value="col">Mainstream state colleges</option>
+                </select>
+              </div></fieldset></form></div>
+              <!-- Figure 5 div -->
+              <div id="fig5a" style="width:700px;height:500px;"></div>
+              <div class="figFootnote">
+                <div><strong>Note:</strong> Percentages are of all institutions in each group. Bars show the proportions whose websites mention AI in each type of policy (other than AI policies themselves). An institution can appear in more than one bar. Policy types were assigned from policy titles using keyword rules. "Other" includes complaints, equality, SEND, mental health and careers policies.</div>
+                <div><strong>Sample sizes:</strong> All 6,349; special schools and colleges 1,641; mainstream state schools 3,405; mainstream independent schools and colleges 1,007; mainstream state colleges 296.</div>
+                <div><strong>Sources:</strong> School and college websites; SchoolDash analysis.</div>
+              </div>
+            </div>
+            <!-- Figure 5 end -->
+
+            <p class="blog-post-meta"><a href="#figure6a">Figure 6</a> shows the proportions of institutions we found to be issuing AI guidance to students, staff and parents. About half of <a class="figLink fig6a_group_sta">mainstream state schools</a> had guidance for students, with lower proportions for staff and parents. The other half of state schools provided no position on student use at all (45%, plus 6% with no AI mentions). Those that did state a position were overwhelmingly more likely to permit use of AI tools (almost always with conditions) than to restrict or ban them. <a class="figLink fig6a_group_spe">Special schools and colleges</a> were much less likely to extend guidance or permission to students, while <a class="figLink fig6a_group_ind">mainstream independent schools and colleges</a> were a bit more likely to provide them to staff (43% versus 40%). They were also notably less likely than state schools to give guidance to students (43% versus 51%) and parents (13% versus 23%). <a class="figLink fig6a_group_col">Mainstream state colleges</a> were much more likely to provide guidance and permissions to students and staff. Across all groups, restrictions on student use accounted for only about 5% of institutions (4.7% to 6.2%); the differences were mainly about how many explicitly permitted AI use, not how many restricted it.</p>
+
+            <p class="blog-post-meta">(Use the menu below to switch between types of institution. Hover over the bars to see corresponding values.)</p>
+
+            <!-- Figure 6 start -->
+            <div class="sdFig figGridlinesOn figZerolineThick">
+              <div class="figTitle"><a id="figure6a"></a>Figure 6: AI guidance for students, staff and parents, and stances on AI use</div>
+              <!-- Figure 6 control form -->
+              <div><form class="form-inline"><fieldset><div>
+                <label for="fig6a_group"><small>Show:&nbsp;</small></label>
+                <select id="fig6a_group">
+                  <option value="all">All</option>
+                  <option value="spe">Special schools and colleges</option>
+                  <option value="sta" selected>Mainstream state schools</option>
+                  <option value="ind">Mainstream ind. schools and colleges</option>
+                  <option value="col">Mainstream state colleges</option>
+                </select>
+              </div></fieldset></form></div>
+              <!-- Figure 6 div -->
+              <div id="fig6a" style="width:700px;height:500px;"></div>
+              <div class="figFootnote">
+                <div><strong>Note:</strong> Percentages are of all institutions in each group. An institution can appear in more than one bar. "Permitted" almost always means permitted with conditions (for example, with teacher permission or if acknowledged); "restricted or banned" includes outright bans, which are rare. Institutions whose websites state no position are not shown.</div>
+                <div><strong>Sample sizes:</strong> All 6,349; special schools and colleges 1,641; mainstream state schools 3,405; mainstream independent schools and colleges 1,007; mainstream state colleges 296.</div>
+                <div><strong>Sources:</strong> School and college websites; SchoolDash analysis.</div>
+              </div>
+            </div>
+            <!-- Figure 6 end -->
+
+            <p class="blog-post-meta">Around four in ten mainstream state schools (41%) referred to Department for Education guidance on AI, with 35% naming a specific DfE publication, often in the reference list of a safeguarding or data protection policy. One in five (20%) described AI training for staff, against 30% of independent schools and 32% of state colleges. Independent schools were also more likely to name someone responsible for AI, such as an AI lead (41% versus 28% of mainstream state schools). Fewer still mentioned AI in their strategy or development plan: 7.5% of mainstream state schools, but 37% of state colleges.</p>
+            <p class="blog-post-meta"><a href="#figure7a">Figure 7</a> shows the overall sentiment we ascribed to the information about AI provided by each school or college. Most were balanced or neutral (yellow hues), with only small proportions focused on either opportunities (green) or risks (red). In general, state colleges were more likely to be positive and less likely to be negative than state schools. Independent schools were more opinionated in both directions, though more often about risks than opportunities; they were much less likely than state schools to simply give a strictly neutral or procedural account. Special schools were the most likely to have no discernible position.</p>
+            <p class="blog-post-meta">(Click on the legend to show or hide categories. Hover over the columns to see corresponding values.)</p>
+
+            <!-- Figure 7 start -->
+            <div class="sdFig figGridlinesOn figZerolineThick">
+              <div class="figTitle"><a id="figure7a"></a>Figure 7: Overall tone of school and college websites towards AI</div>
+              <!-- Figure 7 div -->
+              <div id="fig7a" style="width:700px;height:500px;"></div>
+              <div class="figFootnote">
+                <div><strong>Note:</strong> Each institution is assigned one overall tone, based on its own wording about AI. "Opportunity-focused" emphasises benefits; "threat-focused" emphasises risks; "balanced" covers both; "neutral/procedural" sets out rules without expressing a view. "None discernible" includes institutions with no AI content of their own or no AI mention at all.</div>
+                <div><strong>Sample sizes:</strong> All 6,349; special schools and colleges 1,641; mainstream state schools 3,405; mainstream independent schools and colleges 1,007; mainstream state colleges 296.</div>
+                <div><strong>Sources:</strong> School and college websites; SchoolDash analysis.</div>
+              </div>
+            </div>
+            <!-- Figure 7 end -->
+    
+            <p class="blog-post-meta"><a href="#figure8a">Figure 8</a> shows the nature of the AI-related safeguarding risks mentioned. For <a class="figLink fig8a_group_sta">mainstream state schools</a>, manipulated media, such as deepfakes, and sexual imagery were most commonly cited. The pattern was broadly similar for both <a class="figLink fig8a_group_spe">special schools and colleges</a>, and <a class="figLink fig8a_group_ind">mainstream independent schools and colleges</a>, but the rates of mentions were generally higher, especially for grooming and exploitation. Among <a class="figLink fig8a_group_col">mainstream state colleges</a>, misinformation was their most cited risk of all (43%), ahead of deepfakes (37%); their rates for most other risks were lower, especially chatbots/companions (13%) and sexual imagery (28%).</p>
+            <p class="blog-post-meta">(Use the menu below to switch between types of institution. Hover over the bars to see corresponding values.)</p>
+
+            <!-- Figure 8 start -->
+            <div class="sdFig figGridlinesOn figZerolineThick">
+              <div class="figTitle"><a id="figure8a"></a>Figure 8: AI-related safeguarding risks mentioned on school and college websites</div>
+              <!-- Figure 8 control form -->
+              <div><form class="form-inline"><fieldset><div>
+                <label for="fig8a_group"><small>Show:&nbsp;</small></label>
+                <select id="fig8a_group">
+                  <option value="all">All</option>
+                  <option value="spe">Special schools and colleges</option>
+                  <option value="sta" selected>Mainstream state schools</option>
+                  <option value="ind">Mainstream ind. schools and colleges</option>
+                  <option value="col">Mainstream state colleges</option>
+                </select>
+              </div></fieldset></form></div>
+              <!-- Figure 8 div -->
+              <div id="fig8a" style="width:700px;height:500px;"></div>
+              <div class="figFootnote">
+                <div><strong>Note:</strong> Percentages are of all institutions in each group. An institution can appear in more than one bar. The 11 most common specific risk categories are shown; mentions of AI risks in general terms only are not shown.</div>
+                <div><strong>Sample sizes:</strong> All 6,349; special schools and colleges 1,641; mainstream state schools 3,405; mainstream independent schools and colleges 1,007; mainstream state colleges 296.</div>
+                <div><strong>Sources:</strong> School and college websites; SchoolDash analysis.</div>
+              </div>
+            </div>
+            <!-- Figure 8 end -->
+
+            <p class="blog-post-meta"><a href="#figure9a">Figure 9</a> shows a list of selected AI tools and the frequency with which they were mentioned as either being used (blue bars) or warned against or banned (red bars). In general, Microsoft Copilot was far more likely to be used than banned, while for ChatGPT, state and special schools were more likely to warn against it than to use it (though mentions of it might have been inflated by its status as the canonical chatbot). <a class="figLink fig9a_group_spe">Special schools and colleges</a> displayed the highest degrees of overall restriction (least blue, most red), while <a class="figLink fig9a_group_col">mainstream state colleges</a> showed the lowest restrictions (most blue, least red). Other institution types came somewhere in between.</p>
+            <p class="blog-post-meta">(Use the menu below to switch between types of institution. Click on the legend to show or hide categories. Hover over the bars to see corresponding values.)</p>
+
+            <!-- Figure 9 start -->
+            <div class="sdFig figGridlinesOn figZerolineThick">
+              <div class="figTitle"><a id="figure9a"></a>Figure 9: AI tools named on school and college websites</div>
+              <!-- Figure 9 control form -->
+              <div><form class="form-inline"><fieldset><div>
+                <label for="fig9a_group"><small>Show:&nbsp;</small></label>
+                <select id="fig9a_group">
+                  <option value="all">All</option>
+                  <option value="spe">Special schools and colleges</option>
+                  <option value="sta" selected>Mainstream state schools</option>
+                  <option value="ind">Mainstream ind. schools and colleges</option>
+                  <option value="col">Mainstream state colleges</option>
+                </select>
+              </div></fieldset></form></div>
+              <!-- Figure 9 div -->
+              <div id="fig9a" style="width:700px;height:500px;"></div>
+              <div class="figFootnote">
+                <div><strong>Note:</strong> Percentages are of all institutions in each group. "Named as used" means the website describes the tool as used or approved by the institution; "warned or banned" means it is named in a warning or prohibition. Some institutions do both. The most commonly named tools are shown. These figures are indicative: tools are sometimes named only as examples.</div>
+                <div><strong>Sample sizes:</strong> All 6,349; special schools and colleges 1,641; mainstream state schools 3,405; mainstream independent schools and colleges 1,007; mainstream state colleges 296.</div>
+                <div><strong>Sources:</strong> School and college websites; SchoolDash analysis.</div>
+              </div>
+            </div>
+            <!-- Figure 9 end -->
+
+            <p class="blog-post-meta">Though not shown in the figure, about one in five mainstream state secondary schools (19%) mentioned measures to detect AI misuse. This mostly meant teachers spotting work that seems out of character, sometimes supported by unspecified AI-detection software. Specific AI detectors were rarely named: Turnitin appeared on fewer than 2% of state school websites and GPTZero on less than 1%, with others such as Copyleaks and Pangram cropping up only a handful of times.</p>
+
+            <p class="blog-post-meta">&nbsp;</p>
+            <p class="blog-post-meta"><strong>Inside the policies</strong></p>
+
+            <p class="blog-post-meta"><a href="#figure2a">Figure 2</a> showed that 17% of institutions had both substantive AI content and a standalone AI policy. But more had a policy: 23% (1,460) of all schools and colleges, ranging from 22% of mainstream state schools to 30% of state colleges. For 652 of these, we could see only the policy's name, typically in a list of documents, not its contents, which is why more than half of them fell into the incidental group (<a href="#figure3a">Figure 3</a>). However, we were able to read 808 AI policies, and the rest of this section looks at those.</p>
+            <p class="blog-post-meta"><a href="#figure10a">Figure 10</a> shows who wrote them. Overall, 44% were in the institution's own words and 28% were trust policies, with most of the rest based on templates or other bodies' text. Mainstream state schools stood out: slightly more of their policies came from their trust (37%) than were written by the school itself (36%). By contrast, 71% of independent schools' policies and 86% of state colleges' policies were their own.</p>
+            <p class="blog-post-meta">(Click on the legend to show or hide categories. Hover over the columns to see corresponding values.)</p>
+
+            <!-- Figure 10 start -->
+            <div class="sdFig figGridlinesOn figZerolineThick">
+              <div class="figTitle"><a id="figure10a"></a>Figure 10: Who wrote the AI policy?</div>
+              <!-- Figure 10 div -->
+              <div id="fig10a" style="width:700px;height:500px;"></div>
+              <div class="figFootnote">
+                <div><strong>Note:</strong> Percentages are of institutions whose standalone AI policy we could read, not of all institutions. "Trust policy" is a multi-academy trust's (or other group's) policy applied to the institution. "Adapted template" is a model policy edited to fit; "template or copied" is a model policy, or another body's text, reused largely unchanged.</div>
+                <div><strong>Sample sizes:</strong> All 808; special schools and colleges 160; mainstream state schools 478; mainstream independent schools and colleges 126; mainstream state colleges 44.</div>
+                <div><strong>Sources:</strong> School and college websites; SchoolDash analysis.</div>
+              </div>
+            </div>
+            <!-- Figure 10 end -->
+
+            <p class="blog-post-meta">Policies were generally permissive: 76% allowed students to use AI (almost always with conditions), compared with 34% of other institutions with AI content, and only five institutions with a readable policy banned student use outright. They were written mainly for staff (88%) and students (86%); only 15% were addressed to parents.</p>
+            <p class="blog-post-meta">Most institutions with a readable AI policy dealt with assessment: 79% set out rules for using AI in assessed work, against 40% of the other 4,903 institutions whose websites mentioned AI. The commonest rules were that work must be the student's own (37%), that AI was banned in some or all assessments (35%), that JCQ or exam-board rules applied (33%) and that any AI use must be acknowledged (31%). Nearly three quarters (73%) specified what would happen if AI was misused, whether for cheating or bullying. This most often meant sanctions under the behaviour policy (around 40%) or treatment as exam malpractice (about a third). Special schools' policies were much less likely to cover assessment (53% against 85% for mainstream institutions).</p>
+            <p class="blog-post-meta">That's what things look like now, towards the end of 2026. But AI and its adoption are both moving quickly, and it will be fascinating to see how education policy and practice evolve. To emphasise again, the picture presented here is more like an impressionist painting than a high-resolution photograph. Though we tried hard to find every relevant web page, we surely missed some. And though LLMs are impressive, they make mistakes when compiling data. Then again, so do human web users and curators (and indeed authors<sup><a href="#footnote5a">5</a></sup>). So think of this as information retrieved by a phalanx of curious and eager, but fallible, users let loose on the web. Not that different, in other words, to what you or I might find there.</p>
+            <p class="blog-post-meta">We welcome your comments and questions: <a href="/cdn-cgi/l/email-protection#0c6a6969686e6d6f674c7f6f64636360686d7f64226f6361337f796e66696f78315f6f64636360486d7f64293e3c6a6969686e6d6f67" target="_blank" class="alert-link"><span class="__cf_email__" data-cfemail="74121111101615171f3407171c1b1b181015071c5a171b19">[email&#160;protected]</span></a>.</p>
+
+            <p class="blog-post-meta">&nbsp;</p>
+            <p class="blog-post-meta"><small><strong>Footnotes:</strong></small></p>
+            <ol class="blogFootnote">
+              <li><small><a id="footnote1a"></a>By &quot;AI&quot;, we mostly mean recent breeds of generative artificial intelligence (GenAI), particularly large language models (LLMs) and related technologies such as AI detectors.</small></li>
+              <li><small><a id="footnote2a"></a>Eligibility for free school meals.</small></li>
+              <li><small><a id="footnote3a"></a>A way to calculate the semantic similarity of documents. See <a href="https://en.wikipedia.org/wiki/Embedding_(machine_learning)" target="_blank">this <em>Wikipedia</em> page</a> for a concise description &ndash; or ask your favourite AI to explain it. 🤖</small></li>
+              <li><small><a id="footnote4a"></a>The distinction between substantive and incidental is meaningful but somewhat subjective. "Substantive" indicates that the institution sets its own AI policies, rules, guidance, teaching or activities. "Incidental" means passing mentions only, such as AI in a list of online risks, a paragraph copied from official guidance, or a news item. In general, our classification tended to err towards incidental when in doubt. (We hand-checked a random sample of 60 institutions &ndash; 15 from each of four groups; in 14 of them, a human reader might have called "substantive" something the model called "incidental", while in only one case was the reverse true.) So the substantive proportions should be considered minimum values.</small></li>
+              <li><small><a id="footnote5a"></a>Yes, this was written by a human. The typos are a dead giveaway.</small></li>
+            </ol>
+
+            <div>&nbsp;</div>
+
+          </div><!-- /.blog-post -->
+
+          <div class="blog-post">
+            <a id="20261215"></a>
+
+            <h2 class="blog-post-title">School ATLAS: AI Trawls Local Authority Sites</h2>
+            <p class="blog-post-meta">15th December 2026 by <a href="about.html#contact">Timo Hannay</a> <small>[<a href="#20261215">link</a>]</small></p>
+
+            <p class="blog-post-meta">It's autumn-cum-winter, which means that families all over England have been deciding on their primary and secondary school choices. And it's 2026, which means that many of them have been turning to artificial intelligence (AI) for help. But do AI applications even have access to all the necessary information to advise their users on such an important, if relatively arcane, topic? We sent our own AI tools on a mission to find out, and this post reports on their discoveries. In summary, we find that:
+              <ul>
+                <li>Most local authority (LA) websites in England are currently fairly accommodating of AI bots: on our 0-10 scale of AI-friendliness, the median score was 8.</li>
+                <li>But as so often with anything connected to education, there are huge variations in both the quantity and the accessibility of the information provided. Some LA websites are open but seem to publish little, others have reams of content but set rules that make it invisible to bots, and one refuses to cater to any AI requests at all.</li>
+                <li>The information that is available reveals a patchwork of admissions regimes, as well as a wide variety of approaches to everything from catchment areas and distance measurements to in-year moves and FSM auto-enrolment. Needless inconsistency or devolution in action? You be the judge.</li>
+              </ul>
+            </p>
+
+            <p class="blog-post-meta">Before diving into the details, a disclosure: we have our own dog in the 'AI schools adviser' fight. It's called <em><a href="https://www.theschoolsguide.com/guru.html" target="_blank">The Schools Guru</a></em> and forms part of our service for families at <em><a href="https://www.theschoolsguide.com/" target="_blank">The Schools Guide</a></em>. In fact, the analysis of LA website content presented here was originally conducted in order to provide <em>The Schools Guru</em> with information on admissions processes, open days, distance criteria, SEND provision and so on in order that it can better advise our users. The research presented here is effectively a by-product of that process, though we hope an informative and important one.</p>
+            <p class="blog-post-meta">The approach we took was not simply to ask our favourite chatbot to visit each LA website and report back. It was considerably more elaborate, testing the limits of what AI application developers can achieve while staying within practical, legal and ethical limits. So don't expect the same results from a request to ChatGPT. For a description of our methods, see <a href="#footnote1">Footnote 1</a>. The mentions below of <code>robots.txt</code> are references to files on LA (and other) websites that tell bots where they may and may not go &ndash; injunctions that we took care to obey.</p>
+
+            <p class="blog-post-meta">&nbsp;</p>
+            <p class="blog-post-meta"><strong>Admissions regimes</strong></p>
+
+            <p class="blog-post-meta"><a href="#figure1">Figure 1</a> shows how LAs differ in their general approaches to school admissions. Looking at the overall <a class="figLink fig1_data_regime">admissions regime</a>, around two-thirds of LAs use catchment or priority areas for at least some of their schools (dark and light green), while the other third use simple distance. 35 LAs have grammar schools (stripes), while nearly 50 use lotteries or banding (which allocates pupils of different abilities evenly across schools, shown here by black dots). In one case (Isles of Scilly) our crawler was unable to access the required information because of <code>robots.txt</code> restrictions and in another (The Royal Borough of Kensington and Chelsea; RBKC) the site automatically blocks all bot requests (possibly a consequence of the <a href="https://www.rbkc.gov.uk/cyber-security-incident-faq" target="_blank">cyber attack</a> they suffered last year).</p>
+            <p class="blog-post-meta">For LAs that use <a class="figLink fig1_data_distance">distance measures</a> (often a tie-breaker when other criteria, including catchment areas, fail to differentiate), the vast majority use a straight line, but a few use walking distances. Brighton and Hove applies a random tie-break (in effect a mini lottery). A further seven LAs &ndash; East Riding, Wakefield, Liverpool, West Northamptonshire, Herefordshire, Cornwall and the Isles of Scilly &ndash; appear to hide this information behind <code>robots.txt</code> prohibitions. And, once again, there's the information black hole of RBKC. It's also interesting to see that LAs use a variety of <a class="figLink fig1_data_unit">distance units</a> in their school-level cut-off tables. This may seem like a minor inconsistency, but it does make distance criteria harder to compare across different authorities.</p>
+            <p class="blog-post-meta">Since 2013 LAs have not been required to coordinate <a class="figLink fig1_data_inyear">in-year moves</a> (ie, changes of school outside the usual September intake), so a mixed picture has developed. Most, shown in green, coordinate this for some schools (typically LA-maintained ones but not academies) and some have washed their hands of it entirely (orange). Less than a third continue to centralise the process and offer families a single point of contact (blue).</p>
+            <p class="blog-post-meta">(Use the menu below to switch between measures. Hover over an LA to see its value. See the notes below the map for further details.)</p>
+
+            <!-- Figure 1 start -->
+            <div class="sdFig">
+              <div class="figTitle"><a id="figure1"></a>Figure 1: How school admissions work in each of England's 153 local authorities (2026 entry)</div>
+              <!-- Figure 1 control form -->
+              <div><form class="form-inline"><fieldset><div>
+                <label for="fig1_data"><small>Show:&nbsp;</small></label>
+                <select id="fig1_data">
+                  <option value="regime" selected>Admissions regime</option>
+                  <option value="distance">How distance is measured</option>
+                  <option value="unit">Distance unit</option>
+                  <option value="inyear">Who runs in-year moves</option>
+                  <option value="fsm">Free school meals auto-enrolment</option>
+                  <option value="portal">Application portal</option>
+                  <option value="cutoff">Publishes last year's cut-off distances</option>
+                  <option value="alloc">Publishes allocation data</option>
+                  <option value="opendays">Publishes an open-days list</option>
+                </select>
+              </div></fieldset></form></div>
+              <!-- Figure 1 div -->
+              <div id="fig1" style="width:750px;max-width:100%;"></div>
+              <div class="figFootnote">
+                <div><strong>Sources:</strong> Local authority websites (crawled September 2026); SchoolDash analysis.</div>
+                <div><strong>Notes:</strong> One hexagon per education authority, placed based on the median location of its state schools. Admissions regime: dark green means the LA runs a catchment scheme for its community and voluntary-controlled schools; light green means catchments are used at some schools only (often academies or faith schools); blue means places are allocated mainly by distance. Hatching marks areas with grammar schools, and a dot marks areas where at least one school uses a lottery or fair banding. These features can overlap, and LA-level rules apply to maintained schools, while academies and faith schools set their own. How distance is measured refers to the LA's own tie-break rule. Distance units are those used in the LA's published tables of last year's cut-off distances. Free school meals: &quot;auto-enrols&quot; means the LA uses benefits data to award meals without an application; &quot;renews&quot; means only existing claims are rechecked automatically. Application portals are identified from the web addresses to which LAs send parents. Allocation data means an offer-day summary or per-school figures for applications, offers or cut-off distances. An open-days list must be compiled by the LA itself. Grey ("Not found") means we did not find the information on the LA's website, not necessarily that it isn't published there. Black means the LA's website blocks crawlers.</div>
+              </div>
+            </div>
+            <!-- Figure 1 end -->
+
+            <p class="blog-post-meta">Still on <a href="#figure1">Figure 1</a>, LAs also differ in whether they treat free school meals <a class="figLink fig1_data_fsm">(FSM) entitlements</a> as opt-in or opt-out. About a quarter auto-enrol all eligible children (blue), another quarter (green) automatically renew existing claims but require new claimants to apply, and the rest either require all families to apply (orange) or are unclear from the information we were able to access (grey). On an even wonkier front, we can see the different <a class="figLink fig1_data_portal">application portal</a> platforms used across the country. London boroughs use <a href="https://www.eadmissions.org.uk/" target="_blank">eAdmissions</a>, while the rest of the country is mostly split between <a href="https://www.theaccessgroup.com/en-gb/products/synergy/" target="_blank">Synergy</a>, <a href="https://www.mrisoftware.com/uk/resources/simplifying-school-admissions-with-mri-education/" target="_blank">Citizen Portal</a> and <a href="https://www.systemc.com/local-government/liquidlogic-education-case-management/" target="_blank">Liquidlogic</a>.</p>
+            <p class="blog-post-meta">Our AI system also looked for school offer <a class="figLink fig1_data_cutoff">cut-off distances</a> (found for about two-thirds of LAs), <a class="figLink fig1_data_alloc">allocation statistics</a> (found for over 80%) and <a class="figLink fig1_data_opendays">lists of school open days</a> (found for only just over a third, with another third explicitly instructing users to check individual school websites instead).</p>
+            <p class="blog-post-meta"></p>
+            <p class="blog-post-meta">Is all the information in <a href="#figure1">Figure 1</a> completely correct? Highly unlikely. Is it comprehensive? Definitely not. What we are showing is a bot's-eye view of the school admissions landscape. This seems to correspond fairly well with reality, which is reassuring. But where there are errors or omissions, it's almost certainly not a question of simply building a better bot: LAs &ndash; as well as schools and other organisations &ndash; need to make sure that the information they publish is readily accessible not only to humans but also to our new AI assistants.</p>
+            <p class="blog-post-meta">So let's take a deeper look at how helpful these websites are being to AI.</p>
+
+            <p class="blog-post-meta">&nbsp;</p>
+            <p class="blog-post-meta"><strong>What the bot saw</strong></p>
+
+
+            <p class="blog-post-meta"><a href="#figure2">Figure 2</a> shows the quantity and visibility of the information provided on each LA website from the perspective of our AI system. As described above, Kensington and Chelsea (RBKC, red) blocks all bot requests, so isn't even a participant in this exercise. Our overall <a class="figLink fig2_data_score">AI-friendliness score</a> combines a measure of how much information is published with a measure of its availability to provide a summary score from 0 to 10. The median is an admirable 8, but only 10 LAs score full marks: Blackburn with Darwen, Bolton, Buckinghamshire, Calderdale, Manchester, Medway, Southampton, Sutton, Wandsworth and York. At the bottom of the list are Cambridgeshire, Cornwall, Isles of Scilly, Peterborough, South Gloucestershire and West Northamptonshire (all 3), followed by Bristol, Cheshire East, Dudley, Havering and Wakefield (all 4). These LAs usually end up with low scores because of highly restrictive <code>robots.txt</code> rules or other barriers to bots.</p>
+            <p class="blog-post-meta">Disaggregating this measure into its two component scores, the first of these rates <a class="figLink fig2_data_published">the range of information</a> published (see notes below the map for details). Over 90% of LAs publish a school list, well over 80% provide admission numbers and at least some allocation data. But a third give no cut-off distances even though this is arguably one of the most useful pieces of information for any family choosing a school. Less than 40% publish lists of school open days.</p>
+            <p class="blog-post-meta">The other half of the overall score is <a class="figLink fig2_data_readable">how readable</a> the content is to AI. In many cases we were able to find links to relevant information, but <code>robots.txt</code> or other anti-bot measures prevented our system from accessing it.</p>
+            <p class="blog-post-meta">(Use the menu below to switch between measures. Hover over an LA to see its value.)</p>
+
+            <!-- Figure 2 start -->
+            <div class="sdFig">
+              <div class="figTitle"><a id="figure2"></a>Figure 2: How much of each LA's admissions information an AI assistant can read</div>
+              <!-- Figure 2 control form -->
+              <div><form class="form-inline"><fieldset><div>
+                <label for="fig2_data"><small>Show:&nbsp;</small></label>
+                <select id="fig2_data">
+                  <option value="score" selected>AI-friendliness score (0-10)</option>
+                  <option value="published">Published (0-5)</option>
+                  <option value="readable">Readable (0-5)</option>
+                  <option value="robots">Education URLs hidden by robots.txt</option>
+                  <option value="tier3">Pages needing a full browser</option>
+                  <option value="pdf">Facts that live in PDFs</option>
+                  <option value="dir">Crawlable school directory</option>
+                </select>
+              </div></fieldset></form></div>
+              <!-- Figure 2 div -->
+              <div id="fig2" style="width:750px;max-width:100%;"></div>
+              <div class="figFootnote">
+                <div><strong>Sources:</strong> Local authority websites (crawled September 2026); SchoolDash analysis.</div>
+                <div><strong>Notes:</strong> <em>Published</em> scores one point each for a school list, published admission numbers, last year's cut-off distances, allocation data, and an open-days list compiled by the LA. <em>Readable</em> scores one point each for: fewer than 10 education URLs hidden by the LA's own <code>robots.txt</code>; fewer than 100 hidden; fewer than 5% of pages needing a full web browser; less than half of the facts coming from PDFs; and a school list that a crawler can read, not just a search box or map. Microsoft's blanket <code>robots.txt</code> on SharePoint sites is not counted against LAs. "Not found" items count as zero, so a low <em>Published</em> score can partly reflect what our crawler could reach. Red = the LA's website blocks crawlers outright.</div>
+              </div>
+            </div>
+            <!-- Figure 2 end -->
+
+            <p class="blog-post-meta">Staying with <a href="#figure2">Figure 2</a>, we can further unpack the components of the <em>Readable</em> measure. <a class="figLink fig2_data_robots">Education URLs hidden by <code>robots.txt</code></a> counts the number of education web pages and documents we found on the LA's public website that its own <code>robots.txt</code> file tells bots not to read. This is the single biggest obstacle to AI assistants. Other barriers include <a class="figLink fig2_data_tier3">pages that can only be read with a full web browser</a>, <a class="figLink fig2_data_pdf">information contained in PDFs</a>, and <a class="figLink fig2_data_dir">school directories hidden behind search boxes or maps</a>.</p>
+            <p class="blog-post-meta"><a href="#figure3">Figure 3</a> plots each LA by its two component scores. Since they barely correlate with each other (r ≈ 0.1), we end up with a wide range of situations. Some LAs publish a lot but make it hard for an AI system to reach (eg, Salford and Barnet, where <code>robots.txt</code> hides more than 100 education pages each). Others have bot-accessible sites, but we found relatively little of the key admissions information we sought. That group comes with a caveat: in several cases we later found that the information was there, but our system had failed to find it. Then there are LAs that score poorly on both components (eg, Cambridgeshire, Peterborough and Cornwall). Here we can't say how much they really publish, because <code>robots.txt</code> rules or bot defences hide much of their admissions material from us — in Peterborough's case including its own allocation statistics. And finally those that score full marks on both (Calderdale and Wandsworth, among others).</p>
+            <p class="blog-post-meta">(Hover over a dot to see the LA and its scores.)</p>
+
+            <!-- Figure 3 start -->
+            <div class="sdFig">
+              <div class="figTitle"><a id="figure3"></a>Figure 3: Published versus Readable: four kinds of LA website</div>
+              <!-- Figure 3 div -->
+              <div id="fig3" style="width:750px;max-width:100%;"></div>
+              <div class="figFootnote">
+                <div><strong>Sources:</strong> Local authority websites (crawled September 2026); SchoolDash analysis.</div>
+                <div><strong>Notes:</strong> One dot per LA, placed by its <em>Published</em> and <em>Readable</em> scores (see Figure 2 for how each is scored); dots with the same pair of scores are grouped within their cell. Dashed lines mark a score of 4 out of 5, which separates the four groups. Kensington and Chelsea is omitted because its website blocks crawlers outright. An LA's position on the <em>Published</em> axis is a lower bound when it blocks bots because blocking can result in an underestimate of how much is published and push it towards the 'Empty shelf' quadrant.</div>
+              </div>
+            </div>
+            <!-- Figure 3 end -->
+
+            <p class="blog-post-meta">To repeat: the fact that we couldn't find certain information on particular LA websites doesn't necessarily mean that it was genuinely absent. So take this analysis not as definitive, but as a first pass and a provocation to think about such things. Over time we will improve our system, and we ask that the providers of this information up their game too &ndash; because we're all serving a common cause.</p>
+            <p class="blog-post-meta">The AI-accessibility of LA websites is undoubtedly a subject of niche interest. But such nerdery is rapidly becoming a key determinant of whether or not we will have an informed and empowered population. In a <a href="https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/media-literacy-research/adults/adults-media-use-and-attitudes-2026/adults-media-use-and-attitudes-2026-report.pdf" target="_blank">report</a> published earlier this year (based on fieldwork conducted in late 2025), Ofcom found that 54% of UK adults used AI tools such as ChatGPT, Copilot or Gemini, up from 31% a year earlier. We don't know of any research into their use in choosing schools, but a recent <a href="https://eab.com/about/newsroom/press/2026-parent-survey/" target="_blank">survey</a> of parents in the US found that 57% used AI applications to inform university choice. To ignore the increasing reliance we are placing on these tools and the kinds of disparities described here is to invite yet another form of educational and social inequality. Of course, similar issues apply well beyond schools, reaching across all aspects of local government and beyond.</p>
+            <p class="blog-post-meta">As always, we welcome your comments: <a href="/cdn-cgi/l/email-protection#197f7c7c7d7b787a72596a7a717676757d786a71377a7674266a6c7b737c7a6d244a7a717676755d786a713c2b297f7c7c7d7b787a72" target="_blank" class="alert-link"><span class="__cf_email__" data-cfemail="7d1b1818191f1c1e163d0e1e15121211191c0e15531e1210">[email&#160;protected]</span></a>.</p>
+
+            <p class="blog-post-meta">&nbsp;</p>
+            <p class="blog-post-meta"><small><strong>Footnotes:</strong></small></p>
+            <ol class="blogFootnote">
+              <li><small><a id="footnote1"></a>In mid-September we crawled the websites of all 153 English LAs, obeying <code>robots.txt</code> files (which specify where crawlers may and may not go) and leaving gaps of at least several seconds between requests to the same site (to avoid overloading it). Some websites require a 'real' web browser to render the pages, in which case our crawler used one, but it never tried to solve CAPTCHAs or claimed to be human. Rather than downloading everything, it followed the most promising links first, scoring them on words like &quot;admissions&quot;, &quot;catchment&quot; and &quot;allocation&quot;, and stopped at 3,000 pages per LA (increased to 4,000 for three of the biggest). The final cache contained about 154,000 pages and documents. We then converted these to plain text and picked the most relevant pages for each topic (applications, oversubscription criteria, allocations, appeals, transport, free school meals, SEND and individual schools) using a rules-based approach supplemented by additional LLM and human checking. The resulting text was sent to <code>claude-sonnet-4-5</code> via <a href="https://platform.claude.com/docs/en/build-with-claude/batch-processing" target="_blank">Anthropic's batch API</a> for extraction of salient facts. Every fact had to come with a verbatim quote from its source and an automated checker threw out any whose quote couldn't be found (removing ~5%). The remaining facts were fed back to the LLM, which wrote them up as LA-specific briefings for <em>The Schools Guru</em> to consult. The results presented here are based on the filtered lists of facts compiled for each LA along with further analyses and data refinements.</small></li>
+            </ol>
+
+            <div>&nbsp;</div>
+
+          </div><!-- /.blog-post -->
+
+          <div>&nbsp;</div>
+
+          <nav>
+            <ul class="pager">
+              <li><a href="blog-2610.html">Previous</a></li>
+              <li class="disabled"><a href="#">Next</a></li>
+            </ul>
+          </nav>
+
+        </div><!-- /.blog-main -->
+
+        <div class="col-md-3 col-md-offset-1 blog-sidebar">
+          <div class="sidebar-module sidebar-module-inset">
+            <h4>About</h4>
+            <p>This is the SchoolDash blog, where we write about some of our projects and other things that spark our interest.</p>
+            <p><a href="#">Blue links</a> take you to other parts of the page, or to other web pages. <a class="figLink" href="#">Red links</a> control the figures to show you what we're talking about.</p>
+          </div>
+          <div class="sidebar-module">
+            <h4>Archives</h4>
+            <ol class="list-unstyled">
+              <li>December 2026</li>
+              <li><a href="blog-2610.html">October 2026</a></li>
+              <li><a href="blog-2609.html">September 2026</a></li>
+              <li><a href="blog-2608.html">August 2026</a></li>
+              <li><a href="blog-2606.html">June 2026</a></li>
+              <li><a href="blog-2605.html">May 2026</a></li>
+              <li><a href="blog-2604.html">April 2026</a></li>
+              <li><a href="blog-2512.html">December 2025</a></li>
+              <li><a href="blog-2511.html">November 2025</a></li>
+              <li><a href="blog-2510.html">October 2025</a></li>
+              <li><a href="blog-2509.html">September 2025</a></li>
+              <li><a href="blog-2508.html">August 2025</a></li>
+              <li><a href="blog-2507.html">July 2025</a></li>
+              <li><a href="blog-2506.html">June 2025</a></li>
+              <li><a href="blog-2504.html">April 2025</a></li>
+              <li><a href="blog-2411.html">November 2024</a></li>
+              <li><a href="blog-2410.html">October 2024</a></li>
+              <li><a href="blog-2406.html">June 2024</a></li>
+              <li><a href="blog-2404.html">April 2024</a></li>
+              <li><a href="blog-2403.html">March 2024</a></li>
+              <li><a href="blog-2402.html">February 2024</a></li>
+              <li><a href="blog-2311.html">November 2023</a></li>
+              <li><a href="blog-2310.html">October 2023</a></li>
+              <li><a href="blog-2306.html">June 2023</a></li>
+              <li><a href="blog-2305.html">May 2023</a></li>
+              <li><a href="blog-2304.html">April 2023</a></li>
+              <li><a href="blog-2303.html">March 2023</a></li>
+              <li><a href="blog-2302.html">February 2023</a></li>
+              <li><a href="blog-2301.html">January 2023</a></li>
+              <li><a href="blog-2212.html">December 2022</a></li>
+              <li><a href="blog-2211.html">November 2022</a></li>
+              <li><a href="blog-2210.html">October 2022</a></li>
+              <li><a href="blog-2209.html">September 2022</a></li>
+              <li><a href="blog-2208.html">August 2022</a></li>
+              <li><a href="blog-2206.html">June 2022</a></li>
+              <li><a href="blog-2204.html">April 2022</a></li>
+              <li><a href="blog-2202.html">February 2022</a></li>
+              <li><a href="blog-2201.html">January 2022</a></li>
+              <li><a href="blog-2112.html">December 2021</a></li>
+              <li><a href="blog-2111.html">November 2021</a></li>
+              <li><a href="blog-2110.html">October 2021</a></li>
+              <li><a href="blog-2108.html">August 2021</a></li>
+              <li><a href="blog-2107.html">July 2021</a></li>
+              <li><a href="blog-2105.html">May 2021</a></li>
+              <li><a href="blog-2102.html">February 2021</a></li>
+              <li><a href="blog-2101.html">January 2021</a></li>
+              <li><a href="blog-2011.html">November 2020</a></li>
+              <li><a href="blog-2010.html">October 2020</a></li>
+              <li><a href="blog-2008.html">August 2020</a></li>
+              <li><a href="blog-2007.html">July 2020</a></li>
+              <li><a href="blog-2006.html">June 2020</a></li>
+              <li><a href="blog-2005.html">May 2020</a></li>
+              <li><a href="blog-2004.html">April 2020</a></li>
+              <li><a href="blog-2003.html">March 2020</a></li>
+              <li><a href="blog-2001.html">January 2020</a></li>
+              <li><a href="blog-1912.html">December 2019</a></li>
+              <li><a href="blog-1911.html">November 2019</a></li>
+              <li><a href="blog-1908.html">August 2019</a></li>
+              <li><a href="blog-1907.html">July 2019</a></li>
+              <li><a href="blog-1904.html">April 2019</a></li>
+              <li><a href="blog-1903.html">March 2019</a></li>
+              <li><a href="blog-1901.html">January 2019</a></li>
+              <li><a href="blog-1811.html">November 2018</a></li>
+              <li><a href="blog-1810.html">October 2018</a></li>
+              <li><a href="blog-1808.html">August 2018</a></li>
+              <li><a href="blog-1807.html">July 2018</a></li>
+              <li><a href="blog-1804.html">April 2018</a></li>
+              <li><a href="blog-1801.html">January 2018</a></li>
+              <li><a href="blog-1711.html">November 2017</a></li>
+              <li><a href="blog-1710.html">October 2017</a></li>
+              <li><a href="blog-1707.html">July 2017</a></li>
+              <li><a href="blog-1706.html">June 2017</a></li>
+              <li><a href="blog-1705.html">May 2017</a></li>
+              <li><a href="blog-1703.html">March 2017</a></li>
+              <li><a href="blog-1612.html">December 2016</a></li>
+              <li><a href="blog-1610.html">October 2016</a></li>
+              <li><a href="blog-1609.html">September 2016</a></li>
+              <li><a href="blog-1608.html">August 2016</a></li>
+              <li><a href="blog-1607.html">July 2016</a></li>
+              <li><a href="blog-1606.html">June 2016</a></li>
+              <li><a href="blog-1605.html">May 2016</a></li>
+              <li><a href="blog-1604.html">April 2016</a></li>
+              <li><a href="blog-1603.html">March 2016</a></li>
+              <li><a href="blog-1601.html">January 2016</a></li>
+              <li><a href="blog-1512.html">December 2015</a></li>
+              <li><a href="blog-1511.html">November 2015</a></li>
+              <li><a href="blog-1510.html">October 2015</a></li>
+              <li><a href="blog-1509.html">September 2015</a></li>
+            </ol>
+          </div>
+        </div><!-- /.blog-sidebar -->
+
+      </div><!-- /.row -->
+
+      <!-- End of main page -->
+
+      <!-- Page footer -->
+      <div class="row">
+        <div class="col-md-12">
+          <div id="footerRow">
+            <p class="footerText" id="footerTextData"></p>
+            <p class="footerText" id="footerTextCopy">&nbsp;|&nbsp;Copyright &copy; 2026&nbsp;|&nbsp;</p>
+            <p class="footerText" id="footerTextCode"></p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <!-- End of Boostrap container -->
+
+    <!-- Code to render figures and associated functionality once the rest of the page has loaded -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript" src="figs/20261220_fig1.min.js"></script>
+    <script type="text/javascript" src="figs/20261220_fig2.min.js"></script>
+    <script type="text/javascript" src="figs/20261220_fig3.min.js"></script>
+    <script type="text/javascript" src="figs/20261220_fig4.min.js"></script>
+    <script type="text/javascript" src="figs/20261220_fig5.min.js"></script>
+    <script type="text/javascript" src="figs/20261220_fig6.min.js"></script>
+    <script type="text/javascript" src="figs/20261220_fig7.min.js"></script>
+    <script type="text/javascript" src="figs/20261220_fig8.min.js"></script>
+    <script type="text/javascript" src="figs/20261220_fig9.min.js"></script>
+    <script type="text/javascript" src="figs/20261220_fig10.min.js"></script>
+    <script type="text/javascript" src="figs/20261215_data.min.js"></script>
+    <script type="text/javascript" src="figs/20261215_lib.min.js"></script>
+    <script type="text/javascript" src="figs/20261215_fig1.min.js"></script>
+    <script type="text/javascript" src="figs/20261215_fig2.min.js"></script>
+    <script type="text/javascript" src="figs/20261215_fig3.min.js"></script>
+
+    <!-- Insert data and code dates into footer -->
+    <script type="text/javascript" src="code/schooldash-footer.min.js"></script>
+
+  </body>
+
+</html>

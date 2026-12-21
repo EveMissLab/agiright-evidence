@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000656",
+  "url": "https://www.schooldash.com/blog-2612.html",
+  "capturedAt": "2026-12-21T10:07:15Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html",
+    "bytes": 77085,
+    "sha256": "70c16d88145b4025dbf8d939ce6ba74638fe4e98b89d91aec806415fbb6c832a",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.72",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "7B43B47F3BA6E4588ABFC9FE035781D8",
+      "status": 200,
+      "url": "https://www.schooldash.com/blog-2612.html",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 17620,
+      "afterScrollHeight": 17620,
+      "wantedHeight": 12000
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "69c0b1574cfd41c970b6c1c8aa6499efbc0b9373df7d0115ae6f2e1b2912e8e9",
+    "width": 1366,
+    "height": 12000,
+    "bytes": 2744341,
+    "format": "jpeg",
+    "truncated": true,
+    "feedClipped": false,
+    "firstLoadHeight": 17620,
+    "afterScrollHeight": 17620
+  },
+  "record": {
+    "capturedAt": "2026-12-21T10:07:15Z",
+    "url": "https://www.schooldash.com/blog-2612.html",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 77085,
+      "sha256": "70c16d88145b4025dbf8d939ce6ba74638fe4e98b89d91aec806415fbb6c832a"
+    },
+    "finalUrl": "https://www.schooldash.com/blog-2612.html",
+    "httpStatus": 200,
+    "title": "SchoolDash - Blog (December 2026)",
+    "rendered": {
+      "textChars": 48475,
+      "textSha256": "bcb83d2a14d93a678e3d36628087ac813a3784db3fb165ff47f827978a27dc79",
+      "htmlSha256": "23eec9b2c1f871901619d3163dacfc7ecf0b304eab63c673f53b2c3ae395e567"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "69c0b1574cfd41c970b6c1c8aa6499efbc0b9373df7d0115ae6f2e1b2912e8e9",
+      "width": 1366,
+      "height": 12000,
+      "bytes": 2744341,
+      "format": "jpeg",
+      "truncated": true,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.72)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

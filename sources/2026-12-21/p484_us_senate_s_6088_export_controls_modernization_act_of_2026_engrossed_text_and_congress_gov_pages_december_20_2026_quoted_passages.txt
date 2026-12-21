@@ -1,0 +1,71 @@
+Source: U.S. Congress, S. 6088, Export Controls Modernization Act of 2026 (engrossed Senate text at govinfo.gov, and the Congress.gov bill and cosponsors pages; read December 21, 2026)
+Addresses: https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm ; https://www.congress.gov/bill/119th-congress/senate-bill/6088 ; https://www.congress.gov/bill/119th-congress/senate-bill/6088/text ; https://www.congress.gov/bill/119th-congress/senate-bill/6088/cosponsors
+Fetched: govinfo_s6088_es.html: 2026-12-21 17:52 (Taipei) by script, 136,791 bytes, SHA-256 65b1216765305661b56204070921c3ed4b596a83ea1a5858b87d5ea105d832a6; cg_s6088_pages.txt: 2026-12-21 17:57 (Taipei) typed by hand from the page text returned by the connected Chrome, 1,120 bytes, SHA-256 b6178822c13ef2d95d08e31ad9d1215071305f616445eb6477145e879b052c48. Text extracted by script.
+Only the passages that the entries quote.
+
+- Export Controls Modernization Act of 2026
+- inserting
+- shall require a license for the export, reexport, or in-country transfer of a covered integrated circuit or a restricted integrated circuit to an entity that is located or headquartered in, or the ultimate parent company of which is headquartered in, a country of concern
+- covered integrated circuit
+- The Under Secretary may not issue a general license for the purpose of fulfilling the license requirement in paragraph (1).
+- shall include a certification with necessary supporting data submitted as part of the license application
+- aggregate shipments of the covered integrated circuit to the People's Republic of China and Macau will be not more than 50 percent of the total covered integrated circuits shipped to customers for end use in the United States of that covered integrated circuit
+- American Artificial Intelligence Victory Strategy
+- shall deny all licenses for the export, reexport, or in-country transfer of a restricted integrated circuit
+- under a presumption of denial
+- access on a purposeful, knowing, reckless, or negligent basis to a covered integrated circuit or restricted integrated circuit
+- access includes access through a network connection, such as through the internet or a cloud computing service
+- including the Hong Kong and Macau Special Administrative Regions
+- not designed or marketed for use in a data center
+- a total processing performance of 21,000 or more or a total DRAM bandwidth of 6,500 gigabytes per second or more
+- all key chokepoint semiconductor manufacturing equipment and all covered facilities located in countries of concern
+- continued delay would materially undermine the national security of the United States
+- cover substantial aspects of the controls otherwise required
+- Nothing in this section may be construed to direct the Under Secretary
+- This section shall cease to have effect beginning on the date that is five years after the date of the enactment of this Act.
+- covered nation
+- implementing chip security mechanisms will improve enforcement of export control laws of the United States
+- chip security mechanism
+- software-, firmware-, or hardware-enabled security mechanism or a physical security mechanism
+- determines can verifiably demonstrate with significant confidence that the covered integrated circuit product has not been illegally diverted to a destination of concern
+- ping-based location verification through a trusted landmark server utilizing secure software- or firmware-enabled mechanisms
+- may hinder the capability or functionality of a covered integrated circuit product, such as a kill switch or geofencing mechanism
+- meaningfully undermine the cybersecurity of the covered integrated circuit product
+- that requires physical changes to hardware
+- shall require any covered integrated circuit product that is exported, reexported, or in-country transferred to or within a foreign country to be secured by a chip security mechanism
+- to the extent consistent with the recommendations
+- using techniques that are feasible and appropriate on such date of enactment
+- fails to confirm that a covered integrated circuit product has not been illegally diverted to a destination of concern
+- poses an undue burden on United States competitiveness
+- shall be deemed a violation of the Export Control Reform Act of 2018
+- striking
+- $300,000
+- $1,200,000
+- twice the value of the transaction
+- four times the value of the transaction
+- the Secretary should make a licensing decision and notify the applicant of such decision
+- station not less than 30 export control officers at United States diplomatic or consular posts
+- BLOCKING LARGE-SCALE ADVERSARIAL DISTILLATION EFFORTS
+- protected capabilities
+- authorized model training practices that adhere to the terms of service or are otherwise consistent with contractual terms set by the owners of closed-source artificial intelligence models are a legitimate research method
+- fraudulent account network providers
+- have benefitted from activities of entities acting as fraudulent account network providers
+- voluntarily, quickly, and confidentially
+- AI Model Extraction Attackers List
+- as having conducted or directed model extraction attacks in the past year
+- notice of the proposed designation, a summary of the supporting evidence, and a reasonable opportunity to respond, subject to the protection of classified and confidential information
+- knowingly and materially facilitates a model extraction attack or an attempt to conduct such an attack
+- the unauthorized, industrial-scale extracting of the capabilities of a closed-source artificial intelligence model to replicate, develop, train, or improve another artificial intelligence model
+- industrial-scale
+- that specifically prohibit the use of model outputs or interactions to replicate, develop, train, or improve another artificial intelligence model
+- a violation of such terms, conditions, or restrictions alone shall not constitute a model extraction attack
+- Industrial-scale
+- systematic extraction activity that significantly exceeds the scale or scope of legitimate research or development activities
+- otherwise conducted within a permitted exception or the express authorization of the owner
+- model training activities, such as for academic research, cybersecurity testing (including independent benchmarking, safety, and security research), or evaluations of artificial intelligence model capabilities
+- sufficient to authorize or restrict third-party access to, use of, extraction from, or reproduction of the model
+- Sponsor: Sen. Cotton, Tom [R-AR] (Introduced 12/20/2026)
+- Senate - 12/20/2026 Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.
+- This bill has the status Passed Senate
+- CBO Cost Estimates [0]
+- A summary is in progress.

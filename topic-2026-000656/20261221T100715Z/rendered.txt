@@ -1,0 +1,928 @@
+Home
+ Blog
+ Stories
+ Dashboards
+ Insights
+ About
+What schools and colleges say about AI
+
+20th December 2026 by Timo Hannay [link]
+
+Update 20th December 2026: See also this coverage from the Financial Times.
+
+It doesn't take a superintelligence to work out that AI1 is having a profound effect on our world. Having mastered the once distinctly human crafts of mathematical research, computer coding and self-glorifying LinkedIn profiles, it is set to disrupt many other domains, not least education. In response, we see parliamentary enquiries; guideline updates and addenda; proposed changes to school curricula and qualifications; not to mention calls for safety certificates and an AI policy in every school.
+
+But none of this tells us much about what's actually happening in schools, so we decided to take a look. How? By using AI of course. Specifically, by having it analyse relevant documents from school and college websites.
+
+In summary, we found that:
+
+Most secondary schools and colleges in England (88%) mentioned AI on their websites, but only about a third (32%) did so substantively, with their own policies, rules, guidance or activities. Colleges (both sixth-form and FE) led (56%), while special schools trailed (21%).
+Fewer than one in four (23%) had a standalone AI policy. More often, AI appeared in other policies, especially those to do with safeguarding or exams.
+Where schools took a position, they overwhelmingly allowed students to use AI, though usually with conditions. Outright bans were very rare (under 1%).
+Safeguarding and assessment dominated: 70% mentioned AI-related risks to children, led by deepfakes and sexual imagery. Most AI policies set rules for AI in assessed work.
+The tone was mostly balanced or procedural. Few institutions were overtly enthusiastic (4%) or alarmed (7%).
+Schools with more disadvantaged pupils published less about AI (24% in the top third by FSM2 had substantive AI coverage, versus 38% in the bottom third), but were just as likely to mention it in the curriculum. The North East and Yorkshire lagged other regions even after allowing for their high FSM rates.
+More than a third of state schools' AI policies came from their parent trusts, while the policies of most independent schools or state colleges were their own.
+Microsoft Copilot was the tool most often named as being used. State and special schools warned about ChatGPT more often than they suggested using it.
+
+For further details, read on.
+
+ 
+
+Computer users
+
+We crawled the websites of all 6,349 registered secondary schools and colleges (sixth-form and further education) in England. These included both state and independent institutions, as well as both mainstream and special ones. Most of this took place in late October 2026 and resulted in a cache of about 2.73 million pages and documents, with just over 600 further pages topped up in early December 2026. So the results that follow represent a snapshot during the 2026 autumn term. (For more details on a slightly earlier implementation of more or less the same method, please see our June 2026 report on school enrichment activities.)
+
+Not every school or college website yielded useful information. Furthermore, even for institutions that provided plenty of pages or documents, our failure to find mentions of certain AI-related activities doesn't necessarily mean that they weren't taking place (though at the very least it could be an indication that whatever information does exist is hard to find). For 638 (10.0%) of institutions no AI-related terms were found. Of these, 50 yielded no text at all (the whole website was blocked to crawlers, otherwise unreachable or apparently empty), while the other 588 provided text content that contained no AI terms that we could find.
+
+For the other 5,711 institutions, we programmatically assembled dossiers containing the main AI-related content. This was picked using the 'embeddings similarity'3 to nine AI sub-topics (policy, assessment, student rules, safety, parents, teaching, staff, strategy, courses), plus passages within 1,500 characters of AI-related keywords found in other documents. The dossiers were passed to a large language model (LLM; specifically claude-sonnet-5-5), along with instructions about what information to extract in the form of a prompt containing a series of rubrics. (The more powerful but more expensive claude-opus-5-5 model was tested too, but produced very similar accuracy. The cheaper claude-haiku-5-5 model was also tested, but had a significantly higher error rate.)
+
+ 
+
+What are you talking about?
+
+Figure 1 shows the proportions of schools and colleges that mentioned AI in either substantive or incidental ways. Among all schools and colleges (leftmost column; 6,349 institutions), 32% made substantive mentions (eg, AI-related policies or activities), 56% made only incidental references (eg, in the context of safeguarding or activities not specifically about AI)4, and 12% made essentially no mention.
+
+Note that those include special schools and colleges (second column), which tended to show lower rates of AI-related content. If we look only at mainstream state secondary schools (third column; 3,405), 33% made substantive mentions, 60% made incidental mentions, and only 8% made no mention. For mainstream independent schools and colleges (fourth column; 1,007), 40% made substantive mentions, only 47% made incidental mentions, and 13% made no mention at all. Finally, for mainstream state colleges (rightmost column; 172 FE and 124 sixth-forms), 56% made substantive mentions, 42% made incidental mentions, and only 2% made no mention at all.
+
+Thus colleges talked about AI more than schools; and state schools were less likely to talk about it substantively than independent ones, though they were also less likely not to mention it at all. The bottom line: most schools mentioned AI on their websites, but not substantively, while a majority of colleges did have substantive content.
+
+(Hover over the columns to see corresponding values.)
+
+Figure 1: Proportions of secondary school and college websites mentioning AI
+All
+Specialschools andcolleges
+Mainstreamstate schools
+Mainstreamind. schoolsand colleges
+Mainstreamstate colleges
+0
+20
+40
+60
+80
+100
+Proportion of institutions (%)
+0
+100
+Substantive
+Incidental
+Not at all
+Sample sizes: All 6,349; special schools and colleges 1,641; mainstream state schools 3,405; mainstream independent schools and colleges 1,007; mainstream state colleges 296.
+Sources: School and college websites; SchoolDash analysis.
+
+Figure 2 shows how institutions deemed to have substantive mentions of AI break down by the kinds of mentions found. Across all institutions, only about half of those with substantive mentions (17% of all institutions) had a standalone policy, but most mentioned AI in other policies, as safeguarding risks, with regard to assessment, or in the context of curriculum or activities. Broadly similar patterns applied across special schools and colleges, mainstream state schools, mainstream independent schools and colleges, and mainstream state colleges. Dedicated AI clubs were rare: just 34 institutions (0.5%) mentioned one. About 8% described other AI enrichment, such as workshops, talks or coding and robotics activities (19% of state colleges), and 6% mentioned AI partnerships with outside organisations (20% of state colleges).
+
+(Use the menu below to switch between types of institution. Hover over the columns to see corresponding values.)
+
+Figure 2: Types of substantive AI content on school and college websites
+Show: 
+All
+Special schools and colleges
+Mainstream state schools
+Mainstream ind. schools and colleges
+Mainstream state colleges
+Anysubstantivemention
+StandaloneAI policy
+AI in otherpolicies
+AI as asafeguardingrisk
+AI inexams andassessment
+AI incurriculum,activitiesetc.
+Othercontentonly
+0
+10
+20
+30
+40
+50
+60
+Proportion of institutions (%)
+0
+60
+Note: Percentages are of all institutions in each group. The first column shows those whose websites mentioned AI substantively; the other columns show those that also have each type of content. An institution can appear in more than one of these columns, so they can sum to more than the first.
+Sample sizes: All 6,349; special schools and colleges 1,641; mainstream state schools 3,405; mainstream independent schools and colleges 1,007; mainstream state colleges 296.
+Sources: School and college websites; SchoolDash analysis.
+
+Figure 3 shows a similar breakdown for institutions classified as having only incidental mentions of AI. Across all institutions, a small proportion appeared to have an AI policy (though obviously not deemed substantive, usually because we found only references to a policy, not the policy itself). Notice that mainstream state schools in this group were much more likely to mention AI in the context of exams and assessment than mainstream independent schools and colleges were. This seems to reflect the common habit among state schools of hosting JCQ guidance, often with little else to complement it.
+
+(Use the menu below to switch between types of institution. Hover over the columns to see corresponding values.)
+
+Figure 3: Types of incidental AI content on school and college websites
+Show: 
+All
+Special schools and colleges
+Mainstream state schools
+Mainstream ind. schools and colleges
+Mainstream state colleges
+Anyincidentalmention
+StandaloneAI policy
+AI in otherpolicies
+AI as asafeguardingrisk
+AI inexams andassessment
+AI incurriculum,activitiesetc.
+Othercontentonly
+0
+10
+20
+30
+40
+50
+60
+Proportion of institutions (%)
+0
+60
+Note: Percentages are of all institutions in each group. The first column shows those whose websites mention AI only incidentally; the other columns show those that also have each type of content. An institution can appear in more than one of these columns, so they can sum to more than the first.
+Sample sizes: All 6,349; special schools and colleges 1,641; mainstream state schools 3,405; mainstream independent schools and colleges 1,007; mainstream state colleges 296.
+Sources: School and college websites; SchoolDash analysis.
+
+ 
+
+The state of secondaries
+
+This section will focus a bit more (though not exclusively) on mainstream state secondary schools. These represent the biggest category of institutions and probably the one that the largest number of readers are interested to learn about.
+
+Figure 4 shows how references to AI vary by the proportions of pupils eligible for free school meals (FSM) and by region. Schools in the top third by FSM made substantive references much less often, though they were just as likely to make some reference to AI. Among the regions, substantive mentions ranged from 18% in the North East and 25% in Yorkshire to about 40% in the East Midlands, East of England and South East. The North East also had the most schools with no mention at all (14%). These variations are only slightly explained by the different FSM rates in each region: the North East and Yorkshire still showed far fewer substantive mentions of AI even after allowing for their relatively high FSM rates.
+
+(Use the menu below to switch between FSM levels and regions. Click on the legend to show or hide categories. Hover over the columns to see corresponding values.)
+
+Figure 4: Proportions of mainstream state secondary school websites mentioning AI, by FSM level and region
+Show: 
+By free school meals (FSM) level
+By region
+All state secondary
+Low FSM
+Medium FSM
+High FSM
+0
+50
+100
+Proportion of schools (%)
+0
+100
+Substantive
+Incidental
+Not at all
+Note: FSM levels are thirds of mainstream state secondary schools by the proportion of pupils eligible for free school meals: low (below 21.2%), medium (21.2% to 34.5%) and high (34.5% or more). 13 schools with no FSM data are excluded from the FSM breakdown.
+Sample sizes: All 3,405. FSM: low 1,127; medium 1,133; high 1,132. Region: North East 167; North West 466; Yorkshire and The Humber 318; East Midlands 291; West Midlands 421; East of England 387; London 502; South East 515; South West 338.
+Sources: School websites; Department for Education; SchoolDash analysis.
+
+However, high-FSM schools didn't appear to be doing less with AI in the classroom. They were just as likely as other schools to mention AI in the curriculum (44% in each FSM tertile) and to describe AI training for staff (about 20%). The gap was in what they published: compared with low-FSM schools, they were less likely to have a standalone AI policy (18% versus 24%), to give students guidance on AI (44% versus 55%) or to set rules for AI in assessed work (45% versus 57%).
+
+There were some regional twists too. The North East, lowest on most measures, had the highest share of schools mentioning AI in the curriculum (54%). London was below average on substantive content (29% versus 33%), but led on clubs and enrichment (11% versus 8%) and was above average on staff training (23% versus 20%).
+
+Figure 5 shows the incidence of policies (aside from specific AI policies) that mentioned AI. Safeguarding policies that included AI were found for around half of mainstream state schools, with other policy types showing lower incidences. Mainstream independent schools and colleges showed only 12.7% for exams policies (versus 37.5% for state schools), relying more heavily on behaviour (20.8% versus 11.2%) and IT policies (17.4% versus 12.3%). Special schools and colleges seemed to place a greater emphasis on online safety, while for mainstream state colleges, exams and assessment policies were almost as common as safeguarding ones, with online safety and RSHE (Relationships, Sex and Health Education) policies hardly featuring at all. For many schools, this was the only form their AI policy took: 55% of mainstream state schools mentioned AI in other policies but had no standalone AI policy.
+
+(Use the menu below to switch between types of institution. Hover over the bars to see corresponding values.)
+
+Figure 5: Non-AI policies that mention AI
+Show: 
+All
+Special schools and colleges
+Mainstream state schools
+Mainstream ind. schools and colleges
+Mainstream state colleges
+Safeguarding, child protection
+Exams and assessment
+Online safety
+RSHE, RSE, PSHE
+Data protection, privacy
+Acceptable use, IT
+Behaviour, anti-bullying
+Teaching, learning, homework
+Mobile phones
+Staff conduct
+Other policies
+20
+40
+Proportion of institutions (%)
+0
+60
+Note: Percentages are of all institutions in each group. Bars show the proportions whose websites mention AI in each type of policy (other than AI policies themselves). An institution can appear in more than one bar. Policy types were assigned from policy titles using keyword rules. "Other" includes complaints, equality, SEND, mental health and careers policies.
+Sample sizes: All 6,349; special schools and colleges 1,641; mainstream state schools 3,405; mainstream independent schools and colleges 1,007; mainstream state colleges 296.
+Sources: School and college websites; SchoolDash analysis.
+
+Figure 6 shows the proportions of institutions we found to be issuing AI guidance to students, staff and parents. About half of mainstream state schools had guidance for students, with lower proportions for staff and parents. The other half of state schools provided no position on student use at all (45%, plus 6% with no AI mentions). Those that did state a position were overwhelmingly more likely to permit use of AI tools (almost always with conditions) than to restrict or ban them. Special schools and colleges were much less likely to extend guidance or permission to students, while mainstream independent schools and colleges were a bit more likely to provide them to staff (43% versus 40%). They were also notably less likely than state schools to give guidance to students (43% versus 51%) and parents (13% versus 23%). Mainstream state colleges were much more likely to provide guidance and permissions to students and staff. Across all groups, restrictions on student use accounted for only about 5% of institutions (4.7% to 6.2%); the differences were mainly about how many explicitly permitted AI use, not how many restricted it.
+
+(Use the menu below to switch between types of institution. Hover over the bars to see corresponding values.)
+
+Figure 6: AI guidance for students, staff and parents, and stances on AI use
+Show: 
+All
+Special schools and colleges
+Mainstream state schools
+Mainstream ind. schools and colleges
+Mainstream state colleges
+Guidance for students
+Guidance for staff
+Guidance for parents
+Student use permitted
+Student use restricted or banned
+Staff use permitted
+Staff use restricted or banned
+20
+40
+60
+Proportion of institutions (%)
+0
+70
+Note: Percentages are of all institutions in each group. An institution can appear in more than one bar. "Permitted" almost always means permitted with conditions (for example, with teacher permission or if acknowledged); "restricted or banned" includes outright bans, which are rare. Institutions whose websites state no position are not shown.
+Sample sizes: All 6,349; special schools and colleges 1,641; mainstream state schools 3,405; mainstream independent schools and colleges 1,007; mainstream state colleges 296.
+Sources: School and college websites; SchoolDash analysis.
+
+Around four in ten mainstream state schools (41%) referred to Department for Education guidance on AI, with 35% naming a specific DfE publication, often in the reference list of a safeguarding or data protection policy. One in five (20%) described AI training for staff, against 30% of independent schools and 32% of state colleges. Independent schools were also more likely to name someone responsible for AI, such as an AI lead (41% versus 28% of mainstream state schools). Fewer still mentioned AI in their strategy or development plan: 7.5% of mainstream state schools, but 37% of state colleges.
+
+Figure 7 shows the overall sentiment we ascribed to the information about AI provided by each school or college. Most were balanced or neutral (yellow hues), with only small proportions focused on either opportunities (green) or risks (red). In general, state colleges were more likely to be positive and less likely to be negative than state schools. Independent schools were more opinionated in both directions, though more often about risks than opportunities; they were much less likely than state schools to simply give a strictly neutral or procedural account. Special schools were the most likely to have no discernible position.
+
+(Click on the legend to show or hide categories. Hover over the columns to see corresponding values.)
+
+Figure 7: Overall tone of school and college websites towards AI
+All
+Specialschools andcolleges
+Mainstreamstate schools
+Mainstreamind. schoolsand colleges
+Mainstreamstate colleges
+0
+20
+40
+60
+80
+100
+Proportion of institutions (%)
+0
+100
+Opportunity-focused
+Balanced
+Neutral/procedural
+Threat-focused
+None discernible
+Note: Each institution is assigned one overall tone, based on its own wording about AI. "Opportunity-focused" emphasises benefits; "threat-focused" emphasises risks; "balanced" covers both; "neutral/procedural" sets out rules without expressing a view. "None discernible" includes institutions with no AI content of their own or no AI mention at all.
+Sample sizes: All 6,349; special schools and colleges 1,641; mainstream state schools 3,405; mainstream independent schools and colleges 1,007; mainstream state colleges 296.
+Sources: School and college websites; SchoolDash analysis.
+
+Figure 8 shows the nature of the AI-related safeguarding risks mentioned. For mainstream state schools, manipulated media, such as deepfakes, and sexual imagery were most commonly cited. The pattern was broadly similar for both special schools and colleges, and mainstream independent schools and colleges, but the rates of mentions were generally higher, especially for grooming and exploitation. Among mainstream state colleges, misinformation was their most cited risk of all (43%), ahead of deepfakes (37%); their rates for most other risks were lower, especially chatbots/companions (13%) and sexual imagery (28%).
+
+(Use the menu below to switch between types of institution. Hover over the bars to see corresponding values.)
+
+Figure 8: AI-related safeguarding risks mentioned on school and college websites
+Show: 
+All
+Special schools and colleges
+Mainstream state schools
+Mainstream ind. schools and colleges
+Mainstream state colleges
+Deepfakes, manipulated media
+Sexual imagery, abuse material
+Harmful, inappropriate content
+Misinformation, inaccuracy
+Chatbots, AI companions
+Bullying, harassment
+Grooming, exploitation
+Privacy, data
+Scams, fraud, phishing
+Over-reliance, loss of skills
+Cheating, plagiarism
+20
+40
+Proportion of institutions (%)
+0
+60
+Note: Percentages are of all institutions in each group. An institution can appear in more than one bar. The 11 most common specific risk categories are shown; mentions of AI risks in general terms only are not shown.
+Sample sizes: All 6,349; special schools and colleges 1,641; mainstream state schools 3,405; mainstream independent schools and colleges 1,007; mainstream state colleges 296.
+Sources: School and college websites; SchoolDash analysis.
+
+Figure 9 shows a list of selected AI tools and the frequency with which they were mentioned as either being used (blue bars) or warned against or banned (red bars). In general, Microsoft Copilot was far more likely to be used than banned, while for ChatGPT, state and special schools were more likely to warn against it than to use it (though mentions of it might have been inflated by its status as the canonical chatbot). Special schools and colleges displayed the highest degrees of overall restriction (least blue, most red), while mainstream state colleges showed the lowest restrictions (most blue, least red). Other institution types came somewhere in between.
+
+(Use the menu below to switch between types of institution. Click on the legend to show or hide categories. Hover over the bars to see corresponding values.)
+
+Figure 9: AI tools named on school and college websites
+Show: 
+All
+Special schools and colleges
+Mainstream state schools
+Mainstream ind. schools and colleges
+Mainstream state colleges
+Microsoft Copilot
+ChatGPT
+Google Gemini
+NotebookLM
+TeachMate AI
+Century Tech
+Claude
+Snapchat My AI
+Character.AI
+5
+10
+15
+20
+Proportion of institutions (%)
+0
+25
+Named as used
+Warned or banned
+Note: Percentages are of all institutions in each group. "Named as used" means the website describes the tool as used or approved by the institution; "warned or banned" means it is named in a warning or prohibition. Some institutions do both. The most commonly named tools are shown. These figures are indicative: tools are sometimes named only as examples.
+Sample sizes: All 6,349; special schools and colleges 1,641; mainstream state schools 3,405; mainstream independent schools and colleges 1,007; mainstream state colleges 296.
+Sources: School and college websites; SchoolDash analysis.
+
+Though not shown in the figure, about one in five mainstream state secondary schools (19%) mentioned measures to detect AI misuse. This mostly meant teachers spotting work that seems out of character, sometimes supported by unspecified AI-detection software. Specific AI detectors were rarely named: Turnitin appeared on fewer than 2% of state school websites and GPTZero on less than 1%, with others such as Copyleaks and Pangram cropping up only a handful of times.
+
+ 
+
+Inside the policies
+
+Figure 2 showed that 17% of institutions had both substantive AI content and a standalone AI policy. But more had a policy: 23% (1,460) of all schools and colleges, ranging from 22% of mainstream state schools to 30% of state colleges. For 652 of these, we could see only the policy's name, typically in a list of documents, not its contents, which is why more than half of them fell into the incidental group (Figure 3). However, we were able to read 808 AI policies, and the rest of this section looks at those.
+
+Figure 10 shows who wrote them. Overall, 44% were in the institution's own words and 28% were trust policies, with most of the rest based on templates or other bodies' text. Mainstream state schools stood out: slightly more of their policies came from their trust (37%) than were written by the school itself (36%). By contrast, 71% of independent schools' policies and 86% of state colleges' policies were their own.
+
+(Click on the legend to show or hide categories. Hover over the columns to see corresponding values.)
+
+Figure 10: Who wrote the AI policy?
+All
+Specialschools andcolleges
+Mainstreamstate schools
+Mainstreamind. schoolsand colleges
+Mainstreamstate colleges
+0
+20
+40
+60
+80
+100
+Proportion of AI policies (%)
+0
+100
+Own wording
+Trust policy
+Adapted template
+Template or copied
+Unclear
+Note: Percentages are of institutions whose standalone AI policy we could read, not of all institutions. "Trust policy" is a multi-academy trust's (or other group's) policy applied to the institution. "Adapted template" is a model policy edited to fit; "template or copied" is a model policy, or another body's text, reused largely unchanged.
+Sample sizes: All 808; special schools and colleges 160; mainstream state schools 478; mainstream independent schools and colleges 126; mainstream state colleges 44.
+Sources: School and college websites; SchoolDash analysis.
+
+Policies were generally permissive: 76% allowed students to use AI (almost always with conditions), compared with 34% of other institutions with AI content, and only five institutions with a readable policy banned student use outright. They were written mainly for staff (88%) and students (86%); only 15% were addressed to parents.
+
+Most institutions with a readable AI policy dealt with assessment: 79% set out rules for using AI in assessed work, against 40% of the other 4,903 institutions whose websites mentioned AI. The commonest rules were that work must be the student's own (37%), that AI was banned in some or all assessments (35%), that JCQ or exam-board rules applied (33%) and that any AI use must be acknowledged (31%). Nearly three quarters (73%) specified what would happen if AI was misused, whether for cheating or bullying. This most often meant sanctions under the behaviour policy (around 40%) or treatment as exam malpractice (about a third). Special schools' policies were much less likely to cover assessment (53% against 85% for mainstream institutions).
+
+That's what things look like now, towards the end of 2026. But AI and its adoption are both moving quickly, and it will be fascinating to see how education policy and practice evolve. To emphasise again, the picture presented here is more like an impressionist painting than a high-resolution photograph. Though we tried hard to find every relevant web page, we surely missed some. And though LLMs are impressive, they make mistakes when compiling data. Then again, so do human web users and curators (and indeed authors5). So think of this as information retrieved by a phalanx of curious and eager, but fallible, users let loose on the web. Not that different, in other words, to what you or I might find there.
+
+We welcome your comments and questions: feedback@schooldash.com.
+
+ 
+
+Footnotes:
+
+By "AI", we mostly mean recent breeds of generative artificial intelligence (GenAI), particularly large language models (LLMs) and related technologies such as AI detectors.
+Eligibility for free school meals.
+A way to calculate the semantic similarity of documents. See this Wikipedia page for a concise description – or ask your favourite AI to explain it. 🤖
+The distinction between substantive and incidental is meaningful but somewhat subjective. "Substantive" indicates that the institution sets its own AI policies, rules, guidance, teaching or activities. "Incidental" means passing mentions only, such as AI in a list of online risks, a paragraph copied from official guidance, or a news item. In general, our classification tended to err towards incidental when in doubt. (We hand-checked a random sample of 60 institutions – 15 from each of four groups; in 14 of them, a human reader might have called "substantive" something the model called "incidental", while in only one case was the reverse true.) So the substantive proportions should be considered minimum values.
+Yes, this was written by a human. The typos are a dead giveaway.
+ 
+School ATLAS: AI Trawls Local Authority Sites
+
+15th December 2026 by Timo Hannay [link]
+
+It's autumn-cum-winter, which means that families all over England have been deciding on their primary and secondary school choices. And it's 2026, which means that many of them have been turning to artificial intelligence (AI) for help. But do AI applications even have access to all the necessary information to advise their users on such an important, if relatively arcane, topic? We sent our own AI tools on a mission to find out, and this post reports on their discoveries. In summary, we find that:
+
+Most local authority (LA) websites in England are currently fairly accommodating of AI bots: on our 0-10 scale of AI-friendliness, the median score was 8.
+But as so often with anything connected to education, there are huge variations in both the quantity and the accessibility of the information provided. Some LA websites are open but seem to publish little, others have reams of content but set rules that make it invisible to bots, and one refuses to cater to any AI requests at all.
+The information that is available reveals a patchwork of admissions regimes, as well as a wide variety of approaches to everything from catchment areas and distance measurements to in-year moves and FSM auto-enrolment. Needless inconsistency or devolution in action? You be the judge.
+
+Before diving into the details, a disclosure: we have our own dog in the 'AI schools adviser' fight. It's called The Schools Guru and forms part of our service for families at The Schools Guide. In fact, the analysis of LA website content presented here was originally conducted in order to provide The Schools Guru with information on admissions processes, open days, distance criteria, SEND provision and so on in order that it can better advise our users. The research presented here is effectively a by-product of that process, though we hope an informative and important one.
+
+The approach we took was not simply to ask our favourite chatbot to visit each LA website and report back. It was considerably more elaborate, testing the limits of what AI application developers can achieve while staying within practical, legal and ethical limits. So don't expect the same results from a request to ChatGPT. For a description of our methods, see Footnote 1. The mentions below of robots.txt are references to files on LA (and other) websites that tell bots where they may and may not go – injunctions that we took care to obey.
+
+ 
+
+Admissions regimes
+
+Figure 1 shows how LAs differ in their general approaches to school admissions. Looking at the overall admissions regime, around two-thirds of LAs use catchment or priority areas for at least some of their schools (dark and light green), while the other third use simple distance. 35 LAs have grammar schools (stripes), while nearly 50 use lotteries or banding (which allocates pupils of different abilities evenly across schools, shown here by black dots). In one case (Isles of Scilly) our crawler was unable to access the required information because of robots.txt restrictions and in another (The Royal Borough of Kensington and Chelsea; RBKC) the site automatically blocks all bot requests (possibly a consequence of the cyber attack they suffered last year).
+
+For LAs that use distance measures (often a tie-breaker when other criteria, including catchment areas, fail to differentiate), the vast majority use a straight line, but a few use walking distances. Brighton and Hove applies a random tie-break (in effect a mini lottery). A further seven LAs – East Riding, Wakefield, Liverpool, West Northamptonshire, Herefordshire, Cornwall and the Isles of Scilly – appear to hide this information behind robots.txt prohibitions. And, once again, there's the information black hole of RBKC. It's also interesting to see that LAs use a variety of distance units in their school-level cut-off tables. This may seem like a minor inconsistency, but it does make distance criteria harder to compare across different authorities.
+
+Since 2013 LAs have not been required to coordinate in-year moves (ie, changes of school outside the usual September intake), so a mixed picture has developed. Most, shown in green, coordinate this for some schools (typically LA-maintained ones but not academies) and some have washed their hands of it entirely (orange). Less than a third continue to centralise the process and offer families a single point of contact (blue).
+
+(Use the menu below to switch between measures. Hover over an LA to see its value. See the notes below the map for further details.)
+
+Figure 1: How school admissions work in each of England's 153 local authorities (2026 entry)
+Show: 
+Admissions regime
+How distance is measured
+Distance unit
+Who runs in-year moves
+Free school meals auto-enrolment
+Application portal
+Publishes last year's cut-off distances
+Publishes allocation data
+Publishes an open-days list
+Council-wide catchments
+71
+Catchments at some schools only
+28
+Distance decides
+52
+Not found
+1
+Site blocks crawlers
+1
+Grammar schools in area
+35
+Lottery or banding at some schools
+46
+City
+Camden
+Greenwich
+Hackney
+H&F
+Islington
+RBKC
+Lambeth
+Lewisham
+Southwark
+T Hamlets
+Wandsw.
+Westm.
+Barking
+Barnet
+Bexley
+Brent
+Bromley
+Croydon
+Ealing
+Enfield
+Haringey
+Harrow
+Havering
+Hillingdon
+Hounslow
+Kingston
+Merton
+Newham
+Redbridge
+Richmond
+Sutton
+Waltham F
+B'ham
+Coventry
+Dudley
+Sandwell
+Solihull
+Walsall
+Wolves
+Knowsley
+Liverpool
+St Helens
+Sefton
+Wirral
+Bolton
+Bury
+Manc
+Oldham
+Rochdale
+Salford
+Stockport
+Tameside
+Trafford
+Wigan
+Barnsley
+Doncaster
+Rotherh.
+Sheffield
+Bradford
+Calderd.
+Kirklees
+Leeds
+Wakefield
+Gateshead
+Newcastle
+N Tyne
+S Tyne
+S'land
+Scilly
+BANES
+Bristol
+N Som
+S Glos
+Hartlep.
+M'boro
+Redcar
+Stockton
+Hull
+E Riding
+NE Lincs
+N Lincs
+N Yorks
+York
+Luton
+Bedford
+C Beds
+Bucks
+M Keynes
+Derbys
+Derby
+Dorset
+Bournemou
+Durham
+Darl'ton
+E Sussex
+Brighton
+Hants
+Portsm.
+S'ton
+Leics
+Leicester
+Rutland
+Staffs
+Stoke
+Wilts
+Swindon
+Bracknell
+Windsor
+W Berks
+Reading
+Slough
+Wok'ham
+Cambs
+P'boro
+Halton
+Warr'ton
+Devon
+Plymouth
+Torbay
+Essex
+Southend
+Thurrock
+Hereford
+Worcs
+Kent
+Medway
+Lancs
+Blackburn
+Blackpool
+Notts
+Nott'm
+Shrops
+Telford
+Chesh E
+Chesh W
+Cornwall
+Glos
+Herts
+IoW
+Lincs
+Norfolk
+N'umberland
+Oxon
+Somerset
+Suffolk
+Surrey
+Warks
+W Sussex
+N N'hants
+W N'hants
+Cumberl.
+Westmorl.
+Sources: Local authority websites (crawled September 2026); SchoolDash analysis.
+Notes: One hexagon per education authority, placed based on the median location of its state schools. Admissions regime: dark green means the LA runs a catchment scheme for its community and voluntary-controlled schools; light green means catchments are used at some schools only (often academies or faith schools); blue means places are allocated mainly by distance. Hatching marks areas with grammar schools, and a dot marks areas where at least one school uses a lottery or fair banding. These features can overlap, and LA-level rules apply to maintained schools, while academies and faith schools set their own. How distance is measured refers to the LA's own tie-break rule. Distance units are those used in the LA's published tables of last year's cut-off distances. Free school meals: "auto-enrols" means the LA uses benefits data to award meals without an application; "renews" means only existing claims are rechecked automatically. Application portals are identified from the web addresses to which LAs send parents. Allocation data means an offer-day summary or per-school figures for applications, offers or cut-off distances. An open-days list must be compiled by the LA itself. Grey ("Not found") means we did not find the information on the LA's website, not necessarily that it isn't published there. Black means the LA's website blocks crawlers.
+
+Still on Figure 1, LAs also differ in whether they treat free school meals (FSM) entitlements as opt-in or opt-out. About a quarter auto-enrol all eligible children (blue), another quarter (green) automatically renew existing claims but require new claimants to apply, and the rest either require all families to apply (orange) or are unclear from the information we were able to access (grey). On an even wonkier front, we can see the different application portal platforms used across the country. London boroughs use eAdmissions, while the rest of the country is mostly split between Synergy, Citizen Portal and Liquidlogic.
+
+Our AI system also looked for school offer cut-off distances (found for about two-thirds of LAs), allocation statistics (found for over 80%) and lists of school open days (found for only just over a third, with another third explicitly instructing users to check individual school websites instead).
+
+Is all the information in Figure 1 completely correct? Highly unlikely. Is it comprehensive? Definitely not. What we are showing is a bot's-eye view of the school admissions landscape. This seems to correspond fairly well with reality, which is reassuring. But where there are errors or omissions, it's almost certainly not a question of simply building a better bot: LAs – as well as schools and other organisations – need to make sure that the information they publish is readily accessible not only to humans but also to our new AI assistants.
+
+So let's take a deeper look at how helpful these websites are being to AI.
+
+ 
+
+What the bot saw
+
+Figure 2 shows the quantity and visibility of the information provided on each LA website from the perspective of our AI system. As described above, Kensington and Chelsea (RBKC, red) blocks all bot requests, so isn't even a participant in this exercise. Our overall AI-friendliness score combines a measure of how much information is published with a measure of its availability to provide a summary score from 0 to 10. The median is an admirable 8, but only 10 LAs score full marks: Blackburn with Darwen, Bolton, Buckinghamshire, Calderdale, Manchester, Medway, Southampton, Sutton, Wandsworth and York. At the bottom of the list are Cambridgeshire, Cornwall, Isles of Scilly, Peterborough, South Gloucestershire and West Northamptonshire (all 3), followed by Bristol, Cheshire East, Dudley, Havering and Wakefield (all 4). These LAs usually end up with low scores because of highly restrictive robots.txt rules or other barriers to bots.
+
+Disaggregating this measure into its two component scores, the first of these rates the range of information published (see notes below the map for details). Over 90% of LAs publish a school list, well over 80% provide admission numbers and at least some allocation data. But a third give no cut-off distances even though this is arguably one of the most useful pieces of information for any family choosing a school. Less than 40% publish lists of school open days.
+
+The other half of the overall score is how readable the content is to AI. In many cases we were able to find links to relevant information, but robots.txt or other anti-bot measures prevented our system from accessing it.
+
+(Use the menu below to switch between measures. Hover over an LA to see its value.)
+
+Figure 2: How much of each LA's admissions information an AI assistant can read
+Show: 
+AI-friendliness score (0-10)
+Published (0-5)
+Readable (0-5)
+Education URLs hidden by robots.txt
+Pages needing a full browser
+Facts that live in PDFs
+Crawlable school directory
+0/10
+10/10
+Site blocks crawlers
+City
+Camden
+Greenwich
+Hackney
+H&F
+Islington
+RBKC
+Lambeth
+Lewisham
+Southwark
+T Hamlets
+Wandsw.
+Westm.
+Barking
+Barnet
+Bexley
+Brent
+Bromley
+Croydon
+Ealing
+Enfield
+Haringey
+Harrow
+Havering
+Hillingdon
+Hounslow
+Kingston
+Merton
+Newham
+Redbridge
+Richmond
+Sutton
+Waltham F
+B'ham
+Coventry
+Dudley
+Sandwell
+Solihull
+Walsall
+Wolves
+Knowsley
+Liverpool
+St Helens
+Sefton
+Wirral
+Bolton
+Bury
+Manc
+Oldham
+Rochdale
+Salford
+Stockport
+Tameside
+Trafford
+Wigan
+Barnsley
+Doncaster
+Rotherh.
+Sheffield
+Bradford
+Calderd.
+Kirklees
+Leeds
+Wakefield
+Gateshead
+Newcastle
+N Tyne
+S Tyne
+S'land
+Scilly
+BANES
+Bristol
+N Som
+S Glos
+Hartlep.
+M'boro
+Redcar
+Stockton
+Hull
+E Riding
+NE Lincs
+N Lincs
+N Yorks
+York
+Luton
+Bedford
+C Beds
+Bucks
+M Keynes
+Derbys
+Derby
+Dorset
+Bournemou
+Durham
+Darl'ton
+E Sussex
+Brighton
+Hants
+Portsm.
+S'ton
+Leics
+Leicester
+Rutland
+Staffs
+Stoke
+Wilts
+Swindon
+Bracknell
+Windsor
+W Berks
+Reading
+Slough
+Wok'ham
+Cambs
+P'boro
+Halton
+Warr'ton
+Devon
+Plymouth
+Torbay
+Essex
+Southend
+Thurrock
+Hereford
+Worcs
+Kent
+Medway
+Lancs
+Blackburn
+Blackpool
+Notts
+Nott'm
+Shrops
+Telford
+Chesh E
+Chesh W
+Cornwall
+Glos
+Herts
+IoW
+Lincs
+Norfolk
+N'umberland
+Oxon
+Somerset
+Suffolk
+Surrey
+Warks
+W Sussex
+N N'hants
+W N'hants
+Cumberl.
+Westmorl.
+Sources: Local authority websites (crawled September 2026); SchoolDash analysis.
+Notes: Published scores one point each for a school list, published admission numbers, last year's cut-off distances, allocation data, and an open-days list compiled by the LA. Readable scores one point each for: fewer than 10 education URLs hidden by the LA's own robots.txt; fewer than 100 hidden; fewer than 5% of pages needing a full web browser; less than half of the facts coming from PDFs; and a school list that a crawler can read, not just a search box or map. Microsoft's blanket robots.txt on SharePoint sites is not counted against LAs. "Not found" items count as zero, so a low Published score can partly reflect what our crawler could reach. Red = the LA's website blocks crawlers outright.
+
+Staying with Figure 2, we can further unpack the components of the Readable measure. Education URLs hidden by robots.txt counts the number of education web pages and documents we found on the LA's public website that its own robots.txt file tells bots not to read. This is the single biggest obstacle to AI assistants. Other barriers include pages that can only be read with a full web browser, information contained in PDFs, and school directories hidden behind search boxes or maps.
+
+Figure 3 plots each LA by its two component scores. Since they barely correlate with each other (r ≈ 0.1), we end up with a wide range of situations. Some LAs publish a lot but make it hard for an AI system to reach (eg, Salford and Barnet, where robots.txt hides more than 100 education pages each). Others have bot-accessible sites, but we found relatively little of the key admissions information we sought. That group comes with a caveat: in several cases we later found that the information was there, but our system had failed to find it. Then there are LAs that score poorly on both components (eg, Cambridgeshire, Peterborough and Cornwall). Here we can't say how much they really publish, because robots.txt rules or bot defences hide much of their admissions material from us — in Peterborough's case including its own allocation statistics. And finally those that score full marks on both (Calderdale and Wandsworth, among others).
+
+(Hover over a dot to see the LA and its scores.)
+
+Figure 3: Published versus Readable: four kinds of LA website
+Open book
+87
+Locked vault
+20
+Open but thin
+29
+Empty shelf
+16
+0
+0
+1
+1
+2
+2
+3
+3
+4
+4
+5
+5
+Published (0–5) →
+Readable (0–5) →
+Open but thin (29)
+easy to read, but publishes little
+Open book (87)
+publishes a lot, easy for AI to read
+Empty shelf (16)
+publishes little, hard to read
+Locked vault (20)
+publishes a lot, hard for AI to read
+Sources: Local authority websites (crawled September 2026); SchoolDash analysis.
+Notes: One dot per LA, placed by its Published and Readable scores (see Figure 2 for how each is scored); dots with the same pair of scores are grouped within their cell. Dashed lines mark a score of 4 out of 5, which separates the four groups. Kensington and Chelsea is omitted because its website blocks crawlers outright. An LA's position on the Published axis is a lower bound when it blocks bots because blocking can result in an underestimate of how much is published and push it towards the 'Empty shelf' quadrant.
+
+To repeat: the fact that we couldn't find certain information on particular LA websites doesn't necessarily mean that it was genuinely absent. So take this analysis not as definitive, but as a first pass and a provocation to think about such things. Over time we will improve our system, and we ask that the providers of this information up their game too – because we're all serving a common cause.
+
+The AI-accessibility of LA websites is undoubtedly a subject of niche interest. But such nerdery is rapidly becoming a key determinant of whether or not we will have an informed and empowered population. In a report published earlier this year (based on fieldwork conducted in late 2025), Ofcom found that 54% of UK adults used AI tools such as ChatGPT, Copilot or Gemini, up from 31% a year earlier. We don't know of any research into their use in choosing schools, but a recent survey of parents in the US found that 57% used AI applications to inform university choice. To ignore the increasing reliance we are placing on these tools and the kinds of disparities described here is to invite yet another form of educational and social inequality. Of course, similar issues apply well beyond schools, reaching across all aspects of local government and beyond.
+
+As always, we welcome your comments: feedback@schooldash.com.
+
+ 
+
+Footnotes:
+
+In mid-September we crawled the websites of all 153 English LAs, obeying robots.txt files (which specify where crawlers may and may not go) and leaving gaps of at least several seconds between requests to the same site (to avoid overloading it). Some websites require a 'real' web browser to render the pages, in which case our crawler used one, but it never tried to solve CAPTCHAs or claimed to be human. Rather than downloading everything, it followed the most promising links first, scoring them on words like "admissions", "catchment" and "allocation", and stopped at 3,000 pages per LA (increased to 4,000 for three of the biggest). The final cache contained about 154,000 pages and documents. We then converted these to plain text and picked the most relevant pages for each topic (applications, oversubscription criteria, allocations, appeals, transport, free school meals, SEND and individual schools) using a rules-based approach supplemented by additional LLM and human checking. The resulting text was sent to claude-sonnet-4-5 via Anthropic's batch API for extraction of salient facts. Every fact had to come with a verbatim quote from its source and an automated checker threw out any whose quote couldn't be found (removing ~5%). The remaining facts were fed back to the LLM, which wrote them up as LA-specific briefings for The Schools Guru to consult. The results presented here are based on the filtered lists of facts compiled for each LA along with further analyses and data refinements.
+ 
+ 
+Previous Next
+About
+
+This is the SchoolDash blog, where we write about some of our projects and other things that spark our interest.
+
+Blue links take you to other parts of the page, or to other web pages. Red links control the figures to show you what we're talking about.
+
+Archives
+December 2026
+October 2026
+September 2026
+August 2026
+June 2026
+May 2026
+April 2026
+December 2025
+November 2025
+October 2025
+September 2025
+August 2025
+July 2025
+June 2025
+April 2025
+November 2024
+October 2024
+June 2024
+April 2024
+March 2024
+February 2024
+November 2023
+October 2023
+June 2023
+May 2023
+April 2023
+March 2023
+February 2023
+January 2023
+December 2022
+November 2022
+October 2022
+September 2022
+August 2022
+June 2022
+April 2022
+February 2022
+January 2022
+December 2021
+November 2021
+October 2021
+August 2021
+July 2021
+May 2021
+February 2021
+January 2021
+November 2020
+October 2020
+August 2020
+July 2020
+June 2020
+May 2020
+April 2020
+March 2020
+January 2020
+December 2019
+November 2019
+August 2019
+July 2019
+April 2019
+March 2019
+January 2019
+November 2018
+October 2018
+August 2018
+July 2018
+April 2018
+January 2018
+November 2017
+October 2017
+July 2017
+June 2017
+May 2017
+March 2017
+December 2016
+October 2016
+September 2016
+August 2016
+July 2016
+June 2016
+May 2016
+April 2016
+March 2016
+January 2016
+December 2015
+November 2015
+October 2015
+September 2015
+
+Data last updated 21/12/2026
+
+ | Copyright © 2026 | 
+
+Code last updated 21/12/2026

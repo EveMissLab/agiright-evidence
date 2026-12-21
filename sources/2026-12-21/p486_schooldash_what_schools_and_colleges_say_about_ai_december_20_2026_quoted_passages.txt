@@ -1,0 +1,45 @@
+Source: SchoolDash, "What schools and colleges say about AI" (blog article of December 20, 2026, by Timo Hannay; blog page for December 2026; read December 21, 2026)
+Addresses: https://www.schooldash.com/blog-2612.html
+Fetched: schooldash.html: 2026-12-21 17:51 (Taipei) by script, 77,085 bytes, SHA-256 b54323df0f4011180c607627a987c2f4462fceaaae72f123e77cc192650fbec7. Text extracted by script.
+Only the passages that the entries quote.
+
+- What schools and colleges say about AI
+- 20th December 2026 by Timo Hannay
+- calls for safety certificates and an AI policy in every school
+- none of this tells us much about what's actually happening in schools
+- Most secondary schools and colleges in England (88%) mentioned AI on their websites, but only about a third (32%) did so substantively, with their own policies, rules, guidance or activities.
+- Colleges (both sixth-form and FE) led (56%), while special schools trailed (21%).
+- Fewer than one in four (23%)
+- Fewer than one in four (23%) had a standalone AI policy
+- More often, AI appeared in other policies, especially those to do with safeguarding or exams.
+- Where schools took a position, they overwhelmingly allowed students to use AI, though usually with conditions
+- Outright bans were very rare (under 1%)
+- Outright bans were very rare (under 1%).
+- Safeguarding and assessment dominated: 70% mentioned AI-related risks to children, led by deepfakes and sexual imagery.
+- Most AI policies set rules for AI in assessed work.
+- Few institutions were overtly enthusiastic (4%) or alarmed (7%).
+- Schools with more disadvantaged pupils published less about AI
+- were just as likely to mention it in the curriculum
+- Microsoft Copilot was the tool most often named as being used.
+- We crawled the websites of all 6,349 registered secondary schools and colleges (sixth-form and further education) in England
+- all 6,349 registered secondary schools and colleges
+- resulted in a cache of about 2.73 million pages and documents
+- a snapshot during the 2026 autumn term
+- a slightly earlier implementation of more or less the same method
+- For 638 (10.0%) of institutions no AI-related terms were found
+- yielded no text at all
+- the other 5,711 institutions, we programmatically assembled dossiers containing the main AI-related content
+- specifically claude-sonnet-5-5
+- The more powerful but more expensive claude-opus-5-5 model was tested too, but produced very similar accuracy
+- The cheaper claude-haiku-5-5 model was also tested, but had a significantly higher error rate.
+- substantive mentions ranged from 18% in the North East and 25% in Yorkshire to about 40% in the East Midlands, East of England and South East
+- high-FSM schools didn't appear to be doing less with AI in the classroom
+- mentioned measures to detect AI misuse
+- 76% allowed students to use AI (almost always with conditions)
+- only five institutions with a readable policy banned student use outright
+- the picture presented here is more like an impressionist painting than a high-resolution photograph
+- And though LLMs are impressive, they make mistakes when compiling data.
+- The distinction between substantive and incidental is meaningful but somewhat subjective.
+- a random sample of 60 institutions
+- a human reader might have called
+- the substantive proportions should be considered minimum values

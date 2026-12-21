@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000657",
+  "url": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761",
+  "capturedAt": "2026-12-21T10:08:43Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 531462,
+    "sha256": "b871e35e5f247f82cc04c1b0b3999c2e58c578684a94462730a07370f601c761",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.72",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "C13BB319516B6172E097069B05C904D5",
+      "status": 200,
+      "url": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 6527,
+      "afterScrollHeight": 6663,
+      "wantedHeight": 6663
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "0569e42816fc48ecf215cf2023020cdbde75730bd730b613961d18f6471fe1c5",
+    "width": 1366,
+    "height": 6663,
+    "bytes": 1163377,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 6527,
+    "afterScrollHeight": 6663
+  },
+  "record": {
+    "capturedAt": "2026-12-21T10:08:43Z",
+    "url": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 531462,
+      "sha256": "b871e35e5f247f82cc04c1b0b3999c2e58c578684a94462730a07370f601c761"
+    },
+    "finalUrl": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761",
+    "httpStatus": 200,
+    "title": "Singapore authorities to take further action against Megaspeed, company inspector to be appointed: Shanmugam - CNA",
+    "rendered": {
+      "textChars": 10226,
+      "textSha256": "8653f26dc97709a03cb80484818981696535819ef240177813fa6f67f37ed1ba",
+      "htmlSha256": "49a1eb84b0383e299def836043bf9e3012115c5b460f2958ecc47c57a572813e"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "0569e42816fc48ecf215cf2023020cdbde75730bd730b613961d18f6471fe1c5",
+      "width": 1366,
+      "height": 6663,
+      "bytes": 1163377,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.72)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261221025340",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261221025340/https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+Source: Channel NewsAsia (Fabian Koh), "Singapore authorities to take further action against Megaspeed, company inspector to be appointed: Shanmugam" (December 21, 2026; read December 21, 2026)
+Addresses: https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761
+Fetched: cna_megaspeed.html: 2026-12-21 17:51 (Taipei) by script, 531,447 bytes, SHA-256 a0add271923f44e563104fb0a88527c19e7da3b2a58d941f53f23abce4a4bb10. Text extracted by script.
+Only the passages that the entries quote.
+
+- Singapore authorities to take further action against Megaspeed, company inspector to be appointed: Shanmugam
+- 21 Dec 2026 09:00AM
+- (Updated: 21 Dec 2026 12:15PM)
+- has found a legal basis for further action against Singapore-based cloud computing firm Megaspeed, which will also face an inspection under the Companies Act
+- In an interview with CNA released on Monday (Dec 21)
+- in any way involved in the false declarations by some other group of companies which have been charged
+- In the last two weeks, from what AGC tells me, they had found a basis based on legal analysis for potentially making further moves against Megaspeed. I think they might be in a position to announce that in a few days
+- had found a basis based on legal analysis for potentially making further moves against Megaspeed
+- The other companies are related to Megaspeed or have done business with it, and are broadly involved in the chips business.
+- but there are several of them
+- well beyond what a criminal investigation will do
+- with US broadcaster CBS
+- appointed veteran liquidator Nicky Tan Ng Kuang as the inspector
+- Megaspeed has been under investigation since February 2025 over suspected false declarations involving the purchase of computer servers
+- The firm was placed on a US trade blacklist in November.
+- whose alleged links to Chinese intelligence have drawn scrutiny in the United States
+- has been barred from re-entering Singapore
+- Police found in February that evidence was insufficient to establish that she had committed offences linked to the declarations
+- She was issued a stern warning.
+- is looking into companies that may be exploiting its position to tranship and reroute AI chips to other parts of Southeast Asia or elsewhere
+- does not enforce American export controls
+- does not want to be used and abused as a conduit by companies to circumvent such controls
+- thinking through new legislation to strengthen safeguards against such practices
+- not a response to the new American rules
+- We are a sovereign country.
+- very much work in progress
+- not accurate
+- the first to publicly bring charges
+- Megaspeed itself does not have a single one here
+- follow the data centres
+- We are a booking centre
+- The interview airs on CNA at 10am on Dec 21, with an encore telecast at 9pm on the same day.
