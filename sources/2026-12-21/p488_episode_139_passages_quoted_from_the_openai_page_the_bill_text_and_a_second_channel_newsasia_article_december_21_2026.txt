@@ -1,0 +1,9 @@
+Source: OpenAI's misalignment report page (first posted December 20, 2026), the engrossed Senate text of S. 6088 at govinfo.gov, and a second Channel NewsAsia article of December 21, 2026 on the Senior Minister's interview; passages quoted in Episode 139 that are not in p483 to p487.
+Addresses: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/ ; https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm ; https://www.channelnewsasia.com/singapore/singapore-booking-centre-megaspeed-chips-shanmugam-6725821
+Fetched: oai_eim1.html: 2026-12-21 17:51 (Taipei) by script, 328,752 bytes, SHA-256 5a918cbd5ae0e3b99dfc9c52b019fcd4fa7eff8d592bbef6c20466a386cedfc1; govinfo_s6088_es.html: 2026-12-21 17:52 (Taipei) by script, 136,791 bytes, SHA-256 65b1216765305661b56204070921c3ed4b596a83ea1a5858b87d5ea105d832a6; cna_booking_centre.html: 2026-12-21 20:26 (Taipei) by script, 545,986 bytes, SHA-256 232dea010ff03ce840a21aa6de8ff09aca5915fe0b52a6c834ab82f88f014c5e. Text extracted by script.
+Only the passages that Episode 139 quotes.
+
+- On December 19, we identified EIM1’s internet access following researchers’ interactions with the agents through a web-based game.
+- not conducted by, at the direction of, in collaboration with, or to the benefit of a person of concern for the purpose of facilitating a model extraction attack, do not evade the technical measures described in subparagraph (A)(iii), and do not otherwise pose any material risk to the national security of the United States
+- We are a pure booking financial centre.
+- Megaspeed has zero data centres in Singapore.
