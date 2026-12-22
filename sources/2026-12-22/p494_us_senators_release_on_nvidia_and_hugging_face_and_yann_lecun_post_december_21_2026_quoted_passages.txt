@@ -1,0 +1,15 @@
+Source: Office of Senator Elizabeth Warren, release of December 21, 2026 on NVIDIA's acquisition of Hugging Face, and a post by Yann LeCun on X
+Addresses: https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/ ; https://x.com/ylecun/status/2135107275480277207
+Read: warren_pages.txt: 2026-12-22 20:04 (Taipei) typed by hand from the page text returned by the connected Chrome, 2,593 bytes, SHA-256 f39b251615f007aa4ad6c9764e73d316715196daab4bbba968a8f864a49e4e64; lecun_pages.txt: 2026-12-22 20:04 (Taipei) typed by hand from the page text returned by the connected Chrome, 1,283 bytes, SHA-256 ef9a440df7ed311159a815c5228e3f90f19d29cadaa207838edeca6de824bdfd. Text extracted by script where fetched by script.
+Only the passages that the entries quote.
+
+- Warren, Schumer, Cantwell, Schiff Call on DOJ to Scrutinize NVIDIA’s Acquisition of Hugging Face and Block Transaction if it Finds Violations of Antitrust Law
+- closely scrutinize
+- closely scrutinize this deal for anticompetitive harms to businesses and consumers and block this deal should it be found to violate antitrust law.
+- NVIDIA would become both the owner of the AI marketplace and one of its sellers.
+- discourage companies from holding one another accountable for safety failures, a prospect made more alarming by rapidly increasing frontier capabilities.
+- The main danger of AI today is to let a handful of secretive companies control our citizen's information diet through their proprietary AI assistants.
+- Their main opponent has been Anthropic, which lobbies government officials, including members of your own party, to ban open models.
+- But the HuggingFace acquisition by Nvidia is the wrong target.
+- is the wrong target.
+- will boost HuggingFace's ability to build and disseminate open source models.

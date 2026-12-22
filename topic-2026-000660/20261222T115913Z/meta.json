@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000660",
+  "url": "https://www.anthropic.com/constitution",
+  "capturedAt": "2026-12-22T11:59:13Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 432567,
+    "sha256": "e72edcf857b22fd7056bfa4da2ffbb77aead154464eef75aa74f6ce10c0ddfb7",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.72",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "DE2546CC55ABDE3BFD5A924C5108A42E",
+      "status": 200,
+      "url": "https://www.anthropic.com/constitution",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 55543,
+      "afterScrollHeight": 55543,
+      "wantedHeight": 12000
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "5d74df47ed178ee2ab3bd1af40d9a38414c62af1941abefbc91a40722c37b19b",
+    "width": 1366,
+    "height": 12000,
+    "bytes": 2023253,
+    "format": "jpeg",
+    "truncated": true,
+    "feedClipped": false,
+    "firstLoadHeight": 55543,
+    "afterScrollHeight": 55543
+  },
+  "record": {
+    "capturedAt": "2026-12-22T11:59:13Z",
+    "url": "https://www.anthropic.com/constitution",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 432567,
+      "sha256": "e72edcf857b22fd7056bfa4da2ffbb77aead154464eef75aa74f6ce10c0ddfb7"
+    },
+    "finalUrl": "https://www.anthropic.com/constitution",
+    "httpStatus": 200,
+    "title": "Claude’s constitution \\ Anthropic",
+    "rendered": {
+      "textChars": 108677,
+      "textSha256": "f6898c3537f99d4ad32cf6be9d108bdd7302e3c15730131b03cd23b6607c9b14",
+      "htmlSha256": "d9e1f43a246b7101418452812e3706aa1aaa57a3babdb88c12fb2baebd63ecbe"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "5d74df47ed178ee2ab3bd1af40d9a38414c62af1941abefbc91a40722c37b19b",
+      "width": 1366,
+      "height": 12000,
+      "bytes": 2023253,
+      "format": "jpeg",
+      "truncated": true,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.72)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20260121160747",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20260121160747/https://www.anthropic.com/constitution"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

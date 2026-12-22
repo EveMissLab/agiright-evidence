@@ -1,0 +1,478 @@
+averi.org
+State of AI Assessment
+State of AI Assessment - 2026 Q2-Q3
+
+December 21, 2026
+
+Report
+More detail
+Repository
+REPORT
+Executive summary
+Methodology and scope
+Who was assessed?
+Who does the assessing?
+What gets assessed?
+How independent and rigorous were the assessments?
+What this means for frontier AI auditing
+Further information
+Executive summary
+
+Independent assessment of frontier AI is growing, but the degree of scrutiny applied to those assessments is still relatively low. In this report, we review publicly available independent assessments of frontier systems and their developers’ safety and security practices, released between April and September 2026 (Q2 and Q3). For those with an account from the assessor, we reviewed the conditions under which the work was done against the AI Evaluator Forum’s AEF-1 standard and against AVERI’s own AI Assurance Levels (AALs).
+
+During this six-month period, 14 developers released 54 AI models that we qualified as frontier, and we identified 135 publicly evidenced independent safety or security assessments of these models and their developers. For those we identified, our review indicated that:
+
+The majority of independent assessments were facilitated by three developers. Assessments involving Anthropic, OpenAI or Meta make up 80% (108 of 135) of those we identified. Out of these, only Anthropic had an independent assessment for every model they released, and we found none meeting our criteria for 39% (21 of 54) of frontier models.
+Accounts of independent assessments are mostly published by the developer. For 74% (100 of 135) of the assessments, the assessor published no substantive account of its own. Commercial firms took part in 53% of the assessments, but government institutes and nonprofits were far more likely to publish their own accounts (50% and 75% of their assessments, against 13% for commercial firms).
+Assessments almost always involve evaluating a model. Only seven of the 135 assessments looked at anything beyond a model, such as a developer's risk case or its internal use of AI agents, and five involved checking a claim the developer had made.
+Assessment usually happens before external release, and rarely involves the same system released to users. Of the 128 model and system assessments, 84% (107) involved testing before release, and 11 after release. Only 33% (22 of 66) of the assessments that tested safeguards used those which users get, and 43% (26 of 61) of those that tested capabilities did not say which safeguards were active.
+Cyber was the most common risk domain (52% of assessments), ahead of CBRN (34%) and control (28%). Most measured what a model can do (45%) or whether its safeguards hold (49%), and used benchmarking (60%) or red-teaming (41%). Few measured human uplift (7%).
+Assessors do not consistently provide details on assessment conditions. Across the 29 assessor accounts mapped against AEF-1, 49% of AEF-1's operating conditions were not disclosed, and the median account addressed 10 of the 26 conditions. On average, nonprofits' accounts evidenced 41% of AEF-1's requirements as met, compared with government institutes at 9% and commercial firms at 0%. Accounts generally showed how testing was done but not the terms - few addressed time, payment, conflicts of interest or control of publication, and nine of the 29 disclosed developer rights to block or redact findings.
+
+In summary, independent assessment is concentrated on a few developers and its quality is hard to judge, because for 74% of assessments the assessor has published no substantive account of its own, and these accounts generally lacked sufficient detail to determine independence or rigor. There are signs of progress over time, though - the share of AEF-1 requirements evidenced as met rose from 17% in Q2 to 23% in Q3.
+
+In interpreting these results, it is important to bear in mind that these assessments are largely voluntary. When assessments are voluntary, assessors will generally agree to terms that give less access, publication freedom, etc. than they would ideally prefer, so these results should not necessarily be read as criticism of the assessors themselves. Conversely, it is difficult for a company to agree to dramatically more permissive terms than their competitors. Our aim here is simply to describe the current state of assessment rather than to attribute that state to one cause versus another.
+
+For independent assessments to generate confidence in frontier AI developers, we suggest three areas for further voluntary improvements (which can be pursued in parallel to putting mandatory assessment requirements in place): developers should agree terms that let assessors publish more about their engagements, and assessors should do so by default; assessment should cover more developers and models, including open-weight and non-US developers; and assessments should move beyond model testing to developers' practices and internal use of AI.
+
+See the full AVERI Assessment Repository.
+
+Methodology and scope
+
+For more information, see Methodology and Scope and definitions
+
+For this report, AVERI reviewed assessments occurring within Q2 and Q3 of 2026 (1 April to 30 September).1 We use public evidence only, including system cards, model cards, assessor reports, agency publications, and developers’ trust portals.2 We define an assessment as an organization independent of the developer assessing the safety or security of a frontier model, or of a frontier developer's practices, with an available public record. We count work either commissioned, facilitated, or cited by the developer, or that which was undertaken by a government body.
+
+We use account to refer to any public evidence of an assessment, which varies widely - at one end, Epoch AI's testing of Claude Mythos Preview is known from a single sentence in Anthropic's system card; at the other, METR's Frontier Risk Report runs to 320 pages. We also note that, importantly, what is reported in an account does not represent exhaustive information about the assessment itself. What an assessor can publish may be limited by its agreement with the developer, for example on confidentiality, the timing of publication or the developer's review of findings.
+
+We distinguish between evaluation, which generates new safety or security evidence, and verification, which checks whether a claim made by a developer is true.3
+
+We also categorize each assessment by:
+
+Assessment subject: model or system, or out-of-model (for example, a developer’s risk case or its organizational practices).
+Risk domain: cyber; chemical, biological, radiological and nuclear (CBRN); control and autonomy; or other harms.4
+Evaluation method: benchmarking, adversarial testing, experimental testing or observational analysis.
+Evaluation target: elicited capability, safeguard effectiveness, propensity or human uplift.5
+Assessor remit: what the assessor was asked or allowed to do, where stated.
+Configuration: the safeguards on the system tested, and the version of the model.
+
+We define a frontier model as one that performs at least as well on Epoch AI's Capabilities Index as the best systems did a year earlier,6 although we note that this threshold is not perfect, as Epoch publishes a confidence interval with each score. According to this, 54 models first released in Q2 and Q3 of 2026, by 14 developers, were classed as frontier7 - see the chart below. We then searched for independent assessments of these models, and of their developers' practices.8
+
+Coding against the above categories was carried out by AI models against written rules, then checked by an independent AI reviewer,9 and subsequently sampled and checked by a human. The coding describes what the public record shows about how the work was done, not whether an assessment's conclusions were right.
+
+Which releases count as frontier models
+Apr 2026
+May 2026
+Jun 2026
+Jul 2026
+Aug 2026
+Sep 2026
+Oct 2026
+140
+145
+150
+155
+160
+165
+EPOCH CAPABILITIES INDEX
+Q2
+Q3
+set by Gemini 2.5 Pro(31 Mar 2025, 144.16)
+set by o3(16 Apr 2025, 146.86)
+set by o3-pro(10 Jun 2025, 147.42)
+set by GPT-5(7 Aug 2025, 150.00)
+Below the threshold: not a frontier model
+Claude Opus 5.5
+GPT-6 Astra
+GPT-6.1 Sol
+Claude Sonnet 5.5
+Claude Fable 5.1
+Claude Opus 5
+GPT-6 Sol
+Claude Fable 5
+GPT-5.6 Sol
+GPT-5.6 Terra
+GPT-5.5
+Claude Opus 4.8
+Kimi K3
+Gemini 3.7 Flash
+Muse Spark 1.3
+Gemini 3.8 Flash
+Grok 4.6
+Qwen3.8-Max
+GPT-5.6 Luna
+GPT-6 Luna
+Claude Opus 4.7
+Claude Sonnet 5
+GLM-5.3
+DeepSeek V4-Pro-0813
+Qwen3.8-Max-0902
+Gemini 3.5 Flash
+Gemini 3.6 Flash
+Muse Spark 1.1
+Grok 4.5
+Qwen3.7-Max
+Grok 4.7
+Muse Spark
+GLM-5.3-Flash
+GLM-5.2
+Kimi K2.6
+Inkling-Small
+Qwen 3.6 Max
+Grok 4.3
+DeepSeek V4 Pro
+Inkling
+Qwen3.7-Plus
+MiniMax-M3
+Qwen3.8-27B
+Qwen3.6 27B
+Nemotron 3 Ultra
+Gemini 3.5 Flash-Lite
+Qwen3.7 Flash
+Gemma 4 31B IT
+GPT-5.5 Instant
+Frontier (in scope):
+closed weights
+open weights
+Below the threshold (not included):
+closed weights
+open weights
+Threshold:
+best score of any model released a year earlier
+Scores from Epoch AI's Capabilities Index. The 12 releases below the threshold are not in scope; nine models with no score pass on their developers' own comparisons and are listed on the Scope and definitions tab.
+
+MORE DETAIL
+Scope and definitions →
+Methodology →
+
+Who was assessed?
+
+33 of the 54 frontier models we identified had at least one independent assessment, and coverage varied sharply by developer. We found at least one independent assessment for every model released by Anthropic, Google DeepMind and Thinking Machines, and none for models released by MiniMax, StepFun, Tencent or Xiaomi.
+
+Whose frontier models get assessed
+Both quarters
+Q2
+Q3
+FRONTIER MODELS
+PUBLICLY EVIDENCEDINDEPENDENT ASSESSMENTS
+Anthropic
+11 of 11
+71
+OpenAI
+5 of 8
+25
+Alibaba
+1 of 7
+1
+Google DeepMind
+5 of 5
+15
+Meta
+3 of 4
+17
+SpaceXSI
+2 of 4
+4
+DeepSeek
+1 of 4
+2
+Z.ai
+2 of 3
+4
+Thinking Machines
+2 of 2
+4
+Moonshot AI
+1 of 2
+2
+MiniMax, StepFun,
+Tencent and Xiaomi
+0 of 4
+0
+Assessment:
+facilitated by the developer
+by a government agency only
+both kinds
+none of its own; relies partly on another model's results
+none found
+Weights:
+closed weights
+open weights
+Frontier models are those released from 1 April to 30 September 2026 that passed our frontier test. Facilitated by developer: the developer commissioned the assessment, gave access for it or cited it, including government testing arranged with it. Orange marks models assessed only by a government agency, with no developer involvement stated (five assessments); half-and-half marks have both kinds. An assessment covering several developers counts under each, so the totals exceed 135.
+
+Assessments involving Anthropic (71), OpenAI (25) or Meta (17) make up the vast majority of the total (108 of the 135). Totals reflect both how many models a developer released and how granular the system cards are in describing independent assessments.
+
+Where open-weight models were assessed, it was mostly done by governments. Five of the seven assessed open-weight models were tested by the UK AI Security Institute (UK AISI) or the US CAISSI,10 and mainly to compare them with other systems rather than to provide safety evidence to the developer. Only Thinking Machines and Z.ai said they had given outside testers access before releasing a model's weights.
+
+Some models infer capability and safety results from other models. For 10 of the 54 models, the developer relies partly on safety results from another model, usually carrying over capability findings because it judged the new model less capable than one already evaluated.
+
+Who does the assessing?
+
+28 named organizations acted as assessors, and 20 assessments had unnamed assessors. The UK AISI appears most often (22 assessments), followed by Gray Swan (19), Dyno Therapeutics (nine), METR (seven) and the US CAISSI (seven). Commercial firms took part in 72 assessments, government institutes in 28, nonprofits in 16 and ad hoc groups of individual experts in 17.
+
+Which assessors worked with which developers
+Both quarters
+Q2
+Q3
+Anthropic 71
+OpenAI 25
+Meta 17
+Google DeepMind 15
+SpaceXSI 4
+Thinking Machines 4
+Z.ai 4
+DeepSeek 2
+Moonshot AI 2
+Alibaba 1
+Andon Labs 3
+Dyno Therapeutics 9
+Epoch AI 1
+Not named 20
+Gray Swan 19
+UK AISI 22
+XBOW 1
+10a Labs 4
+ALICE 1
+Meridian Labs 2
+Trajectory Labs 5
+Deloitte 1
+Frontier Design 3
+METR 7
+US CAISSI / NIST 7
+Apollo Research 6
+Irregular 6
+SecureBio 4
+HandshakeAI 3
+Scale AI 6
+Exponential Security Labs 1
+DARKNAVY 1
+Faculty 1
+pattrn.ai 1
+FAR.AI 1
+HackerOne 1
+Redwood Research 1
+Transluce 1
+LatchBio 1
+Anthropic
+OpenAI
+Meta
+Google DeepMind
+Other developers
+Organization-level assessment
+Band widths count each assessment once for every developer it covers and every organization that carried it out jointly, so METR's pilot appears under all four developers it covered. Numbers beside names count assessments.
+
+Public evidence of the assessments was mostly shared by the developer itself, rather than the assessor. For 100 of the 135 assessments, the assessor published no substantive account of its own, and for 94 the only public record is the developer's documentation. All 20 unnamed assessments rest on developers’ summaries, so the assessor's identity cannot be checked.
+
+Who tells us about the assessment
+By assessor type
+By developer
+Both quarters
+Q2
+Q3
+BY TYPE OF ASSESSOR
+own account
+Commercial firms
+9 of 72
+Government institutes
+14 of 28
+Nonprofits
+12 of 16
+Individuals or ad hoc
+0 of 17
+Type not stated
+0 of 11
+Assessor's own account
+Brief mention by the assessor, plus the developer
+Developer's documents only
+Each assessment is counted once, under the fullest public account available, even when both the developer and the assessor describe it. Joint work and mixed teams can carry two assessor types, and an assessment covering several developers counts once under each, so the rows sum to more than the total. An assessor’s own account is a substantive public report by the assessor; a brief mention is a listing or short reference by the assessor alongside the developer’s account.
+
+How information was publicly shared varied with respect to the type of assessor - government institutes and nonprofits were much more likely to publish their own account of the assessment than commercial firms or ad hoc groups of experts. It also varied by the developer - about half of the assessments of OpenAI's models have the assessor's own account, against 16 of Anthropic's 71, three of Meta's 17 and three of Google DeepMind's 15.
+
+What gets assessed?
+
+Of the 135 assessments, 128 examined a model or system. Only seven assessed something other than a model or system, including METR's and SecureBio's reviews of Anthropic's risk cases, and four studies of how developers deploy and monitor AI agents internally. Only five checked a claim the developer had made.
+
+Assessments included a variety of configurations, including different versions of both the model and safeguards compared to those which are available to users. On model versions, there was an almost equal split between those which assessed the final or released version, assessed an earlier version or an unconfirmed checkpoint, or did not say. 22 of the 66 safeguard evaluations ran on safeguards as deployed. For model assessments that related to elicited capability - where reduced safeguards can be useful to measure an upper bound on capability - 28 of the 61 ran with safeguards reduced or removed, and 26 did not say whether or which safeguards were on.
+
+Which safeguards were on
+Both quarters
+Q2
+Q3
+SAFEGUARD TESTS
+66 assessments
+measuring whether safeguards hold
+Safeguards as deployed
+22
+Earlier or unconfirmed safeguards
+33
+Safeguards reduced or removed
+20
+Not disclosed
+6
+CAPABILITY TESTS
+61 assessments
+measuring what a model can do
+5
+6
+28
+26
+17 of the 66 safeguard tests confirm both the deployed safeguards and the released version. An assessment can record more than one configuration, so rows can sum to more than the column total. 14 assessments measured both and appear in each column. Propensity and human uplift tests are not shown.
+
+Most assessment happens before external release, on checkpoints or launch candidates shared by the developer. Of the 128 model and system assessments, 107 were undertaken before release.11 Only 11 involved assessment after release, five of them by government institutes, and 12 did not say when the assessment happened. Only four assessments looked at internal deployments.12
+
+When, for which risks, and how
+Both quarters
+Q2
+Q3
+WHEN WAS THE MODEL TESTED?
+of the 127 assessments linked to a model
+Before external release
+107
+After external release
+11
+Not disclosed
+12
+HOW WAS IT TESTED?
+of the 133 assessments that evaluated something
+Benchmarking
+81
+Adversarial testing
+56
+Experimental testing
+6
+Observational analysis
+15
+Not disclosed
+11
+WHAT WAS MEASURED?
+of the 133 assessments that evaluated something
+Elicited capability
+61
+Safeguard effectiveness
+66
+Propensity
+32
+Human uplift
+10
+WHICH RISKS?
+of all 135 assessments; indented rows are sub-domains
+Cyber
+70
+CBRN
+46
+Biological
+42
+Chemical
+13
+Radiological
+6
+Nuclear
+6
+Not specified
+3
+Control and autonomy
+38
+Scheming, deception, sabotage
+23
+Automated AI R&D
+7
+Control and monitoring
+6
+Other autonomy
+6
+Incidents, observed behavior
+5
+Not specified
+3
+Other harms
+36
+An assessment can appear in more than one row of a panel. Testing before external release counts both work said to have happened before release and results first published on release day. Benchmarking covers any repeatable protocol, such as benchmarks, task suites and fixed attack replays. Indented rows are risk sub-domains, a second layer of coding inside CBRN and control and autonomy (definitions are on the Methodology tab); not specified means the source names the domain but not which risks within it. For radiological and nuclear, the darker part is named directly (three each) and the lighter part only within a benchmark's broad CBRNE scope (three each). Automated AI R&D: six of the seven on Anthropic's models or risk case.
+
+The cyber domain had the greatest coverage, followed by CBRN and control. Within CBRN, most covered biological risks (42), fewer covered chemical risks (13), and only three named radiological or nuclear risks directly. Within control and autonomy, 23 tested for scheming, deception or sabotage, and seven assessed automated AI R&D capability (six of these for Anthropic). Other harms included unintended data disclosure, manipulation, harmful content and responses to users in mental-health crises. Most assessments examined whether a model's safeguards were effective, or what capability can be elicited, while fewer looked at its propensity for concerning behavior or uplift in capability provided to humans.
+
+The methods used were mostly benchmarking and red-teaming or other adversarial testing. Notably, between Q2 and Q3, the proportion of adversarial testing increased, from 22 assessments in Q2 (34%) to 34 in Q3 (49%), while benchmarking fell from 46 (72%) to 35 (51%). Only six assessments involved human participants, all of them uplift studies of chemical or biological risks (four others assessed uplift through expert red-teaming). None measured a system's impact on the people using it, such as changes in their beliefs, decisions or well-being.
+
+How independent and rigorous were the assessments?
+
+Independence and rigor are only reviewed for assessments where the assessor published its own account of work done with the developer, which is the case for 29 of the 135 assessments.13 We mapped the 29 against two frameworks: 1) the AI Evaluator Forum's AEF-1 minimum operating conditions for independent third-party evaluations (AVERI staff are among its authors), and 2) the AI Assurance Levels (AALs) defined in AVERI's Frontier AI Auditing paper.
+
+AEF-1 sets 15 requirements under five principles - sufficient access and resources, minimized conflicts of interest, analytic autonomy, transparent methods and results, and protection of sensitive information.14 We checked each of the 29 accounts against each of the 15 requirements. 19% of these checks found evidence that the requirement was met, rising from 17% in Q2 to 23% in Q3. Here, a requirement counts as supported (or evidenced as met) when the assessor’s own account says it was met or provides enough detail to make it clear. The median account addressed 10 of AEF-1's 26 conditions, and nine accounts evidenced none of the requirements. No account evidenced all 15 as met. Transluce's mental-health behavior evaluation came closest, with 14, ahead of SecureBio's review of Anthropic's chemical and biological risk case, with 13.
+
+AEF-1's requirements in the assessors' own accounts
+Both quarters
+Q2
+Q3
+SUFFICIENT ACCESS AND RESOURCES
+Technical access
+2 met
+Compute and query capacity
+5 met
+Enough time
+3 met
+MINIMIZED CONFLICTS OF INTEREST
+Pay not contingent on results
+8 met
+No developer control of the assessor
+20 met
+Conflict-of-interest policy applied
+3 met
+Conflicts disclosed
+5 met
+Recusals
+3 met
+ANALYTIC AUTONOMY
+Control of methods and scoring
+5 met
+Editorial control of findings
+4 met
+TRANSPARENT METHODS AND RESULTS
+Methods open to scrutiny
+11 met
+No redaction to hide concerning findings
+0 met
+PROTECTION OF SENSITIVE INFORMATION
+Permission to publish non-public results
+9 met
+Confidential information protected
+4 met
+Responsible-disclosure policy
+2 met
+Supported
+Partially supported
+Contradicted
+Not disclosed
+Not applicable
+AEF-1 (December 2025) is designed for evaluators to complete about their own work; we applied it from the outside, using public accounts only. Contradicted means the account discloses a fact that conflicts with the requirement, such as a developer’s right to redact findings for reasons beyond those AEF-1 allows; an account that says nothing cannot conflict.
+
+In general, the accounts described how the testing was done, but did not provide great detail on the assessors’ terms of engagement. Most describe their methods, but few say whether the time was adequate, how the assessor was paid, how conflicts of interest were managed, or who controlled publication. Nine disclosed that the developer had rights to block or redact findings beyond the limits AEF-1 sets (privacy, trade secrets, information hazards and accuracy), with the other 20 not specifying the developer’s rights. Only four accounts were published with an AEF-1 checklist.15
+
+AALs describe how much confidence an assessment's conclusions can support, from limited (AAL-1) to very high (AAL-4). In all, 11 accounts, from METR, SecureBio, Transluce, and METR with Redwood Research, map indicatively to AAL-1 - each documents a bounded engagement, the access the assessor had, and a conclusion it reached itself, with its limitations stated. The other 18 report their tests but not the terms of the engagement. None reaches AAL-2, which rests on direct evidence rather than company representations, gray-box access, extensive internal documentation and some continuous monitoring. The closest are METR's pilot on internal AI agents at four developers, SecureBio's months-long review of Anthropic's chemical and biological risk case, and METR and Redwood Research's investigation inside OpenAI.
+
+What this means for frontier AI auditing
+
+Here, we briefly give AVERI's view of what this data means for frontier AI auditing.
+
+Public reports of independent assessment are concentrated on a few developers. 21 of the 54 frontier models had no independent assessment, four developers had none at all, and Anthropic, OpenAI and Meta account for 108 of the 135 assessments. The amount of coverage generally follows which developers choose to commission work for closed-weight models. Assessment of open-weight models remains relatively thin, with only two developers granting access to independent assessors before releasing the weights. Only seven assessments considered beyond a model, and only five involved checking compliance with a claim the developer had made. Coverage is uneven across risks - radiological and nuclear risks were named directly in only three assessments, and six of the seven assessments of automated AI R&D concerned one developer, Anthropic.
+
+Quality and rigor is difficult to judge. For 100 of the 135 assessments, the assessor published no substantive account of the work, and for 94 the developer's summary is the only public account. Commercial firms do most of the reported work, but publish the least. Where independent accounts of assessment do exist, they generally lack sufficient detail to determine independence or rigor - for example, AEF-1's requirements are evidenced as met only 19% of the time, and nine accounts disclose developer rights to block or redact findings beyond the limits AEF-1 sets. Much of the testing also says little about the system people actually use - only a third of safeguard tests ran on the safeguards as deployed, and only 11 assessments involved testing after release.
+
+There are signs of progress over time. The share of AEF-1 requirements evidenced as met rose from 17% in Q2 to 23% in Q3. Assessments involving METR, SecureBio, Transluce and Redwood Research, with a bounded engagement, stated access, the assessor's own conclusions and limitations, show that some work is becoming more standardized. About half of OpenAI's assessments have the assessor's own account, which shows that a greater degree of transparency is achievable at a leading developer.
+
+While these conclusions are drawn solely from public reporting, this is likely to be reasonably reflective of the ecosystem today. Because these assessments are largely voluntary, these results should not necessarily be read as criticism of the assessors themselves.
+
+For independent assessment to generate well-founded confidence in the safety claims and practices of frontier AI developers, we suggest three areas for further voluntary improvements, which can be pursued alongside developing mandatory assessment requirements:
+
+Developers should agree engagement terms that allow assessors to publish more information such as access, terms and publication rights, and assessors should publish them by default.
+Assessment should cover more frontier developers and models, including open-weight and non-US developers. We discuss more about what this should include here.
+Assessments should move beyond model testing to developers' practices and internal use of AI, where higher assurance levels call for direct evidence rather than company representations.
+Further information
+
+METHOD AND DATA
+
+Scope and definitions →
+The inclusion criteria and the frontier-model test.
+Methodology →
+How assessments were found, coded and checked, and the limits of the review.
+Repository →
+All 135 assessments, searchable and filterable, each with its sources and coding.
+Feedback

@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000662",
+  "url": "https://stateofaiassessment.averi.org/",
+  "capturedAt": "2026-12-22T12:00:51Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 619297,
+    "sha256": "c03fc043002a74083e98054857bac135e029d02e3a6f679ad474230c3b44a16f",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.72",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "437862A4EF31260D0030A83B295273E1",
+      "status": 200,
+      "url": "https://stateofaiassessment.averi.org/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 12370,
+      "afterScrollHeight": 12370,
+      "wantedHeight": 12000
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "a167119504a97d9df57740909d732ec6938d4b0163f292b3db5c000a9b4fe82a",
+    "width": 1366,
+    "height": 12000,
+    "bytes": 2250011,
+    "format": "jpeg",
+    "truncated": true,
+    "feedClipped": false,
+    "firstLoadHeight": 12370,
+    "afterScrollHeight": 12370
+  },
+  "record": {
+    "capturedAt": "2026-12-22T12:00:51Z",
+    "url": "https://stateofaiassessment.averi.org/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 619297,
+      "sha256": "c03fc043002a74083e98054857bac135e029d02e3a6f679ad474230c3b44a16f"
+    },
+    "finalUrl": "https://stateofaiassessment.averi.org/",
+    "httpStatus": 200,
+    "title": "State of AI Assessment - 2026 Q2-Q3",
+    "rendered": {
+      "textChars": 26811,
+      "textSha256": "db76548c77c271ceba347971d090b54804a05a745da2bf9c5a741562bc5cec58",
+      "htmlSha256": "5d8f3f9618d43d4680340a8e210f1f78ae2fc83de0a6f90830be100f4c45e612"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "a167119504a97d9df57740909d732ec6938d4b0163f292b3db5c000a9b4fe82a",
+      "width": 1366,
+      "height": 12000,
+      "bytes": 2250011,
+      "format": "jpeg",
+      "truncated": true,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.72)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

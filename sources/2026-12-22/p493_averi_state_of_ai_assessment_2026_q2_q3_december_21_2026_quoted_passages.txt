@@ -1,0 +1,10 @@
+Source: AVERI, "State of AI Assessment - 2026 Q2-Q3" (December 21, 2026)
+Addresses: https://stateofaiassessment.averi.org/
+Read: averi_pages.txt: 2026-12-22 19:47 (Taipei) typed by hand from the page text returned by the connected Chrome, 4,767 bytes, SHA-256 9282749ab2e9135812d2889338dc812c0b46109c400c58ed0f3d78126ce7a7f1; averi.html: 2026-12-22 19:42 (Taipei) fetched by script, 619,297 bytes, SHA-256 c03fc043002a74083e98054857bac135e029d02e3a6f679ad474230c3b44a16f. Text extracted by script where fetched by script.
+Only the passages that the entries quote.
+
+- State of AI Assessment - 2026 Q2-Q3
+- independent assessment is concentrated on a few developers and its quality is hard to judge
+- what the public record shows about how the work was done, not whether an assessment's conclusions were right.
+- uses public evidence only
+- That something was not located does not mean it does not exist.

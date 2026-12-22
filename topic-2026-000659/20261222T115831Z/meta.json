@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000659",
+  "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+  "capturedAt": "2026-12-22T11:58:31Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 187645,
+    "sha256": "c80d79f2d146b83668ccae1ab7ff7cbe861d5fd8e5dde5106aee115d8b74d80c",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.72",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "4317D1D6887091DA45D76D58E6B77926",
+      "status": 200,
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 9499,
+      "afterScrollHeight": 9499,
+      "wantedHeight": 9499
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "718432eb0f4056dc4e66f870dc6bb6fe48186959b478a64d9214b70d8856159a",
+    "width": 1366,
+    "height": 9499,
+    "bytes": 1530508,
+    "format": "jpeg",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 9499,
+    "afterScrollHeight": 9499
+  },
+  "record": {
+    "capturedAt": "2026-12-22T11:58:31Z",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 187645,
+      "sha256": "c80d79f2d146b83668ccae1ab7ff7cbe861d5fd8e5dde5106aee115d8b74d80c"
+    },
+    "finalUrl": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "httpStatus": 200,
+    "title": "Piloting a speed limit on AI self-improvement \\ Anthropic",
+    "rendered": {
+      "textChars": 15911,
+      "textSha256": "5f5f4215a4839f1eaa9e1ab07750848f80f87984947a9f297a84fe6515c2c026",
+      "htmlSha256": "ce5a9bffbf4a3604b77df5e29b1e7a6fafd96bbeca7f43846c5d66f40b71e4f8"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "718432eb0f4056dc4e66f870dc6bb6fe48186959b478a64d9214b70d8856159a",
+      "width": 1366,
+      "height": 9499,
+      "bytes": 1530508,
+      "format": "jpeg",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.72)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261222000045",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261222000045/https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- Wayback Machine Keep the news in the Wayback Machine. Sign Fight for the Future's letter . Close banner 10 Days Left The Wayback Machine needs your help, and 20"
+    }
+  }
+}

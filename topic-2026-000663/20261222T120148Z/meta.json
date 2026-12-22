@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000663",
+  "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/",
+  "capturedAt": "2026-12-22T12:01:48Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 403,
+    "contentType": "text/html",
+    "bytes": 704,
+    "sha256": "6e399eeedb959c11bba2a0c38d2be00dbf52c8097a3302c05930790a6a8e22df",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.72",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "F95528604FE5F4AAC9DD4FE34A28C7B8",
+      "status": 403,
+      "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "e1bd660f323d5d6e96810d75cf28daf2431e7b737cd658f988fb5903712b9999",
+    "width": 1366,
+    "height": 900,
+    "bytes": 20527,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-22T12:01:48Z",
+    "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/",
+    "raw": {
+      "status": 403,
+      "contentType": "text/html",
+      "bytes": 704,
+      "sha256": "6e399eeedb959c11bba2a0c38d2be00dbf52c8097a3302c05930790a6a8e22df"
+    },
+    "finalUrl": "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/",
+    "httpStatus": 403,
+    "title": "Access Denied",
+    "rendered": {
+      "textChars": 396,
+      "textSha256": "f2cf520776028c9a29798ee416ec4d1df17b2c66a6063d271cb124778446b074",
+      "htmlSha256": "c7612e9fd284cb443a743fd6b03868272d8d3bda74d34b2fd438ce21c13a4937"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "e1bd660f323d5d6e96810d75cf28daf2431e7b737cd658f988fb5903712b9999",
+      "width": 1366,
+      "height": 900,
+      "bytes": 20527,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.72)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261221185154",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261221185154/https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

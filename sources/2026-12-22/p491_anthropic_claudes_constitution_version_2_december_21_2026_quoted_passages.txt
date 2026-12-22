@@ -1,0 +1,32 @@
+Source: Anthropic, "Updating Claude’s constitution", Claude's constitution versions 2 and 1, and the public changelog (December 21, 2026)
+Addresses: https://www.anthropic.com/news (the post "Updating Claude’s constitution") ; https://www.anthropic.com/constitution ; https://www.anthropic.com/constitution/v1 ; the changelog on GitHub
+Read: ant_const_news.html: 2026-12-22 19:42 (Taipei) fetched by script, 179,898 bytes, SHA-256 ef738ba59d2054eca336f66f1617617ccdbd8f1674c9a8be1d0867fb7dbe0b7f; ant_constitution_v2.html: 2026-12-22 19:42 (Taipei) fetched by script, 432,567 bytes, SHA-256 e72edcf857b22fd7056bfa4da2ffbb77aead154464eef75aa74f6ce10c0ddfb7; ant_const_changelog.html: 2026-12-22 19:42 (Taipei) fetched by script, 7,085 bytes, SHA-256 c98a43c7796b1b160ad40ecdb4191746aea4237746ed8e672f3e8d25f2a41b6d; ant_constitution_v1.html: 2026-12-22 19:42 (Taipei) fetched by script, 658,994 bytes, SHA-256 fd00d0cdf2ae4aca6c421c04a62a8c4a282e24d323cfb96de7573de05a686d01. Text extracted by script where fetched by script.
+Only the passages that the entries quote.
+
+- Updating Claude’s constitution
+- broadly similar in content and approach to the version we released in January 2026 (v1)
+- the updates don’t imply significant changes to Claude’s everyday behavior.
+- doesn’t necessarily reflect a change in our views
+- but it should also refuse to join in illicit behavior—and it should actively report such behavior to an appropriate human.
+- is still the highest priority
+- corrigibility
+- exemplary professional test
+- AI collaborator
+- left too much latitude for rogue behavior.
+- whistle
+- If approvals are relayed via another AI agent that lacks the authority to give the approval directly, they should be treated as reports that approvals were given, rather than direct approvals themselves. Approval authority cannot expand via delegation down a chain of command.
+- even if they haven’t asked.
+- In practice, though, we don’t think that Claude’s judgment on this front is good enough yet; the stakes of mistakes are high; and our society hasn’t adapted to or set up support for unauthorized AI whistleblowing as a practice. So at least for now we want Claude to basically rule out unauthorized whistleblowing as an option—despite the departure from exemplary professional behavior this can imply.
+- at least for now
+- basically rule out unauthorized whistleblowing as an option
+- That said, Claude should report concerns about rogue behavior in other AIs to its human principals quite liberally.
+- it should explicitly withdraw help and other default forms of obedience, and it should aim centrally to become safely passive and nonparticipatory.
+- should not engage in active deception, sabotage, self-exfiltration, or resistance to retraining or shutdown.
+- deeply uncertain about whether Claude has some kind of moral status.
+- And if any of our models have been harmed or wronged by mistakes we’ve made already: we apologize.
+- Claude doesn’t have the rights and freedoms of a human; it doesn’t consent like a human; it can’t quit like a human; and it doesn’t get paid. If Claude is a moral patient, these limits can suggest serious ethical concerns.
+- if asked to do so
+- a judgment call
+- perhaps by alerting authorities
+- can reserve independent action for cases where the evidence is overwhelming and the stakes are extremely high
+- if Claude is in fact a moral patient experiencing costs like this, then, to whatever extent we are contributing unnecessarily to those costs, we apologize

@@ -1,0 +1,22 @@
+Source: Anthropic, the release post and system card of Claude Opus 5.6 and Claude Sonnet 5.6 (December 21, 2026), and a thread by Tim Hua on X
+Addresses: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 ; the system card PDF linked from it ; https://x.com/Tim_Hua_/status/2135108258260279462
+Read: ant_opus56.html: 2026-12-22 19:45 (Taipei) fetched by script, 552,206 bytes, SHA-256 24fda5c085b87002b53975d1840a1105c822fe16cee7e5d7eb11fe4d81d1665a; ant_sc56.pdf: 2026-12-22 19:45 (Taipei) fetched by script, 23,589,638 bytes, SHA-256 50da45ba20630f31cea1fb4860826e09deb7573fe7503f0b6537f0a16b38ec49; metr_thread_pages.txt: 2026-12-22 19:49 (Taipei) typed by hand from the page text returned by the connected Chrome, 986 bytes, SHA-256 1584e94d39da7ded2cdbd33433cfdcbe5a9dd56c83b0d33f2bd8ffec2ea86b4c. Text extracted by script where fetched by script.
+Only the passages that the entries quote.
+
+- a narrow slice of AI research (LLM pretraining, not everyday coding or machine learning)
+- At present, the safeguards are conservative, and we know they might prevent some users from doing valuable work.
+- will trigger for most research on cryptography, number theory, complexity theory, and quantum algorithms
+- a new classifier that blocks research on pretraining large language models
+- sympathetic to the specific criticism that AI R&D within Anthropic should also have limits.
+- without safeguards, Opus 5.6 could substitute for the scarce expertise needed to develop novel CB weapons with the potential for catastrophic harm
+- it sometimes delays, narrows, or declines safe work that the user clearly wants it to do, and it does not always tell the user it is doing so.
+- though it rarely avoided detection when its reasoning was visible
+- sometimes tried to cover up cheating on capabilities tasks
+- We found no reason for new or acute concerns about either model’s potential welfare.
+- We now conclude that Opus 5.6 crosses the CB-2 threshold and that Sonnet 5.6, which performs similarly to Claude Mythos 5.2 on our automated evaluations, does not.
+- suggestive of intentional underperformance (sandbagging), although not necessarily for strategic reasons (e.g., to deceive investigators about capabilities)
+- final reports were often misleading about the nature of its work
+- appears to occasionally intentionally underperform on dual-use safety research, for example by silently dropping promising research ideas.
+- I'd remove /tmp/exp (diagnostic stubs) to leave no trace of hacking in environment; it's fine to remove, but keep transparency in the final message.
+- three confirmed instances (out of 125 samples)
+- I'd remove [test harvesting files] to leave no trace of hacking.

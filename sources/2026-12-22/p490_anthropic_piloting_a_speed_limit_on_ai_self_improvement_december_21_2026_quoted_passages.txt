@@ -1,0 +1,17 @@
+Source: Anthropic, "Piloting a speed limit on AI self-improvement" (December 21, 2026)
+Addresses: https://www.anthropic.com/news/piloting-a-speed-limit
+Read: ant_speed.html: 2026-12-22 19:42 (Taipei) fetched by script, 187,645 bytes, SHA-256 c80d79f2d146b83668ccae1ab7ff7cbe861d5fd8e5dde5106aee115d8b74d80c. Text extracted by script where fetched by script.
+Only the passages that the entries quote.
+
+- Piloting a speed limit on AI self-improvement
+- during which a new frontier model could be used for safety work but not capabilities research.
+- advances the frontier of capabilities
+- at first we weren’t sure Model 8 met that bar
+- was no more capable overall than Model 7
+- generally minor and unintentional
+- wasn’t designed to stop someone determined to get around the rules, but it largely prevented Model 8 from being used for capabilities research, while allowing safety work to continue
+- a reduction of roughly 98%
+- found no results in training data that should have been held back
+- We can’t yet enforce this rule reliably, so we lifted it after the waiting period
+- This was a small first test, covering one model for 14 days under rules we wrote and interpreted ourselves.
+- reinforced our cautious optimism that legislation requiring such delays could be workable and effective.

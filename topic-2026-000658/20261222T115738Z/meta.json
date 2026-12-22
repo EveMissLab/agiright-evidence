@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000658",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions",
+  "capturedAt": "2026-12-22T11:57:38Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 5794,
+    "sha256": "f648df6d47d940ee6cb72177387259bddad3739590a98a66aa20c47a33fafffd",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.72",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "20072161E0E28B82658AED7C006378E7",
+      "status": 403,
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "baaa91fbde6c1e031613521fe47b431476121c27c81eb481690aaf826333b79a",
+    "width": 1366,
+    "height": 900,
+    "bytes": 32384,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-22T11:57:38Z",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions",
+    "raw": {
+      "status": 403,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 5794,
+      "sha256": "f648df6d47d940ee6cb72177387259bddad3739590a98a66aa20c47a33fafffd"
+    },
+    "finalUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions",
+    "httpStatus": 403,
+    "title": "Just a moment...",
+    "rendered": {
+      "textChars": 264,
+      "textSha256": "9a891484e70b5bdda627ea45702aecabf2b21568ed6d12a1a8b893e66188dfa8",
+      "htmlSha256": "f73e1221f7de95054a010499a06e041c686198aa95bf157a269222a2902c5b07"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "baaa91fbde6c1e031613521fe47b431476121c27c81eb481690aaf826333b79a",
+      "width": 1366,
+      "height": 900,
+      "bytes": 32384,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.72)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

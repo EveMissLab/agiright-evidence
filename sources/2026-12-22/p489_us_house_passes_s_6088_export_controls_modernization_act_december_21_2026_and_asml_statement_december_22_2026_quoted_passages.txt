@@ -1,0 +1,25 @@
+Source: U.S. Congress, S. 6088 (all actions; House roll call 382; enrolled bill), the House Select Committee on the Chinese Communist Party release of December 21, 2026, and ASML's statement of December 22, 2026
+Addresses: https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions ; https://clerk.house.gov/Votes/2026382 ; https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm ; https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation ; https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act
+Read: cg_s6088_actions_pages.txt: 2026-12-22 19:47 (Taipei) typed by hand from the page text returned by the connected Chrome, 979 bytes, SHA-256 2936be3060e3b1c0287d2f8f2f743b347a3c3cf6198ef9b18fc7b93c0d1f411d; clerk_382.html: 2026-12-22 19:42 (Taipei) fetched by script, 402,908 bytes, SHA-256 87520602e8fb6673131769a2c0008c82dba42de456b2d7855d42d112deb3807f; gpo_s6088_enr.html: 2026-12-22 19:42 (Taipei) fetched by script, 114,005 bytes, SHA-256 730f9237e04d41411303a73fc331c3a4c6adda027e11cc9444d0f2fc602e2232; house_pr.html: 2026-12-22 19:46 (Taipei) fetched by script, 51,812 bytes, SHA-256 31e52c8b5f6e222384a838622d679f37a728d410eb939e686ea07649dd8a66b2; asml_pages.txt: 2026-12-22 19:47 (Taipei) typed by hand from the page text returned by the connected Chrome, 1,389 bytes, SHA-256 e6794824a39498c069aad3bce02d25ecfa5ad9ea38a1a78f969ad4cf45cc3939. Text extracted by script where fetched by script.
+Only the passages that the entries quote.
+
+- Motion to reconsider laid on the table Agreed to without objection.
+- Passed House
+- On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 331 - 0 (Roll no. 382).
+- Mr. Mast moved to suspend the rules and pass the bill.
+- Export Controls Modernization Act
+- Export Controls Modernization Act of 2026
+- covered integrated circuit
+- not later than 150 days after the date of the enactment of this Act
+- chip security mechanism
+- The legislation includes chip location verification, makes sure American companies have first access to the best chips, and aligns our allies’ export controls on semiconductor manufacturing equipment with U.S. export controls already in place.
+- now it goes to President Donald Trump.
+- It cracks down on chip smuggling efforts like the Megaspeed scandal
+- The Chip Security Act
+- The AI Overwatch Act
+- The MATCH Act
+- MATCH Act
+- ASML acknowledges the US Congressional vote on the MATCH Act.
+- The Congressional vote does not in itself introduce immediate changes to ASML's operations.
+- does not in itself introduce immediate changes to ASML's operations
+- Overall we remain concerned that the MATCH Act could weaken ASML’s ability to fulfill servicing obligations in China, putting our intellectual property and expertise at risk, and potentially accelerate the development of alternatives.
