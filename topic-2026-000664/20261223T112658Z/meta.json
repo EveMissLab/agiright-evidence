@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000664",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+  "capturedAt": "2026-12-23T11:26:58Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 438498,
+    "sha256": "5b5267e76f000b43833bbc2cffc3914bbcb34a683346e55b4cd7b443fef88e32",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "3B37B3EA4B722CC4D778B63B4AD86775",
+      "status": 200,
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 131321,
+      "afterScrollHeight": 131321,
+      "wantedHeight": 12000
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "ec42e096533f7c842a806e6e16bd14172297883d205233135744904e05a17feb",
+    "width": 1366,
+    "height": 12000,
+    "bytes": 2402245,
+    "format": "jpeg",
+    "truncated": true,
+    "feedClipped": false,
+    "firstLoadHeight": 131321,
+    "afterScrollHeight": 131321
+  },
+  "record": {
+    "capturedAt": "2026-12-23T11:26:58Z",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 438498,
+      "sha256": "5b5267e76f000b43833bbc2cffc3914bbcb34a683346e55b4cd7b443fef88e32"
+    },
+    "finalUrl": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "httpStatus": 200,
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems - METR",
+    "rendered": {
+      "textChars": 273649,
+      "textSha256": "693cb89be34dd0f1ddcad452182d297060f00e8396dc6455995999906da205ea",
+      "htmlSha256": "8e6830dc1cc0392782c54547a97bebef988fba6befe4c6d7bd7f9a994d619389"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "ec42e096533f7c842a806e6e16bd14172297883d205233135744904e05a17feb",
+      "width": 1366,
+      "height": 12000,
+      "bytes": 2402245,
+      "format": "jpeg",
+      "truncated": true,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261222195547",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261222195547/https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

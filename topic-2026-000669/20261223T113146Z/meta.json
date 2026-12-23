@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000669",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "capturedAt": "2026-12-23T11:31:46Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html",
+    "bytes": 151896,
+    "sha256": "7d186ce995b360a0afd1b7636c987b3fc161f82a4265ac377342a859f50851b5",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "C1883E35F07914B9EA1269112ADE1FD4",
+      "status": 200,
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 7636,
+      "afterScrollHeight": 7636,
+      "wantedHeight": 7636
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "bb28db6e88f83308fac0c0f88d9173a56ed363a27d6dd8f4735b7370a976a0b0",
+    "width": 1366,
+    "height": 7636,
+    "bytes": 807117,
+    "format": "jpeg",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 7636,
+    "afterScrollHeight": 7636
+  },
+  "record": {
+    "capturedAt": "2026-12-23T11:31:46Z",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 151896,
+      "sha256": "7d186ce995b360a0afd1b7636c987b3fc161f82a4265ac377342a859f50851b5"
+    },
+    "finalUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "httpStatus": 200,
+    "title": "Real-time security oversight for autonomous AI agents — Google DeepMind",
+    "rendered": {
+      "textChars": 6828,
+      "textSha256": "e382e06b4c4653b9d0812ec422e74f41984b9465d3eb9fda87de82728203b4d1",
+      "htmlSha256": "28cc2c2b4cbb5fae331f5924a52574cf261c1f4e45ee191a7affe22a1d788609"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "bb28db6e88f83308fac0c0f88d9173a56ed363a27d6dd8f4735b7370a976a0b0",
+      "width": 1366,
+      "height": 7636,
+      "bytes": 807117,
+      "format": "jpeg",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261222153947",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261222153947/https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

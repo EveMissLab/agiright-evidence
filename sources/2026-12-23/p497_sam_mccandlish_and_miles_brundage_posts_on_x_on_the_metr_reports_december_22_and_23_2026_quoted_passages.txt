@@ -1,0 +1,6 @@
+Source: Posts on X by Sam McCandlish (December 22, 2026) and Miles Brundage (December 23, 2026)
+Addresses: https://x.com/Sam_McCandlish/status/2135454597938553079 ; https://x.com/Miles_Brundage/status/2135547165741347036
+Read: x_mccandlish.txt: 2026-12-23 19:21 (Taipei) typed by hand from the page text returned by the connected Chrome, 2,556 bytes, SHA-256 7087796a7bf65074da0c4b5fd483e9378d4e0c0c7267687467a59912d666517f; x_brundage.txt: 2026-12-23 19:22 (Taipei) typed by hand from the page text returned by the connected Chrome, 446 bytes, SHA-256 4bc5571586ee967029bade9178ba3ccec7cd237a75cfc89aa9247fcf49cc3cae. Text extracted by script where fetched by script.
+Only the passages that the entries quote.
+
+- Our oversight isn’t yet where it would need to be

@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000665",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+  "capturedAt": "2026-12-23T11:28:25Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 1075489,
+    "sha256": "fd2b89bd1b65402c4d7a6c1546ac5a0c33da8b39bf091e930298d9eb1e0376b6",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "EE1441765FB14A90E7B6EBD6450B1D42",
+      "status": 200,
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 342420,
+      "afterScrollHeight": 342409,
+      "wantedHeight": 12000
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "0969e6931d4b96b38e5b48442612eaf7b6a3bca92de4b0f5e2eff0a29fd1f5ea",
+    "width": 1366,
+    "height": 12000,
+    "bytes": 1806645,
+    "format": "jpeg",
+    "truncated": true,
+    "feedClipped": false,
+    "firstLoadHeight": 342420,
+    "afterScrollHeight": 342409
+  },
+  "record": {
+    "capturedAt": "2026-12-23T11:28:25Z",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 1075489,
+      "sha256": "fd2b89bd1b65402c4d7a6c1546ac5a0c33da8b39bf091e930298d9eb1e0376b6"
+    },
+    "finalUrl": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+    "httpStatus": 200,
+    "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models - METR",
+    "rendered": {
+      "textChars": 729217,
+      "textSha256": "ebeb8089d1bbad3c852a47735a388840bd77f931f867025c6ebaa892284a5937",
+      "htmlSha256": "2876e799faf22d4d0fa368bfa5ee4fd8830157b0c659bad85a897a7862672e0d"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "0969e6931d4b96b38e5b48442612eaf7b6a3bca92de4b0f5e2eff0a29fd1f5ea",
+      "width": 1366,
+      "height": 12000,
+      "bytes": 1806645,
+      "format": "jpeg",
+      "truncated": true,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261223013055",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261223013055/https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

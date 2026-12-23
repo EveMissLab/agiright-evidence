@@ -1,0 +1,8 @@
+Source: METR, "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems" (December 22, 2026)
+Addresses: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+Read: metr_control.html: 2026-12-23 19:13 (Taipei) fetched by script, 438,498 bytes, SHA-256 5b5267e76f000b43833bbc2cffc3914bbcb34a683346e55b4cd7b443fef88e32. Text extracted by script where fetched by script.
+Only the passages that the entries quote.
+
+- Independent Assessment of Anthropic’s Agent Control and Monitoring Systems
+- would plausibly have been able to seriously undermine Anthropic’s internal agent oversight
+- SI

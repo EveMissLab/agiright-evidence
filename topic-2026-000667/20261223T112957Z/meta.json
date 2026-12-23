@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000667",
+  "url": "https://openai.com/index/openai-safety-cases-update/",
+  "capturedAt": "2026-12-23T11:29:57Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 415352,
+    "sha256": "1d0b36669bbb4c8813271db7f2a028af0e61224fb4672773fe9b0648adb1be13",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "12EFED4D48D02989B1CADB9A06E1CC7A",
+      "status": 403,
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "19f3106476ffd7aaee6f6623a20630f862a830c4343a1edb5b0d8737e86b9896",
+    "width": 1366,
+    "height": 900,
+    "bytes": 13900,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-23T11:29:57Z",
+    "url": "https://openai.com/index/openai-safety-cases-update/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 415352,
+      "sha256": "1d0b36669bbb4c8813271db7f2a028af0e61224fb4672773fe9b0648adb1be13"
+    },
+    "finalUrl": "https://openai.com/index/openai-safety-cases-update/",
+    "httpStatus": 403,
+    "title": "Just a moment...",
+    "rendered": {
+      "textChars": 0,
+      "textSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "htmlSha256": "475da79e3e3998aa4361e6285d2829f9436abc1c832a2c1f7f9afbe0edaaeb79"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "19f3106476ffd7aaee6f6623a20630f862a830c4343a1edb5b0d8737e86b9896",
+      "width": 1366,
+      "height": 900,
+      "bytes": 13900,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

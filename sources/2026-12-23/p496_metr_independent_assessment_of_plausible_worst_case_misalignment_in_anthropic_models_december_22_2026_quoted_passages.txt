@@ -1,0 +1,7 @@
+Source: METR, "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models" (December 22, 2026)
+Addresses: https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+Read: metr_align.html: 2026-12-23 19:13 (Taipei) fetched by script, 1,075,489 bytes, SHA-256 fd2b89bd1b65402c4d7a6c1546ac5a0c33da8b39bf091e930298d9eb1e0376b6. Text extracted by script where fetched by script.
+Only the passages that the entries quote.
+
+- Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
+- not decisive enough to make a confident case in either direction.

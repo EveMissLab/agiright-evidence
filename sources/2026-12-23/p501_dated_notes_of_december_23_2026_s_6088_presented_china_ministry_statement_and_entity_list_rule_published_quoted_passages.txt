@@ -1,0 +1,9 @@
+Source: For the dated notes on topics 658 and 646: Congress.gov's S. 6088 actions page, a Xinhua report of December 22, 2026, and the Federal Register API record of document 2026-26009
+Addresses: https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions ; https://english.news.cn/20261222/3c320eae18c7490fbd6ea9cdb9fcfcb8/c.html ; https://www.federalregister.gov/api/v1/documents/2026-26009.json
+Read: cg_s6088_1223.txt: 2026-12-23 19:22 (Taipei) typed by hand from the page text returned by the connected Chrome, 302 bytes, SHA-256 fe11572789e9ba81198557b76dca8dd8b55c2da47f8fe9bc41594e5f3b4d67d0; xinhua_mofcom.html: 2026-12-23 19:15 (Taipei) fetched by script, 9,008 bytes, SHA-256 ff9397f2bf51f46e5207e818cf10169bcaac9ab903ef84f3717d2b3cbe8a3773; fr_entity_api.json: 2026-12-23 19:14 (Taipei) fetched by script, 4,040 bytes, SHA-256 dde2123a8e32ca5cae9b64b12633f57440dfe32a3db3b7d5bbfc11e45f031877. Text extracted by script where fetched by script.
+Only the passages that the entries quote.
+
+- This bill has the status To President
+- 12/21/2026 Senate Presented to President.
+- will resolutely take countermeasures
+- Additions and Revisions to the Entity List

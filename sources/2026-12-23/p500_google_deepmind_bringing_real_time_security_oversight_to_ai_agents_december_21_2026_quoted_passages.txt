@@ -1,0 +1,7 @@
+Source: Google DeepMind, "Bringing real-time security oversight to AI agents" (December 21, 2026)
+Addresses: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+Read: gdm_oversight.html: 2026-12-23 19:14 (Taipei) fetched by script, 151,896 bytes, SHA-256 7d186ce995b360a0afd1b7636c987b3fc161f82a4265ac377342a859f50851b5. Text extracted by script where fetched by script.
+Only the passages that the entries quote.
+
+- Bringing real-time security oversight to AI agents
+- governs what an autonomous agent does before it acts

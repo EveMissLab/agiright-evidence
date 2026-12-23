@@ -1,0 +1,54 @@
+{
+  "id": "topic-2026-000666",
+  "url": "https://x.com/Sam_McCandlish/status/2135454597938553079",
+  "capturedAt": "2026-12-23T11:29:31Z",
+  "tool": "agiright-snapshot/1.0",
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "embedIframeFound": true
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "a9aad4d81d29065e12d60239f8446fc53d63070858b2a0bc718a7fadb79c1897",
+    "width": 640,
+    "height": 900,
+    "bytes": 71481,
+    "format": "png",
+    "truncated": false,
+    "kind": "x-embed"
+  },
+  "record": {
+    "capturedAt": "2026-12-23T11:29:31Z",
+    "url": "https://x.com/Sam_McCandlish/status/2135454597938553079",
+    "finalUrl": "https://x.com/Sam_McCandlish/status/2135454597938553079",
+    "screenshot": {
+      "sha256": "a9aad4d81d29065e12d60239f8446fc53d63070858b2a0bc718a7fadb79c1897",
+      "width": 640,
+      "height": 900,
+      "bytes": 71481,
+      "format": "png",
+      "truncated": false,
+      "kind": "x-embed"
+    },
+    "x": {
+      "statusId": "2135454597938553079",
+      "handle": "Sam_McCandlish",
+      "oembedSha256": "3ee420ae0f2b73d4cce0069de4f371dfe3c6ed0ac9adf1ee44487e2bf9224b85",
+      "embedRendered": true
+    },
+    "suspectedBlock": false,
+    "note": "syndication HTTP 403",
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "skipped",
+      "note": "our save requests to x.com fail (HTTP 523 observed 2026-10-03); no earlier public Wayback capture of this exact URL was found when checked"
+    }
+  }
+}

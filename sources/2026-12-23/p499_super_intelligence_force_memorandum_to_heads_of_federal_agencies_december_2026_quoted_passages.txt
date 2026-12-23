@@ -1,0 +1,13 @@
+Source: Super Intelligence Force, "Coordinating the Enforcement of Federal Law to Protect America and the American People" (undated; reported released December 22, 2026)
+Addresses: https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf
+Read: siforce.pdf: 2026-12-23 19:14 (Taipei) fetched by script, 298,345 bytes, SHA-256 b258d54363586ba11a84f0b801b551e972ae91f0783925936bdd68ca1d4a56b9. Text extracted by script where fetched by script.
+Only the passages that the entries quote.
+
+- The government should not unnecessarily impede SI development with poorly conceived or unduly burdensome regulation.
+- unduly burdensome regulation
+- Use existing criminal, civil, and regulatory authorities to protect the American people
+- consider the modernization of existing regulations or the adoption of additional regulations as may be necessary
+- The use of SI does not alter the basic principle that people and organizations remain responsible for their unlawful conduct when the requisite statutory elements are satisfied. That principle applies to both the developers and users of SI.
+- including in cases involving agentic SI systems, where the facts satisfy the required elements
+- will not hesitate to recommend further legislation to protect our children in those interactions.
+- does not create any right or benefit, substantive or procedural, enforceable at law or in equity by any party against the United States, its departments, agencies, or entities, its officers, employees, or agents, or any other person.

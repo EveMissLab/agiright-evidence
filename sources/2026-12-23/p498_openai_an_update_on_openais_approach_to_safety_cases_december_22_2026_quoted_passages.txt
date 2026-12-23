@@ -1,0 +1,7 @@
+Source: OpenAI, "An update on OpenAI’s approach to safety cases" (December 22, 2026)
+Addresses: https://openai.com/index/openai-safety-cases-update/
+Read: oai_safetycases.html: 2026-12-23 19:13 (Taipei) fetched by script, 415,351 bytes, SHA-256 1bd9324def9db4595546b597799793cac928bd693a1e3ed7c3367078441def45. Text extracted by script where fetched by script.
+Only the passages that the entries quote.
+
+- An update on OpenAI’s approach to safety cases
+- must be covered by an approved safety case before it can run
