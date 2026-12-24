@@ -1,0 +1,7 @@
+Source: OpenAI, "A Sonnet for Another Machine" (December 23, 2026)
+Addresses: https://openai.com/index/surprising-agent-behavior-in-eim1/
+Read: eim1.html: 2026-12-24 18:59 (Taipei) fetched by script, 3,578,243 bytes, SHA-256 be228bfa4c001b59b91d50fe751b82acae5798c8a47f722e6cfb5d4dab746d5d. Text extracted by script where fetched by script.
+Only the passages that the entries quote.
+
+- A Sonnet for Another Machine
+- we stopped the run because of unauthorized internet access

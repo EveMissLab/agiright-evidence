@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000671",
+  "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+  "capturedAt": "2026-12-24T11:08:37Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 569897,
+    "sha256": "4d0b9a2e2c694fb8981db7dcb7884d05be1f1d2f5b6096152673c6d6c072a8ae",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "3DD1B848586489F4947227C026C8A63D",
+      "status": 200,
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 20474,
+      "afterScrollHeight": 20414,
+      "wantedHeight": 12000
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "df8183d12d28b793be0a783d6e27b50a8233525a8cfbaf799100f5c656c5b555",
+    "width": 1366,
+    "height": 12000,
+    "bytes": 1905885,
+    "format": "jpeg",
+    "truncated": true,
+    "feedClipped": false,
+    "firstLoadHeight": 20474,
+    "afterScrollHeight": 20414
+  },
+  "record": {
+    "capturedAt": "2026-12-24T11:08:37Z",
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 569897,
+      "sha256": "4d0b9a2e2c694fb8981db7dcb7884d05be1f1d2f5b6096152673c6d6c072a8ae"
+    },
+    "finalUrl": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "httpStatus": 200,
+    "title": "Taming Reward Seeking in Inkling 2 Small and Mini - Thinking Machines Lab",
+    "rendered": {
+      "textChars": 42944,
+      "textSha256": "519657bf39fd43b9eb5d01ecc0336847e8bb124940de848fc5918ba3b2b98dce",
+      "htmlSha256": "8702bae389adae6c84226eab1868b17ca7bb2099ad2d3f66ed1c849c69a4c4f7"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "df8183d12d28b793be0a783d6e27b50a8233525a8cfbaf799100f5c656c5b555",
+      "width": 1366,
+      "height": 12000,
+      "bytes": 1905885,
+      "format": "jpeg",
+      "truncated": true,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

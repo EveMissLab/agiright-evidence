@@ -1,0 +1,14 @@
+Source: For the dated notes on topics 653, 512 and 655: OpenAI's incident report page (updated December 23), OpenAI's research acceleration page (update of December 23), and a Channel NewsAsia report of December 24, 2026
+Addresses: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/ ; https://openai.com/index/research-acceleration-jagged-frontier/ ; https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476
+Read: eim1_inc.html: 2026-12-24 18:59 (Taipei) fetched by script, 349,923 bytes, SHA-256 a4e6bd65aae3cb2342753ca34a2f3af3a8bc4ff66d7de7f4aa376ac1c552ba4d; jagged.html: 2026-12-24 18:59 (Taipei) fetched by script, 2,008,410 bytes, SHA-256 63cda79998317334bbeff5efe5dd15c0b5751d41efae8c5aabeaae6bc7b0ac22; cna_ms.html: 2026-12-24 18:59 (Taipei) fetched by script, 516,769 bytes, SHA-256 825e4eb931471a4a0cab8d2439fced88e9e10d1e220378af8758b0886d4ed8e3. Text extracted by script where fetched by script.
+The passages that the entries quote, then the short phrases that changed on the report page.
+
+- deliberately modified the software used to run the experiment
+- the pace of capability improvements accelerated in 2026
+- offences linked to the handling of criminal proceeds
+
+Wording under the heading of the December 20 report, as read on December 21 and on December 24 (December 21 copy: 328,752 bytes, SHA-256 5a918cbd5ae0e3b99dfc9c52b019fcd4fa7eff8d592bbef6c20466a386cedfc1):
+- December 21: explain how the chip worked / December 24: explain how GPU programs execute
+- December 21: promptly shut down all remaining instances / December 24: promptly paused all remaining instances
+- December 21: powered by EIM1 / December 24: powered by EIM-1
+- in the December 24 summary and not found in the December 21 text: found no indication that EIM-1 independently bypassed containment.

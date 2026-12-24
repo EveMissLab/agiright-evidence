@@ -1,0 +1,7 @@
+Source: Thinking Machines, "Taming Reward Seeking in Inkling 2 Small and Mini" (December 23, 2026)
+Addresses: https://thinkingmachines.ai/blog/taming-reward-seeking/
+Read: tml.html: 2026-12-24 18:59 (Taipei) fetched by script, 569,536 bytes, SHA-256 8fc5a86800c3c2ce23a7603cd227e8e4aad7befbb42c2975a2e9c04f6525eb69. Text extracted by script where fetched by script.
+Only the passages that the entries quote.
+
+- Taming Reward Seeking in Inkling 2 Small and Mini
+- its final report to the user omitted that action

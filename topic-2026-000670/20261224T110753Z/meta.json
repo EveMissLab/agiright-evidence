@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000670",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+  "capturedAt": "2026-12-24T11:07:53Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 3578243,
+    "sha256": "3240c38c29628738b9a7c4531df6e7d80a874026fffbb7d9561ea7a7c1fd79e2",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "87B37C20219C48858920B2A82A3BCA82",
+      "status": 403,
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "76667d388008a3c00af5cbf2aa1de9c473b88ad1d03991c311aace28199898da",
+    "width": 1366,
+    "height": 900,
+    "bytes": 13894,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-24T11:07:53Z",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 3578243,
+      "sha256": "3240c38c29628738b9a7c4531df6e7d80a874026fffbb7d9561ea7a7c1fd79e2"
+    },
+    "finalUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "httpStatus": 403,
+    "title": "Just a moment...",
+    "rendered": {
+      "textChars": 0,
+      "textSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "htmlSha256": "9a1b665fe65efd2a88a054f6ca131407724513808b434eb6368ac4bd7318c387"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "76667d388008a3c00af5cbf2aa1de9c473b88ad1d03991c311aace28199898da",
+      "width": 1366,
+      "height": 900,
+      "bytes": 13894,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261224050540",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261224050540/https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- Wayback Machine Keep the news in the Wayback Machine. Sign Fight for the Future's letter . Close banner 8 Days Left The Wayback Machine needs your help, and 202"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+Source: Post on X by Sam Altman (@sama), December 23, 2026 (20:56 UTC)
+Addresses: https://x.com/sama/status/2135841878721589325
+Read: x_altman.txt: 2026-12-24 19:01 (Taipei) typed by hand from the page text returned by the connected Chrome, 3,059 bytes, SHA-256 38774b13296f2e93d7f8e132584f22adb7476ae7868b8d849cf509f0d98b45da. Text extracted by script where fetched by script.
+Only the passages that the entries quote.
+
+- we have substantially slowed the rate of our capability improvement
