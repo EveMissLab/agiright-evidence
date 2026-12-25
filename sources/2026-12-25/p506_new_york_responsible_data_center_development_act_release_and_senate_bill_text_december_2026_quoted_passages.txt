@@ -1,0 +1,27 @@
+Source: New York Governor's release of December 24, 2026 on signing S.10642/A.11560, and the text of S.10642 on the New York State Senate site
+Addresses: https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law ; https://www.nysenate.gov/legislation/bills/2025/S10642
+Read: ny_release.txt: 2026-12-25 22:24 (Taipei) typed by hand from the page text returned by the connected Chrome browser, 2,634 bytes, SHA-256 8153b8677551d8be8ba89a093547892bb40dff1242966eeb822fd55d4cf26bdd; ny_bill.html: 2026-12-25 22:07 (Taipei) fetched by script, 147,616 bytes, SHA-256 162e197fce33144bc9d8f9d8591cecdfee8ae4923a859920269919c96817ba30.
+
+From the release:
+
+DECEMBER 24, 2026
+Governor Hochul Signs Nation’s Strongest Data Center Protections into Law
+(Typed by hand from the text the connected Chrome browser returned; only the passages the entry relies on.)
+S.10642/A.11560, The Responsible Data Center Development Act, Makes Large Scale Developers Pay their Own Way, Ends State Sales Tax Breaks and Gives Communities a Seat at the Table
+The new law builds on the Governor’s first-in-nation statewide moratorium established in July.
+The legislation requires data centers with an energy capacity of 20MW or more to procure at least 70 percent of their energy from renewable sources by 2040.
+“If Big Tech wants to do business in New York, these companies will have to pay their own electric bills, invest in our communities, and give New Yorkers a say in what gets built in their own backyards.”
+It also directs the New York State Energy Research and Development Authority (NYSERDA), in coordination with the Department of Public Service (DPS), to establish energy efficiency standards for the design and operation of data centers. The legislation requires the establishment of a service classification for data centers
+The legislation ends State sales tax breaks for data centers 20MW or more
+To receive local tax incentives, new construction projects must enter into project labor agreements that guarantee good-paying jobs. Meanwhile, data centers (20 MW or more) will no longer qualify for discounted hydropower or financial incentives from the New York Power Authority
+Under the law, data centers 36MW and over must give notice to communities, hold at least two public hearings in each host community and enter into a legally binding agreement outlining the benefits they will deliver to host communities before the Department of Environmental Conservation approves any permits.
+hyperscale data centers will now be required to contribute at least $1 million per megawatt of power usage to a community investment fund
+The law will extend Governor Hochul’s nation-leading moratorium on the development of hyperscale data centers 36MW or more by an additional six months, which will take effect following the completion of the ongoing General Environmental Impact Survey (GEIS).
+Once the state completes the GEIS and new policies are in place, the additional six month moratorium will take effect.
+Assemblymember Didi Barrett, Chair of the Energy Committee and the bill’s sponsor said, “After lengthy chapter amendment negotiations that came down to the wire late last night, the Legislature and Governor have come to an agreement on the Responsible Data Center Development Act
+
+From the bill text:
+
+7. "LARGE DATA CENTER" SHALL MEAN A DATA CENTER THAT HAS A PEAK DEMAND OF TWENTY MEGAWATTS OR MORE. § 31-0103. MORATORIUM ON LARGE DATA CENTER PERMIT ISSUANCE. 1. NO PERMIT, CERTIFICATE, REGISTRATION, LICENSE, OR OTHER FORM OF APPROVAL MAY BE ISSUED BY THE DEPARTMENT TO A LARGE DATA CENTER PRIOR TO ONE YEAR AFTER THE EFFECTIVE DATE OF THIS SECTION. 
+
+§ 19-103. RENEWABLE ENERGY USE STANDARDS. EVERY DATA CENTER WITH A PEAK LOAD OF FIVE MEGAWATTS OR MORE SHALL DEMONSTRATE THROUGH ANNUAL THIRD-PARTY INDEPENDENT VERIFICATION ACCEPTABLE TO THE PUBLIC SERVICE COMMISSION THAT IT IS PROCURING, WHETHER THROUGH CONTRACT OR ON-SITE GENERATION, THAT: 1. AT LEAST ONE THIRD OF ITS ELECTRICITY CONSUMPTION IS DERIVED FROM RENEWABLE ENERGY SYSTEMS FOR THE YEARS TWO THOUSAND THIRTY THROUGH TWO THOUSAND THIRTY-FOUR, 2. AT LEAST TWO-THIRDS OF ITS ELECTRICITY CONSUMPTION IS DERIVED FROM RENEWABLE ENERGY SYSTEMS FOR THE YEARS TWO THOUSAND THIRTY-FIVE THROUGH TWO THOUSAND THIRTY-NINE, AND 3. AT LEAST NINETY PERCENT OF ITS ELECTRICITY CONSUMPTION IS DERIVED FROM RENEWABLE ENERGY SYSTEMS IN TWO THOUSAND FORTY AND THEREAFTER. 

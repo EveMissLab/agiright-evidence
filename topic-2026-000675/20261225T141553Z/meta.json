@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000675",
+  "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers",
+  "capturedAt": "2026-12-25T14:15:53Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html",
+    "bytes": 1058953,
+    "sha256": "63454ed5f7a39ba01c1223d93b1e5b498c7175cbaafff298a5135347f04efd5d",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "F263DE08826D8FF26C66B17078319827",
+      "status": 200,
+      "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 42669,
+      "afterScrollHeight": 42669,
+      "wantedHeight": 12000
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "68ebe2d8ad5d669207b418c12d08ad057c94aac1c72a53225a769473ac63cf27",
+    "width": 1366,
+    "height": 12000,
+    "bytes": 1796564,
+    "format": "jpeg",
+    "truncated": true,
+    "feedClipped": false,
+    "firstLoadHeight": 42669,
+    "afterScrollHeight": 42669
+  },
+  "record": {
+    "capturedAt": "2026-12-25T14:15:53Z",
+    "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 1058953,
+      "sha256": "63454ed5f7a39ba01c1223d93b1e5b498c7175cbaafff298a5135347f04efd5d"
+    },
+    "finalUrl": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers",
+    "httpStatus": 200,
+    "title": "Autonomous AI Agents Targeted 130+ US and European Aerospace & Defense Suppliers",
+    "rendered": {
+      "textChars": 64690,
+      "textSha256": "c9ec41b07aa58b02dfc9a183ae0a54214de6c39ae97780ff99d5897a4a007c7f",
+      "htmlSha256": "dda98d61f0b65bdf29f80eb3c469bd6b5d3950f7b9d1ddb38aedccb39f034286"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "68ebe2d8ad5d669207b418c12d08ad057c94aac1c72a53225a769473ac63cf27",
+      "width": 1366,
+      "height": 12000,
+      "bytes": 1796564,
+      "format": "jpeg",
+      "truncated": true,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261221181119",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261221181119/https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

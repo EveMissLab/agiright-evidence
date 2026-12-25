@@ -1,0 +1,9 @@
+Source: Hunt.io, report of December 21, 2026
+Addresses: https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers
+Read: huntio.html: 2026-12-25 22:07 (Taipei) fetched by script, 1,058,953 bytes, SHA-256 63454ed5f7a39ba01c1223d93b1e5b498c7175cbaafff298a5135347f04efd5d.
+
+Only the title and the one passage that the entry quotes.
+
+Autonomous AI Agents Targeted 130+ US and European Aerospace & Defense Suppliers
+
+we found no evidence that Anthropic's Claude models ran any of them

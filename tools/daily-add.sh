@@ -19,7 +19,7 @@ git add -A
 if git diff --cached --quiet; then echo "nothing new to commit"; else
   git commit -q -m "Add evidence and sources for $DATE
 
-Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
+Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>"
   echo "committed: $(git log --oneline -1)"
 fi
 git push -q origin main

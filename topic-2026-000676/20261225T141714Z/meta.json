@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000676",
+  "url": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20261225-messa-natale.html",
+  "capturedAt": "2026-12-25T14:17:14Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html",
+    "bytes": 40359,
+    "sha256": "01c9c983177466566afdf13c3ce98d3659a1f127c66ce889faae890d6d74c0f8",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "DB5363FB4C58AFD3D63682D117960F6C",
+      "status": 200,
+      "url": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20261225-messa-natale.html",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 2662,
+      "afterScrollHeight": 2662,
+      "wantedHeight": 2662
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "79d3bf706785de74e8b9b206bac69d25cafdb51ec95cc03333e6a3574cd39e7e",
+    "width": 1366,
+    "height": 2662,
+    "bytes": 332509,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 2662,
+    "afterScrollHeight": 2662
+  },
+  "record": {
+    "capturedAt": "2026-12-25T14:17:14Z",
+    "url": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20261225-messa-natale.html",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 40359,
+      "sha256": "01c9c983177466566afdf13c3ce98d3659a1f127c66ce889faae890d6d74c0f8"
+    },
+    "finalUrl": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20261225-messa-natale.html",
+    "httpStatus": 200,
+    "title": "The Nativity of the Lord – Mass of the Day (25 December 2026)",
+    "rendered": {
+      "textChars": 6433,
+      "textSha256": "f4562445892e8d28fd75639a7ef1e41c02df3eb2aa632c637c230d2fff6e1b09",
+      "htmlSha256": "ed8ec7e4e164fbbe6386fedc058bddf5812b2bb627b0a0eaff1b68aa973a1e04"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "79d3bf706785de74e8b9b206bac69d25cafdb51ec95cc03333e6a3574cd39e7e",
+      "width": 1366,
+      "height": 2662,
+      "bytes": 332509,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261225114022",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261225114022/https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20261225-messa-natale.html"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

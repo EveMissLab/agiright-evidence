@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000674",
+  "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+  "capturedAt": "2026-12-25T14:15:07Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 403,
+    "contentType": "text/html",
+    "bytes": 553,
+    "sha256": "5f97b901b3ad574c3a772b7062085983ad88c55bdb5af94b59efb0d67483368c",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "F5DA49C8DDFE09BA3F106DD8F2F820B4",
+      "status": 403,
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "b4e2ce8d15c84631ffa960357157c62182619b1eb59dde1f71b8df444cab2b07",
+    "width": 1366,
+    "height": 900,
+    "bytes": 18198,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-25T14:15:07Z",
+    "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+    "raw": {
+      "status": 403,
+      "contentType": "text/html",
+      "bytes": 553,
+      "sha256": "5f97b901b3ad574c3a772b7062085983ad88c55bdb5af94b59efb0d67483368c"
+    },
+    "finalUrl": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+    "httpStatus": 403,
+    "title": "Access Denied",
+    "rendered": {
+      "textChars": 321,
+      "textSha256": "903a96d34aa7c7e9ad1b1aa2b325d9e067c9ae34de5a634c73ab8299c74241a4",
+      "htmlSha256": "35247dc89c406af502503257d92d1508c200b29fa9d12e77d6d6d55574b8b7a2"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "b4e2ce8d15c84631ffa960357157c62182619b1eb59dde1f71b8df444cab2b07",
+      "width": 1366,
+      "height": 900,
+      "bytes": 18198,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261224223205",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261224223205/https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

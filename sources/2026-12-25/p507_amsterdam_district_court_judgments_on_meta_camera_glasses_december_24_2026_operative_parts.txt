@@ -1,0 +1,52 @@
+Source: Rechtbank Amsterdam, summary-proceedings judgments ECLI:NL:RBAMS:2026:12601 and ECLI:NL:RBAMS:2026:12602 of December 24, 2026 (operative parts), and the court's news release of the same day
+Addresses: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden ; https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBAMS:2026:12601 ; https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBAMS:2026:12602
+Read: nl_release.html: 2026-12-25 22:06 (Taipei) fetched by script, 186,251 bytes, SHA-256 ec686fbf1ee467d5b7c7e2a95d789e62f4217112ef1af80cdeb774d6313cf747; nl_ruling_01.html: 2026-12-25 22:07 (Taipei) fetched by script, 98,807 bytes, SHA-256 ff872c847660eadc2a4897a8c0627b3cb00e1305dbfc9a543b1d0a86abc49329; nl_ruling.html: 2026-12-25 22:06 (Taipei) fetched by script, 74,130 bytes, SHA-256 38c6d7497e269250dc39c65292bde6f7d94be7e2708040219c85629a1ea34df9.
+
+ECLI:NL:RBAMS:2026:12601
+
+4.48. Het onder punt II (zowel primair als subsidiair) van het petitum gevorderde gebod om op straffe van dwangsommen de functionaliteit van reeds verkochte Meta-brillen aan te passen, zodat het niet langer mogelijk is om beeld- en/of geluidsopnamen te maken, tenzij daarvoor toestemming is verkregen, zal ook worden afgewezen. Offlimits en Firewall hebben niet aannemelijk gemaakt dat Meta in staat zal zijn om de functionaliteit van reeds verkochte producten op die wijze aan te passen, en dat Meta gerechtigd is tot een dergelijke inbreuk op de eigendomsrechten van derden. 
+
+De beslissing
+De voorzieningenrechter
+5.1.
+verbiedt MPT Ltd met onmiddellijke ingang om in Nederland de Meta-bril, zoals gedefinieerd onder 2.3 aan te bieden en/of via derden aan te doen bieden aan het publiek,
+waarbij de door Offlimits en Firewall als productie 16 ingediende lijst van brillen die als Meta-bril moeten worden aangemerkt, zal worden aangehecht aan dit vonnis,
+5.2.
+gebiedt MPT Ltd om uiterlijk 17 januari 2027 schriftelijk aan Offlimits en Firewall te bevestigen dat en op welke wijze zij heeft voldaan aan de veroordeling onder 5.1,
+5.3.
+veroordeelt MPT Ltd om aan Offlimits en Firewall met ingang van 18 januari 2027 een dwangsom te betalen van € 100.000 voor iedere dag of gedeelte daarvan dat zij niet aan een van de veroordelingen onder 5.1 of 5.2 voldoet, tot een maximum van € 10.000.000 is bereikt,
+5.4.
+verbiedt Meta Ierland met onmiddellijke ingang met behulp van de Meta-bril vastgelegd beeld- en/of geluidsmateriaal dat herleidbaar is tot natuurlijke in Nederland woonachtige personen te verwerken of verder te verwerken (waaronder mede wordt begrepen: het trainen van een AI-model), zolang daarvoor geen geldige rechtsgrondslag als bedoeld in artikel 6 AVG of artikel 9 AVG is,
+5.5.
+gebiedt Meta Ierland om uiterlijk 17 januari 2027 schriftelijk aan Offlimits en Firewall te bevestigen dat en op welke wijze zij heeft voldaan aan de veroordeling onder 5.4,
+5.6.
+veroordeelt Meta Ierland om aan Offlimits en Firewall met ingang van 18 januari 2027 een dwangsom te betalen van € 100.000 voor iedere dag of gedeelte daarvan dat zij niet aan een van de veroordelingen onder 5.4 of 5.5 voldoet, tot een maximum van € 10.000.000 is bereikt,
+5.7.
+veroordeelt MPT Ltd en Meta Ierland hoofdelijk in de proceskosten van Offlimits en Firewall van € 2.941,14, te betalen binnen veertien dagen na aanschrijving daartoe, te vermeerderen met € 98 plus de kosten van betekening voor het geval het vonnis wordt betekend,
+5.8.
+veroordeelt Offlimits en Firewall hoofdelijk in de proceskosten van Luxottica van € 2.690, te vermeerderen met € 98 plus de kosten van betekening voor het geval het vonnis wordt betekend,
+5.9.
+veroordeelt Offlimits en Firewall hoofdelijk tot betaling van de wettelijke rente als bedoeld in artikel 6:119 BW over de proceskosten (i) ad € 2.690 als deze niet binnen veertien dagen na vandaag zijn betaald en (i) ad € 98 plus de kosten van betekening als deze niet binnen veertien dagen na betekening zijn betaald,
+5.10.
+verklaart dit vonnis tot zover uitvoerbaar bij voorraad,
+5.11.
+wijst het meer of anders gevorderde af.
+
+ECLI:NL:RBAMS:2026:12602
+
+De beslissing
+De voorzieningenrechter
+5.1.
+verbiedt Meta Ierland met behulp van de Meta-bril vastgelegd beeld- en/of geluidsmateriaal met gegevens die herleidbaar zijn tot natuurlijke personen die in Nederland woonachtig zijn, inclusief gezichtskenmerken, te verwerken of verder te verwerken, in welke vorm en voor welk doel dan ook, zolang Meta Ierland als verwerkingsverantwoordelijke daarvoor geen geldige rechtsgrondslag als bedoeld in artikel 6 AVG, respectievelijk artikel 9 AVG, heeft, met ingang van 2 (twee) weken na dit vonnis,
+5.2.
+gebiedt Meta Ierland om uiterlijk 17 januari 2027 schriftelijk aan de Consumentenbond te bevestigen dat en op welke concrete wijze zij aan het verbod onder 5.1 heeft voldaan, onder overlegging van onderliggende technische documentatie en/of productschermafbeeldingen waaruit dit blijkt,
+5.3.
+veroordeelt Meta Ierland om aan de Consumentenbond met ingang van 18 januari 2027 een dwangsom te betalen van € 100.000 voor iedere dag of gedeelte daarvan dat zij niet aan een van de veroordelingen onder 5.1 of 5.2 voldoet, tot een maximum van € 10.000.000 is bereikt,
+5.4.
+veroordeelt Meta Ierland in de proceskosten van € 3.066,71, te vermeerderen met € 98 plus de kosten van betekening voor het geval het vonnis wordt betekend,
+5.5.
+veroordeelt Meta Ierland tot betaling van de wettelijke rente als bedoeld in artikel 6:119 BW over de proceskosten (i) ad € 3.066,71 als deze niet binnen veertien dagen na vandaag zijn betaald en (ii) ad € 98, plus de kosten van betekening als deze niet binnen veertien dagen na betekening zijn betaald,
+5.6.
+verklaart dit vonnis tot zover uitvoerbaar bij voorraad,
+5.7.
+wijst het meer of anders gevorderde af.
