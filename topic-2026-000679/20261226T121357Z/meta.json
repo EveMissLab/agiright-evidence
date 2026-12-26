@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000679",
+  "url": "https://app.leg.wa.gov/billsummary?BillNumber=1092&Year=2027",
+  "capturedAt": "2026-12-26T12:13:57Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 73787,
+    "sha256": "01b37ac9eb85192ecb9b8608465698155f6f74fe1d762d145c927a3addf2736e",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "34E191368A6FC01DC7BEEFD465DAA72C",
+      "status": 200,
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1092&Year=2027",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 2534,
+      "afterScrollHeight": 2534,
+      "wantedHeight": 2534
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "369ec70d75672a142fe8996a2626b3a4712756025e0513b7eed70a446284628c",
+    "width": 1366,
+    "height": 2534,
+    "bytes": 294104,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 2534,
+    "afterScrollHeight": 2534
+  },
+  "record": {
+    "capturedAt": "2026-12-26T12:13:57Z",
+    "url": "https://app.leg.wa.gov/billsummary?BillNumber=1092&Year=2027",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 73787,
+      "sha256": "01b37ac9eb85192ecb9b8608465698155f6f74fe1d762d145c927a3addf2736e"
+    },
+    "finalUrl": "https://app.leg.wa.gov/billsummary?BillNumber=1092&Year=2027",
+    "httpStatus": 200,
+    "title": "HB 1092 Washington State Legislature",
+    "rendered": {
+      "textChars": 2423,
+      "textSha256": "6cb06186be41964977f3ea01fee503620f4c6602d95ac64e393809a6cd17a657",
+      "htmlSha256": "7240bdf5c757b77bff4e2abe9f5a85ce453e35eb95f251e0b3721f98a70ff434"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "369ec70d75672a142fe8996a2626b3a4712756025e0513b7eed70a446284628c",
+      "width": 1366,
+      "height": 2534,
+      "bytes": 294104,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

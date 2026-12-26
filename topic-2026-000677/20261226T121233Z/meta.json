@@ -1,0 +1,54 @@
+{
+  "id": "topic-2026-000677",
+  "url": "https://x.com/WUFang40615703/status/2136311263143874671",
+  "capturedAt": "2026-12-26T12:12:33Z",
+  "tool": "agiright-snapshot/1.0",
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "embedIframeFound": true
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "ca90f8ac3679e1932c0f122a0ddebe3c774efc4260afcf5e76c433e9ef9ccc82",
+    "width": 640,
+    "height": 900,
+    "bytes": 52585,
+    "format": "png",
+    "truncated": false,
+    "kind": "x-embed"
+  },
+  "record": {
+    "capturedAt": "2026-12-26T12:12:33Z",
+    "url": "https://x.com/WUFang40615703/status/2136311263143874671",
+    "finalUrl": "https://x.com/WUFang40615703/status/2136311263143874671",
+    "screenshot": {
+      "sha256": "ca90f8ac3679e1932c0f122a0ddebe3c774efc4260afcf5e76c433e9ef9ccc82",
+      "width": 640,
+      "height": 900,
+      "bytes": 52585,
+      "format": "png",
+      "truncated": false,
+      "kind": "x-embed"
+    },
+    "x": {
+      "statusId": "2136311263143874671",
+      "handle": "WUFang40615703",
+      "oembedSha256": "27b966790bc37f53e8ae289a274f5837315e9c1ece7574bbee275b420333b1c4",
+      "embedRendered": true
+    },
+    "suspectedBlock": false,
+    "note": "syndication HTTP 403",
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "skipped",
+      "note": "our save requests to x.com fail (HTTP 523 observed 2026-10-03); no earlier public Wayback capture of this exact URL was found when checked"
+    }
+  }
+}

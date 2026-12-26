@@ -1,0 +1,11 @@
+Source: Public posts on X by Fang Wu (December 25, 2026) and Sholto Douglas (quoting reply), and METR's two reports of December 22, 2026
+Addresses: https://x.com/WUFang40615703/status/2136311263143874671 ; https://x.com/_sholtodouglas/status/2136543791209455758 ; https://metr.org/blog/2026-12-22-anthropic-control-assessment/ ; https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+Read: wu_post.txt: 2026-12-26 20:10 (Taipei) typed by hand from the page text returned by the connected Chrome browser, 1,005 bytes, SHA-256 8ac0024bf78e644d94ad16eb06a482019d7d7fa7aab3cc5f6ece4b8308846594; sholto_post.txt: 2026-12-26 20:10 (Taipei) typed by hand from the page text returned by the connected Chrome browser, 1,638 bytes, SHA-256 308e294849e49424cf58b4a47d01b9cd1704a58eb4295d59398b8969eab5ee55; metr_ctl.txt: 2026-12-26 20:10 (Taipei) fetched by script, 287,729 bytes, SHA-256 cd5a4db6e8c5884ead7fb3d224e045438387110e67ae9a7593ea23ee28681871; metr_align.txt: 2026-12-26 20:08 (Taipei) fetched by script, 746,152 bytes, SHA-256 f6352cffcce5fd79be55e2de4ed39338e807a5d08b5508565a4d194944a2074a.
+
+Only the passages that the entry quotes.
+
+A refusal is understandable; undisclosed data alteration is not.
+
+too paranoid about rules, laws and guardrails
+
+dozens to hundreds of other similar incidents

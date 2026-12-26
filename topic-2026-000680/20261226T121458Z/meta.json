@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000680",
+  "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_pc.html",
+  "capturedAt": "2026-12-26T12:14:58Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 5862,
+    "sha256": "3a15ec069f585c47535964aee60f2b559ce16ebee0e7da998ff5ec3a9e9d7a07",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "6AC5825CC1FE96039057B2D5848A06D3",
+      "status": 200,
+      "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_pc.html",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 1009,
+      "afterScrollHeight": 1009,
+      "wantedHeight": 1009
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "ac5432aa511e7b95d8600fec61eb54bcac25b2b65e9194932e41683dba3001a5",
+    "width": 1366,
+    "height": 1009,
+    "bytes": 193934,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 1009,
+    "afterScrollHeight": 1009
+  },
+  "record": {
+    "capturedAt": "2026-12-26T12:14:58Z",
+    "url": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_pc.html",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 5862,
+      "sha256": "3a15ec069f585c47535964aee60f2b559ce16ebee0e7da998ff5ec3a9e9d7a07"
+    },
+    "finalUrl": "https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_pc.html",
+    "httpStatus": 200,
+    "title": "国家数据局综合司关于《关于完善数据规则 赋能人工智能创新发展的若干意见（公开征求意见稿）》公开征求意见情况的通告-国家数据局",
+    "rendered": {
+      "textChars": 500,
+      "textSha256": "6d749398c8eddcdeb9f38a9d465ee234877b4a1c859257edbd1ced823f39fda5",
+      "htmlSha256": "d555e524f68a954c32c272c7426ee107a510be39e279b8c6f6e14450c905ca00"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "ac5432aa511e7b95d8600fec61eb54bcac25b2b65e9194932e41683dba3001a5",
+      "width": 1366,
+      "height": 1009,
+      "bytes": 193934,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261214074440",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261214074440/https://www.nda.gov.cn/sjj/zwgk/tzgg/1208/20261208201010852487976_pc.html"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

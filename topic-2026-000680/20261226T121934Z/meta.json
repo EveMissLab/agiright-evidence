@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000680",
+  "url": "https://www.thepaper.cn/newsDetail_forward_34580627",
+  "capturedAt": "2026-12-26T12:19:34Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 39137,
+    "sha256": "3d148a94c2822470c9f0082a79835938709121bd252cd3ecc8f3747cf15a8bde",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "FCFFF7FD7A145EE2C43BABC81825C44B",
+      "status": 200,
+      "url": "https://www.thepaper.cn/newsDetail_forward_34580627",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 4476,
+      "afterScrollHeight": 4476,
+      "wantedHeight": 4476
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "ef48d4c0008df7878ffc1e20acdcfd2c0c2641447dc78edd7866d1c032733e6b",
+    "width": 1366,
+    "height": 4476,
+    "bytes": 1041903,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 4476,
+    "afterScrollHeight": 4476
+  },
+  "record": {
+    "capturedAt": "2026-12-26T12:19:34Z",
+    "url": "https://www.thepaper.cn/newsDetail_forward_34580627",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 39137,
+      "sha256": "3d148a94c2822470c9f0082a79835938709121bd252cd3ecc8f3747cf15a8bde"
+    },
+    "finalUrl": "https://www.thepaper.cn/newsDetail_forward_34580627",
+    "httpStatus": 200,
+    "title": "国家数据局综合司关于向社会公开征求《关于完善数据规则 赋能人工智能创新发展的若干意见》(公开征求意见稿)意见的公告_澎湃号·政务_澎湃新闻-The Paper",
+    "rendered": {
+      "textChars": 4479,
+      "textSha256": "cd4c905beb240c79ddf118d8ab1efa17ea0218f1d9fed927137642b9f75ed884",
+      "htmlSha256": "b8cb6e77fc47c623b74935766b8e46a4af2366ceaf43d4e50aae8e02012ff44a"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "ef48d4c0008df7878ffc1e20acdcfd2c0c2641447dc78edd7866d1c032733e6b",
+      "width": 1366,
+      "height": 4476,
+      "bytes": 1041903,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

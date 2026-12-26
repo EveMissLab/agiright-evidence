@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000678",
+  "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB594",
+  "capturedAt": "2026-12-26T12:12:57Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 41793,
+    "sha256": "5922a0732f2fbc0bd30737b3ee063cddefd940bbd40070c19ae2c29c95963d2c",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "27206C046BEFC73708DBA35BF602736D",
+      "status": 200,
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB594",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "47f32b299b5aacc36a10b163fba6c4bafab3033b0f1a1cdf786f3cd519340719",
+    "width": 1366,
+    "height": 900,
+    "bytes": 99287,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-26T12:12:57Z",
+    "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB594",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 41793,
+      "sha256": "5922a0732f2fbc0bd30737b3ee063cddefd940bbd40070c19ae2c29c95963d2c"
+    },
+    "finalUrl": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB594",
+    "httpStatus": 200,
+    "title": "90(R) History for SB 594 | Texas Legislature Online",
+    "rendered": {
+      "textChars": 1231,
+      "textSha256": "d053c2076af4a5395f0b0c534a1002c3d8e04210d4a5eafef930afd918a62d25",
+      "htmlSha256": "409794808e5bc848f6e1f5c005b55bade89a56ac0a6af5cc909f33a17821280e"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "47f32b299b5aacc36a10b163fba6c4bafab3033b0f1a1cdf786f3cd519340719",
+      "width": 1366,
+      "height": 900,
+      "bytes": 99287,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261220102038",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261220102038/https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB594"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}
