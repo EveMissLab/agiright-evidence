@@ -1,0 +1,11 @@
+Source: OpenAI, openai/math repository on GitHub at commit 0364b3e06d1c3b91010358658966a9ae79491f15: history.md, README.md and lean/docs/387.md
+Addresses: https://github.com/openai/math/blob/main/history.md ; https://github.com/openai/math/blob/main/README.md ; https://github.com/openai/math/blob/main/lean/docs/387.md ; https://github.com/openai/math/commit/0364b3e06d1c3b91010358658966a9ae79491f15
+Read: history_0364.txt: 2026-12-27 19:18 (Taipei) fetched by script, 16,738 bytes, SHA-256 c4dd79e383ed5adde469e49eedc27aa8a09f6e6f355ca3945b53fa1cbca78263; readme_0364.txt: 2026-12-27 19:18 (Taipei) fetched by script, 4,417 bytes, SHA-256 d763003967986d50d0f6af36789d989b538d5bf50aa54d50c0696c9a6037ebdb; lean387.txt: 2026-12-27 19:18 (Taipei) fetched by script, 5,622 bytes, SHA-256 9ac1dcc8657beb860c1f78a3154bf4d36c605199d71de50ee91f13fd26db822e; commit387.html: 2026-12-27 19:18 (Taipei) fetched by script, 10,218,249 bytes, SHA-256 08229de09a7563b851f6ba112faa8fa90aa4ba3debcdd2747b53a7128d9e733a; contents.txt: 2026-12-27 19:18 (Taipei) fetched by script, 684,153 bytes, SHA-256 331a1f4e5a0c06d7cac2cc796b1f9ff95c9f1876ba3459ce0645b7eb99de4813.
+
+Only the passages that the entry quotes.
+
+exactly the value predicted by Birch and Swinnerton-Dyer
+
+This Comparator statement gives the order, not the twisted leading coefficient.
+
+Some of the unformalized results could have issues.

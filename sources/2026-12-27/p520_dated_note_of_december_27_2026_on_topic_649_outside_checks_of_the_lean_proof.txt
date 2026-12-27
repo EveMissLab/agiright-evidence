@@ -1,0 +1,7 @@
+Source: For the dated note on topic 649: Scientific American (Joseph Howlett, December 20, 2026) and Quanta Magazine (Konstantin Kakaes, December 21, 2026)
+Addresses: Scientific American and Quanta Magazine articles of those dates on OpenAI's Birch and Swinnerton-Dyer release
+Read: sciam.html: 2026-12-27 19:15 (Taipei) fetched by script, 140,679 bytes, SHA-256 135abca870bc85f6ae89449cb09c85c9b291804c6d29f23dbfd125ed52f3956a; quanta.html: 2026-12-27 19:15 (Taipei) fetched by script, 156,041 bytes, SHA-256 09cca7a565b5df2a7d0f24263e39ffc30f48a50e13f6da1eafd96a0c21cb929e.
+
+Only the passages that the entry quotes.
+
+OpenAI’s result doesn’t fully prove that formula.

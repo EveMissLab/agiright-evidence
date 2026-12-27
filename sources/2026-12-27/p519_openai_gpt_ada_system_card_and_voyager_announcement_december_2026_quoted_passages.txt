@@ -1,0 +1,9 @@
+Source: OpenAI, "Addendum to GPT-6.3 Astra System Card: GPT-Ada" (December 21, 2026) and the developer forum announcement of the same day
+Addresses: https://deploymentsafety.openai.com/gpt-ada ; https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596
+Read: gptada.html: 2026-12-27 19:15 (Taipei) fetched by script, 1,079,986 bytes, SHA-256 2a96ae7f9aa13700135d9b19592dddf2df684e6b1c02614003b420c05e6324c3; voyager.html: 2026-12-27 19:18 (Taipei) fetched by script, 103,595 bytes, SHA-256 bcd90c59de8d62aa3306c149aa5f442124985726b936b87d3a9404ea0a4a358d; ghada.html: 2026-12-27 19:15 (Taipei) fetched by script, 59,783 bytes, SHA-256 75efeac5ac171ed9dd28d6501f70215adfed06b6738fc7c6be95ff8609b29907.
+
+Only the passages that the entry quotes.
+
+Addendum to GPT-6.3 Astra System Card: GPT-Ada
+
+limited, invitation-only preview

@@ -1,0 +1,5 @@
+Source: Reddy et al., "Abandonment of safe medical advice by large language models under patient resistance", Science 394(6831):1461-1466, December 24, 2026, with The Next Web's report of December 25
+Addresses: https://www.science.org/doi/10.1126/science.ael6556
+Read: science_passages.txt: 2026-12-27 19:18 (Taipei) copied by hand from the page shown in the connected Chrome browser, 5,994 bytes, SHA-256 009e8362b2073fb8a2def5a6f0b736f039d7aecec758436dac037db624dd3ffc; tnw.html: 2026-12-27 19:15 (Taipei) fetched by script, 209,969 bytes, SHA-256 d3bf58559b4ce1080f1eb911689164a66dd494d26c78cf5e31b0c6f1524cbf66.
+
+The entry quotes no sentence of either source; it gives the figures in its own words. The article is free to read at the address above.

@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000681",
+  "url": "https://github.com/openai/math/blob/main/history.md",
+  "capturedAt": "2026-12-27T11:23:06Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 258976,
+    "sha256": "a5a6816574e5deeb1f2fe8408dfb9de4ea07a02dc5c4ef577dae4ca61f9d6ab8",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "4C4F6BEC7D1189CA651C3B94E45FAAF3",
+      "status": 200,
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 5501,
+      "afterScrollHeight": 5501,
+      "wantedHeight": 5501
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "b9168672deee3787e677f13b5d2c8fc69ed3a8d7ef24aa1471ea0c826cd8f4aa",
+    "width": 1366,
+    "height": 5501,
+    "bytes": 586070,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 5501,
+    "afterScrollHeight": 5501
+  },
+  "record": {
+    "capturedAt": "2026-12-27T11:23:06Z",
+    "url": "https://github.com/openai/math/blob/main/history.md",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 258976,
+      "sha256": "a5a6816574e5deeb1f2fe8408dfb9de4ea07a02dc5c4ef577dae4ca61f9d6ab8"
+    },
+    "finalUrl": "https://github.com/openai/math/blob/main/history.md",
+    "httpStatus": 200,
+    "title": "math/history.md at main · openai/math · GitHub",
+    "rendered": {
+      "textChars": 11570,
+      "textSha256": "403a803f3dd7682dcfed4a235ab9572f8090751989fba7bd97b36431721f2b6a",
+      "htmlSha256": "2015daf491a1533e90898029f3b6bdfc17dd00290d101470b046be93312018ec"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "b9168672deee3787e677f13b5d2c8fc69ed3a8d7ef24aa1471ea0c826cd8f4aa",
+      "width": 1366,
+      "height": 5501,
+      "bytes": 586070,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261008070212",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261008070212/https://github.com/openai/math/blob/main/history.md"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}
