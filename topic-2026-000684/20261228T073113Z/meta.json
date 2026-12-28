@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000684",
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "capturedAt": "2026-12-28T07:31:13Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html",
+    "bytes": 129988,
+    "sha256": "ae7f7b142952ca492993493e3be1ca962fdb86b9cbe1f7e6031bd2cc0a0be8fb",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "92CD4CBA5A89763A2D71AE699620481F",
+      "status": 200,
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 3201,
+      "afterScrollHeight": 3201,
+      "wantedHeight": 3201
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "b88c48c43d8085bb5c02c4bbae76a2416fd7086ab42b33b0553cc18a1a01b496",
+    "width": 1366,
+    "height": 3201,
+    "bytes": 463651,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 3201,
+    "afterScrollHeight": 3201
+  },
+  "record": {
+    "capturedAt": "2026-12-28T07:31:13Z",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 129988,
+      "sha256": "ae7f7b142952ca492993493e3be1ca962fdb86b9cbe1f7e6031bd2cc0a0be8fb"
+    },
+    "finalUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "httpStatus": 200,
+    "title": "Dedicated cryptanalysis safeguards for Gemini — Google DeepMind",
+    "rendered": {
+      "textChars": 4089,
+      "textSha256": "8e2ddf7a144e2c35c16719c06fee044fae85d28daa8aabf7eea51323862a3de2",
+      "htmlSha256": "cbf09f2d19fa0622b97015cc4fbbaa1e11a44b43d5531cf6011242d8b870c25f"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "b88c48c43d8085bb5c02c4bbae76a2416fd7086ab42b33b0553cc18a1a01b496",
+      "width": 1366,
+      "height": 3201,
+      "bytes": 463651,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261227153631",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261227153631/https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

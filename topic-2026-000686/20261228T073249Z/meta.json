@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000686",
+  "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+  "capturedAt": "2026-12-28T07:32:49Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 295537,
+    "sha256": "1b846709e8c715b213cfc6d925c75e10ae88faf0cef5928626562f50107a0ba8",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "049C163E08E8D9F16CEF1F49B3474BD5",
+      "status": 200,
+      "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 1789,
+      "afterScrollHeight": 1789,
+      "wantedHeight": 1789
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "567b3e3601118581e326eb270159487b83c070621305909f765c9fb50162ebc5",
+    "width": 1366,
+    "height": 1789,
+    "bytes": 365473,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 1789,
+    "afterScrollHeight": 1789
+  },
+  "record": {
+    "capturedAt": "2026-12-28T07:32:49Z",
+    "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 295537,
+      "sha256": "1b846709e8c715b213cfc6d925c75e10ae88faf0cef5928626562f50107a0ba8"
+    },
+    "finalUrl": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct",
+    "httpStatus": 200,
+    "title": "SPF | Megaspeed International Pte Ltd Charged For Conspiring To Illegally Transfer Servers Containing Nvidia Chips, Which Were Benefits Of Criminal Conduct",
+    "rendered": {
+      "textChars": 3982,
+      "textSha256": "2f7bda4dce24a336e68fa1a4a860a1a1f724cb42ec9aeec67ffeb16b34854d61",
+      "htmlSha256": "0d33fdb9f2ad4f3fdc95f5de145e2a30aae5c759b1c389ae55128bbe0ed619a6"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "567b3e3601118581e326eb270159487b83c070621305909f765c9fb50162ebc5",
+      "width": 1366,
+      "height": 1789,
+      "bytes": 365473,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261228034810",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261228034810/https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

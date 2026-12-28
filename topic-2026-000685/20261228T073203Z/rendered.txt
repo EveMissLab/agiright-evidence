@@ -1,0 +1,136 @@
+Who We Are
+E-Services
+Media Hub
+Advisories
+Knowledge Hub
+Join Us
+Community Engagement
+Contact Us
+Toggle search
+Toggle notification
+
+i-Witness eService will be unavailable from 6 January 2027 10:00pm to 7 January 2027 01:00am, due to scheduled maintenance.      
+
+Government officials will NEVER ask you to transfer money or disclose bank log-in details over a phone call. Call the 24/7 ScamShield Helpline at 1799 if you are unsure if something is a scam. For details, visit ScamShield Website.
+
+The Singapore Police Force is conducting a public perception survey between 18 September 2026 and 6 January 2027.
+
+i-Witness eService will be unavailable from 6 January 2027 10:00pm to 7 January 2027 01:00am, due to scheduled maintenance.      
+
+Government officials will NEVER ask you to transfer money or disclose bank log-in details over a phone call. Call the 24/7 ScamShield Helpline at 1799 if you are unsure if something is a scam. For details, visit ScamShield Website.
+
+The Singapore Police Force is conducting a public perception survey between 18 September 2026 and 6 January 2027.
+
+i-Witness eService will be unavailable from 6 January 2027 10:00pm to 7 January 2027 01:00am, due to scheduled maintenance.      
+
+1
+
+/
+
+3
+
+Previous
+Next
+BACK TO TOP
+Article Banner
+Home
+...
+News
+Joint Advisory By The Singapore Police Force (Spf) And The Cyber Security Agency Of Singapore (Csa) On Investigations Into The Cyberattacks In Singapore, Including The Use Of Agentic Offensive Frameworks Such As Artex
+Joint Advisory By The Singapore Police Force (Spf) And The Cyber Security Agency Of Singapore (Csa) On Investigations Into The Cyberattacks In Singapore, Including The Use Of Agentic Offensive Frameworks Such As Artex
+Police News Releases
+|
+8 Min Read
+|
+27 Dec 2026
+
+The Singapore Police Force (SPF) and the Cyber Security Agency of Singapore (CSA) have established that the recent spate of data breaches against organisations in Singapore involved the use of AI-enabled tools, including Agentic Offensive Frameworks (AOFs). These tools are believed to have been deployed by threat actors based overseas. 
+
+This advisory provides information on AOFs, their observed use by cyber threat actors, recommended measures for organisations to detect and prevent data breaches, and precautionary measures that members of the public can adopt to protect themselves.
+
+Agentic Offensive Frameworks used in Cyberattacks
+
+AOFs are software frameworks that can integrate Artificial Intelligence (AI) models and agents with cybersecurity tools. Examples of AOFs include ARTEX, CyberStrikeAI and Cairn. They can automate a wide range of offensive cybersecurity activities, including searching for and abusing default or compromised credentials, scanning for exposed systems, exploiting vulnerabilities and security misconfigurations, exploiting weaknesses in system design and Application Programming Interfaces (APIs), moving within networks and extracting data. 
+
+While AOFs are largely designed for legitimate cybersecurity testing, they can also be misused by cybercriminals to plan attack sequences, execute tools against targets, analyse results and adapt their approaches. By using AOFs, cybercriminals can launch cyberattacks at greater speed and scale, through the automation of attack steps and concurrently target multiple organisations. AOFs can also systematically search for potential security weaknesses and adapt their actions based on review of previous attacks. 
+
+These capabilities can be leveraged by a wide range of cyber threat actors, from cybercriminals seeking financial gain to state-sponsored Advanced Persistent Threat (APT) actors pursuing objectives such as cyber espionage or disruption of critical services.
+
+Investigations by SPF and CSA have revealed that cybercriminals, involved in the recent spate of cyber incidents against organisations in Singapore, used AOFs, particularly ARTEX. These AOFs have been used to discover and exploit fundamental security weaknesses, including credentials or secrets exposed in publicly accessible assets, misconfigured systems, and inadequately secured internet-facing applications and APIs. 
+
+The SPF has established the identity of individuals who may be linked to select attacks. While cybercrimes may be difficult to solve, especially when these actors are based overseas, the SPF has sought assistance from the relevant foreign law enforcement counterparts. SPF will spare no effort to pursue cybercriminals who commit crimes in Singapore, including those based overseas, working closely with our partners to do so. As investigations are ongoing, no further details can be disclosed at this juncture. 
+
+Security Fundamentals Matter More in the Age of AI
+
+As AOFs accelerate cyberattacks, there is great urgency for organisations to put security fundamentals in place and identify and address weaknesses before they are exploited. SPF and CSA urge all organisations to take the following actions:
+
+a. Lock Down – Harden systems and reduce attack surfaces
+
+Enforce Multi-Factor Authentication (MFA) on all remote access and administrator accounts and review them regularly.
+Implement CAPTCHA or rate-limiting mechanisms on internet-facing applications and services to detect and restrict suspicious automated activities, such as excessive requests and repeated login attempts.
+Reduce the attack surface by (i) Removing internet access to systems and services that do not need it, such as admin panels, databases and cloud storage, and (ii) Disabling or removing unused systems, remote access and administrator accounts including those of former staff and vendors, and services altogether.
+Keep backups of critical data offline and do not perpetually connect them to the main network. Exercise processes and procedures to restore services expediently in the event of a data loss or breach.
+
+b. Find First – Discover vulnerabilities before they are exploited
+
+Regularly assess your systems for vulnerabilities, security misconfigurations, weak or default credentials, and weaknesses in system design. Leverage automated vulnerability scanning and AI-enabled security assessment tools to identify security weaknesses before attackers can exploit them.
+Deploy security solutions such as Endpoint Detection and Response (EDR) and Network Detection and Response (NDR) to detect suspicious activities. Centralise and continuously monitor security logs and alerts using Security Information and Event Management (SIEM) solutions. Organisations with limited cybersecurity expertise or resources may consider engaging Managed Security Service Providers (MSSPs) to support these efforts.
+
+c. Fix Fast – Shorten time to mitigate risk of vulnerabilities 
+
+Patch critical vulnerabilities in internet-facing systems, such as VPNs, firewalls, routers and web applications, as soon as practically possible, rather than on routine cycles, starting with those known to be actively exploited. 
+Where a system cannot be patched immediately, employ mitigating controls such as restricting access to it, disabling affected services that are not critical or taking it offline until it can be fixed. 
+Revoke and replace passwords, API keys and access tokens that may have been exposed in code repositories, configuration files or shared drives.
+
+Public Vigilance on Stolen Personal Information used for Scams
+
+The impact of a data breach extends beyond the affected organisation. Cybercriminals often use personal information obtained through such breaches to facilitate scams, identity theft and other criminal activities.
+
+The SPF would like to advise the public that scammers will use stolen personal information, such as names, contact details and records of past transactions or dealings with an organisation, to make their scams more convincing. Examples include:
+
+Travel and hotel booking scams: Scammers may use travel itineraries or reservation details obtained through data breaches to impersonate representatives of hotels, airlines or travel agencies and lend credibility to fraudulent communications concerning an individual's bookings. Individuals may then be deceived into making payments for purported booking-related charges or disclosing their banking or credit card details, resulting in financial losses.
+Government Officials Impersonation Scams: Scammers may impersonate government officials and use compromised personal particulars or records of an individual's past dealings with retailers, banks or other organisations to lend credibility to false claims that the individual is implicated in criminal activities or is under investigation. Individuals may then be deceived into transferring monies or handing over valuables, such as gold and jewellery, purportedly for investigation purposes.
+Jewellery and precious metals-related scams: Scammers may use customer information and transaction records obtained through data breaches to impersonate representatives of jewellery retailers, precious metals dealers or pawnshops. Their knowledge of an individual's past purchases or transactions may make fraudulent communications more convincing, leading individuals to transfer monies, disclose financial information or hand over valuables such as gold and jewellery.
+
+Members of the public are urged to be very vigilant and should not assume that a caller or sender is genuine simply because the person has knowledge of their personal information or transactions. Stolen personal information may continue to be misused long after a data breach has occurred, even after the affected organisation has secured its systems. If in doubt, members of the public may visit www.scamshield.gov.sg, and/or call the 24/7 ScamShield Helpline at 1799.
+
+Additional Information
+
+For more information on the common causes of data breaches, recommended cybersecurity measures and steps to take in the event of a data breach, organisations and members of the public may refer to CSA’s advisory on Protecting Yourself and Your Organisation from Data Breaches. Organisations looking to put in place basic cybersecurity measures can start with Cyber Essentials, while those with more extensive digital operations and higher cybersecurity risks can adopt a more comprehensive, risk-based approach through the Cyber Trust Mark. Funding support for both certifications is available to eligible SMEs and non-profit organisations.
+
+Organisations that suspect a cyber-related data breach should take immediate steps to contain the incident, preserve relevant logs and digital evidence. Organisations can lodge a report with CSA's Singapore Cyber Emergency Response Team (SingCERT) via Cyber Aid or contact the Cyber Incident Helpline set up by the Cyber Resilience Centre at 6890 9555 for initial incident triage, advisory support and referrals to relevant service providers and resources. Where applicable, organisations should also assess their data breach notification obligations under the Personal Data Protection Act (PDPA). 
+
+Anyone with information relating to data breaches should lodge a police report at the nearest Neighbourhood Police Centre/Post or submit the information online at www.police.gov.sg/i-witness. All information will be kept strictly confidential. If you require urgent Police assistance, please dial ‘999’.
+
+SINGAPORE POLICE FORCE
+CYBER SECURITY AGENCY OF SINGAPORE
+27 December 2026 @ 10:00 AM
+
+Singapore Police Force
+Who We Are
+E-Services
+Media Hub
+Advisories
+Knowledge Hub
+Join Us
+Community Engagement
+Contact Us
+Feedback
+FAQs
+Share Your Views @ Reach
+Report Vulnerability
+Privacy Statement
+Terms of Use
+Sitemap
+
+ 
+
+ 
+
+ 
+
+ 
+
+© 2026, Government of Singapore
+
+Last updated on 12 May 2026

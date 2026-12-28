@@ -1,0 +1,7 @@
+Source: Singapore Police Force, news release of December 28, 2026 on charges against Megaspeed International Pte Ltd
+Addresses: https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct
+Read: spf_megaspeed.html: 2026-12-28 15:26 (Taipei) fetched by script, 295,537 bytes, SHA-256 1b846709e8c715b213cfc6d925c75e10ae88faf0cef5928626562f50107a0ba8.
+
+Only the passages that the entry quotes.
+
+the seventh company to be charged as part of the investigations involving Nvidia chips

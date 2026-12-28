@@ -1,0 +1,11 @@
+Source: Google DeepMind, "Dedicated cryptanalysis safeguards for Gemini" (December 27, 2026), with the Google post of December 3 on post-quantum cryptography and Google's Generative AI Prohibited Use Policy page and the preview of its January 5, 2027 update
+Addresses: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ ; https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/ ; https://policies.google.com/terms/generative-ai/use-policy ; https://policies.google.com/terms/generative-ai/use-policy/update
+Read: deepmind_crypto.html: 2026-12-28 15:25 (Taipei) fetched by script, 129,988 bytes, SHA-256 ae7f7b142952ca492993493e3be1ca962fdb86b9cbe1f7e6031bd2cc0a0be8fb; google_pqc.html: 2026-12-28 15:26 (Taipei) fetched by script, 465,552 bytes, SHA-256 4b55d0e26d485c27d28e4d1d36982d59cdaf2dcb53c220bd980cc47bdc8e0063; google_aup.html: 2026-12-28 15:26 (Taipei) fetched by script, 529,329 bytes, SHA-256 7c63b7b5308d1aa5e016609a0166943b028079c128e6baed61cb8163dacba84b; google_aup_preview.html: 2026-12-28 15:34 (Taipei) fetched by script, 529,831 bytes, SHA-256 5a347dadda4f5060f397e388cbed14deae20d9c2bc9048c083a064983a68b367.
+
+Only the passages that the entry quotes.
+
+Dedicated cryptanalysis safeguards for Gemini
+
+Generative AI Prohibited Use Policy
+
+intended to prevent using Gemini to break widely used cryptographic schemes

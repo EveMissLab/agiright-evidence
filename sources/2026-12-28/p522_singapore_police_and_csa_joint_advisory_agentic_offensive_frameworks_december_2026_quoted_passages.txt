@@ -1,0 +1,9 @@
+Source: Singapore Police Force and Cyber Security Agency of Singapore, joint advisory of December 27, 2026
+Addresses: https://www.police.gov.sg/media-hub/news/2026/12/20261227_joint_advisory_by_the_singapore_police_force_spf_and_the_cyber_security_agency_of_singapore_csa_on_investigations_into_the_cyberattacks_in_singapore_including_the_use_of_agentic_offensive_frameworks_such_as_artex
+Read: spf_artex.html: 2026-12-28 15:26 (Taipei) fetched by script, 304,050 bytes, SHA-256 c0f80f80ec5031651d450b45850ce8f3d1becedbc63478334c2457fbd34b6b86.
+
+Only the passages that the entry quotes.
+
+These tools are believed to have been deployed by threat actors based overseas.
+
+fundamental security weaknesses

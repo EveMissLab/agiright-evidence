@@ -1,0 +1,9 @@
+Source: For the dated note on topic 658: CBS News (Kaia Hubbard, updated December 27, 2026) and the Congress.gov actions page for S. 6088
+Addresses: https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/ ; https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions
+Read: cbs_6088.html: 2026-12-28 15:27 (Taipei) fetched by script, 638,797 bytes, SHA-256 4c02b4c361fa5fddc3e6eb1b0a05bbd5820f3f5d1a654740687347765f742c60; congress_6088.txt: 2026-12-28 15:30 (Taipei) copied by hand from the page shown in the connected Chrome browser, 204 bytes, SHA-256 56db7a55a39fa6d7b59eeba89242a0e9dc2626c43cab261f0f0301e3d2f68d86.
+
+Only the passages that the entry quotes.
+
+allow this misguided Legislation to move forward
+
+Presented to President.
