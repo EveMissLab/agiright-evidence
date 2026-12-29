@@ -1,0 +1,13 @@
+Source: Anthropic, Claude Help Center, "Removing a fraud prevention test from Claude"; LiteLoaderCC, device-check technical report (December 25, 2026); a post on X by Addy Osmani (December 29, 2026 Taipei time); Security Affairs (December 28, 2026)
+Addresses: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude ; https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md ; https://x.com/addyosmani/status/2137782466043654191 ; https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html
+Read: claude_fraudtest.html: 2026-12-29 17:26 (Taipei) fetched by script, 223,853 bytes, SHA-256 2f3b79631e7714664f2a7b7390045474449b405392f689cff905838d36ea1d77; umber_md.html: 2026-12-29 17:26 (Taipei) fetched by script, 21,550 bytes, SHA-256 1e894be030392b94325252908327f229c46fbf46255e9d4e7c99861ba29a7f16; osmani_x.txt: 2026-12-29 17:27 (Taipei) copied by hand from the page shown in the connected Chrome browser, 1,239 bytes, SHA-256 d1f5e937c453f3efbd7cdd662c1258507c81c0921bd5e0ad86112b1e7b1fb1f2; secaffairs.html: 2026-12-29 17:26 (Taipei) fetched by script, 123,429 bytes, SHA-256 80e2e858307ef2a226eed84ef23224292104c4a59629a9003fb7767f9aa2a639.
+
+Only the passages that the entry quotes.
+
+Removing a fraud prevention test from Claude
+
+could have allowed for access to data that we did not collect
+
+We're strengthening how we review changes before they ship.
+
+不等于真实 Claude 当时上报的内容

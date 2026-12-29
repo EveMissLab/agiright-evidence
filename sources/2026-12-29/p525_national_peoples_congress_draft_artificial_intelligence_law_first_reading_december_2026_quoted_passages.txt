@@ -1,0 +1,9 @@
+Source: National People's Congress of China website, Xinhua dispatch of December 28, 2026 on the first reading of the draft Artificial Intelligence Law
+Addresses: http://www.npc.gov.cn/c2/c30834/202612/t20261228_459499.html
+Read: npc_ailaw.html: 2026-12-29 17:26 (Taipei) fetched by script, 11,436 bytes, SHA-256 c2d9ff4be67e13810ceefa1355ecc641a4ee0ad1a1d6b8461ccabd0bd094ec6d.
+
+Only the passages that the entry quotes.
+
+对关键人工智能的治理作出特别规定
+
+从事危害人工智能自身安全等行为

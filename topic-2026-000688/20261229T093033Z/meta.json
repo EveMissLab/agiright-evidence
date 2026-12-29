@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000688",
+  "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "capturedAt": "2026-12-29T09:30:33Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 223853,
+    "sha256": "1d0d1e52ce2c136e148c8c237c91ee63bf0bcba4b7569ac71b61ee01efd90e71",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "987408D82B62F64555C564140669F17D",
+      "status": 200,
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 3508,
+      "afterScrollHeight": 3508,
+      "wantedHeight": 3508
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "3e6ca301c1aa44f24b22bee4a82257570f0e050509927e5111f234fc449e0605",
+    "width": 1366,
+    "height": 3508,
+    "bytes": 531518,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 3508,
+    "afterScrollHeight": 3508
+  },
+  "record": {
+    "capturedAt": "2026-12-29T09:30:33Z",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 223853,
+      "sha256": "1d0d1e52ce2c136e148c8c237c91ee63bf0bcba4b7569ac71b61ee01efd90e71"
+    },
+    "finalUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "httpStatus": 200,
+    "title": "Removing a fraud prevention test from Claude | Claude Help Center",
+    "rendered": {
+      "textChars": 8183,
+      "textSha256": "caaded2ce1f4adf76558269309c367853567da97b45b210eb25fa56b54ae4871",
+      "htmlSha256": "60bc9819e277e7aaea9736725a10aff09440e534f5d0ede899d13dfe9506c87e"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "3e6ca301c1aa44f24b22bee4a82257570f0e050509927e5111f234fc449e0605",
+      "width": 1366,
+      "height": 3508,
+      "bytes": 531518,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261229012030",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261229012030/https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- Wayback Machine Keep the news in the Wayback Machine. Sign Fight for the Future's letter . Close banner 3 Days Left Right now, we have a 2-to-1 gift match that "
+    }
+  }
+}

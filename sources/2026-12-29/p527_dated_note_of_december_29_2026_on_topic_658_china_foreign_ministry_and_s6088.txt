@@ -1,0 +1,9 @@
+Source: For the dated note on topic 658: China's Foreign Ministry, spokesperson Mao Ning's regular press conference of December 28, 2026 (English transcript) and the Congress.gov actions page for S. 6088
+Addresses: https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261228_12087572.html ; https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions
+Read: mfa_6088.html: 2026-12-29 17:26 (Taipei) fetched by script, 27,593 bytes, SHA-256 8d09e2c6fa342c57ebc705444f409e406a379b314f569a94f5f638b84501d39e; congress_6088.txt: 2026-12-29 17:27 (Taipei) copied by hand from the page shown in the connected Chrome browser, 277 bytes, SHA-256 93a06d13f0480625737c0fe09d99186943d24893533c1c01244ec227b9111c55.
+
+Only the passages that the entry quotes.
+
+once again urges the U.S. to stop politicizing and weaponizing trade and tech issues and halt the legislation process. Otherwise China will respond with resolute countermeasures.
+
+Presented to President.
