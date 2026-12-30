@@ -1,0 +1,11 @@
+Source: House Energy and Commerce Committee Democrats, press release of December 29, 2026 announcing a February 9, 2027 hearing
+Addresses: https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos
+Read: pallone.html: 2026-12-30 17:55 (Taipei) fetched by script, 38,930 bytes, SHA-256 07f3cc0ac74558045c87690c0e97515f4078ac5fb8f0530c773d89122e9c5ac0.
+
+Only the passages that the entry quotes.
+
+Pallone Announces February 9 Hearing with AI CEOs
+
+The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails,
+
+The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails

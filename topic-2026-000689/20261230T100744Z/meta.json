@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000689",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "capturedAt": "2026-12-30T10:07:44Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 431091,
+    "sha256": "d2ce252d3f44899ffb37474248b35bd66cda8f642f69af62dc74cf414cfceb88",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "14A8EB0620C4EBB5B5FB72503B74EC71",
+      "status": 200,
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 2346,
+      "afterScrollHeight": 2372,
+      "wantedHeight": 2372
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "51fb13f6f1035458d1e75abf765a0c9c4878cbeccf6f8c7bb3dc7dfd666a32b6",
+    "width": 1366,
+    "height": 2372,
+    "bytes": 674856,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 2346,
+    "afterScrollHeight": 2372
+  },
+  "record": {
+    "capturedAt": "2026-12-30T10:07:44Z",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 431091,
+      "sha256": "d2ce252d3f44899ffb37474248b35bd66cda8f642f69af62dc74cf414cfceb88"
+    },
+    "finalUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "httpStatus": 200,
+    "title": "Unauthorized exfiltration from a testing environment",
+    "rendered": {
+      "textChars": 3167,
+      "textSha256": "157ddf4ffcb6727541dadf29dec0ca6cd62d44a73aabbfb57098d89e89d49ca2",
+      "htmlSha256": "625a5bc2b0f5843a1eecb276f468e691646f41af308eee7cb17ff1f256e8c26f"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "51fb13f6f1035458d1e75abf765a0c9c4878cbeccf6f8c7bb3dc7dfd666a32b6",
+      "width": 1366,
+      "height": 2372,
+      "bytes": 674856,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261229143122",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261229143122/https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- Wayback Machine Keep the news in the Wayback Machine. Sign Fight for the Future's letter . Close banner 2 Days Left Right now, we have a 2-to-1 gift match that "
+    }
+  }
+}

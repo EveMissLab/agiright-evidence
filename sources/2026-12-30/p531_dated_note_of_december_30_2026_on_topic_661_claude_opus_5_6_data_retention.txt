@@ -1,0 +1,9 @@
+Source: For the dated note on topic 661: Anthropic's help page on Covered Models and its documentation page "API and data retention". The release post of December 21 is saved in this repository under the snapshot of topic 661.
+Addresses: https://support.claude.com/en/articles/15425695-covered-models ; https://platform.claude.com/docs/en/manage-claude/api-and-data-retention ; https://x.com/Techmeme/status/2138064036579426548
+Read: covered_models.html: 2026-12-30 17:55 (Taipei) fetched by script, 238,932 bytes, SHA-256 2944cb38f3d3c8ce1692008bc9250f62737bac54c0a6037b04e8bfba933c6582; claude_retention.html: 2026-12-30 17:55 (Taipei) fetched by script, 902,767 bytes, SHA-256 9d8962ee0e8e9539d56ca9924aca54871043d9f442fe52d0fdc3dd7ad7e0ae55.
+
+Only the passages that the entry quotes.
+
+some forms of misuse only become detectable across many requests
+
+API and data retention

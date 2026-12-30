@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000691",
+  "url": "https://www.sanders.senate.gov/press-releases/news-sanders-calls-on-ai-ceos-to-testify-before-help-committee/",
+  "capturedAt": "2026-12-30T10:09:07Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 403,
+    "contentType": "text/html",
+    "bytes": 546,
+    "sha256": "4c3b48eb17b8b13024ff19b7a9168a32ed4287b011092ad9efff683200730896",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "4476A775E715CD748DE6E1F0D93A194B",
+      "status": 403,
+      "url": "https://www.sanders.senate.gov/press-releases/news-sanders-calls-on-ai-ceos-to-testify-before-help-committee/",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "0e1b59138635d2009869ca91d8306b254f68edeaf9d0c5ce6df0774bada1d102",
+    "width": 1366,
+    "height": 900,
+    "bytes": 18424,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2026-12-30T10:09:07Z",
+    "url": "https://www.sanders.senate.gov/press-releases/news-sanders-calls-on-ai-ceos-to-testify-before-help-committee/",
+    "raw": {
+      "status": 403,
+      "contentType": "text/html",
+      "bytes": 546,
+      "sha256": "4c3b48eb17b8b13024ff19b7a9168a32ed4287b011092ad9efff683200730896"
+    },
+    "finalUrl": "https://www.sanders.senate.gov/press-releases/news-sanders-calls-on-ai-ceos-to-testify-before-help-committee/",
+    "httpStatus": 403,
+    "title": "Access Denied",
+    "rendered": {
+      "textChars": 296,
+      "textSha256": "e4ddd1e769942db016da367e837e3950126323a30f38a57768094e1400c21088",
+      "htmlSha256": "7dd96ff166a46391a3366cea97f2d7d5e7efb3954cd8bedbd95a9955af6c3246"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "0e1b59138635d2009869ca91d8306b254f68edeaf9d0c5ce6df0774bada1d102",
+      "width": 1366,
+      "height": 900,
+      "bytes": 18424,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

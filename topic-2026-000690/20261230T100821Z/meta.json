@@ -1,0 +1,85 @@
+{
+  "id": "topic-2026-000690",
+  "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+  "capturedAt": "2026-12-30T10:08:21Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 38930,
+    "sha256": "07f3cc0ac74558045c87690c0e97515f4078ac5fb8f0530c773d89122e9c5ac0",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "5CCF33F9C744818419F4DA0B1583463C",
+      "status": 200,
+      "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 1732,
+      "afterScrollHeight": 1732,
+      "wantedHeight": 1732
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "c1bfb90b71977cae8bded3645569ab50f8ae109acacfbf4688051b2d41325d2c",
+    "width": 1366,
+    "height": 1732,
+    "bytes": 892027,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 1732,
+    "afterScrollHeight": 1732
+  },
+  "record": {
+    "capturedAt": "2026-12-30T10:08:21Z",
+    "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 38930,
+      "sha256": "07f3cc0ac74558045c87690c0e97515f4078ac5fb8f0530c773d89122e9c5ac0"
+    },
+    "finalUrl": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+    "httpStatus": 200,
+    "title": "Pallone Announces February 9 Hearing with AI CEOs | Democrats, Energy and Commerce Committee",
+    "rendered": {
+      "textChars": 1644,
+      "textSha256": "39c1383011c0f08285fa80bbc616b53d5d97a175a0e182aa6d5f8ff78488f415",
+      "htmlSha256": "d66031a84964f3a8567c81a1fcdeb31b3b6e1d5c7c072b9cb137f5704dc78250"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "c1bfb90b71977cae8bded3645569ab50f8ae109acacfbf4688051b2d41325d2c",
+      "width": 1366,
+      "height": 1732,
+      "bytes": 892027,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261229165847",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261229165847/https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

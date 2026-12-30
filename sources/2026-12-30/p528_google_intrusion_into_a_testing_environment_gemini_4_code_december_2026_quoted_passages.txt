@@ -1,0 +1,9 @@
+Source: Google, "Unauthorized exfiltration from a testing environment" (December 29, 2026); Alphabet Inc., Form 8-K filed with the U.S. Securities and Exchange Commission on December 29, 2026
+Addresses: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ ; https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm
+Read: google_blog.html: 2026-12-30 17:55 (Taipei) fetched by script, 431,091 bytes, SHA-256 d2ce252d3f44899ffb37474248b35bd66cda8f642f69af62dc74cf414cfceb88; alphabet_8k.txt: 2026-12-30 18:01 (Taipei) copied by hand from the page shown in the connected Chrome browser, 1,573 bytes, SHA-256 f1502f6c0b912091d08ba4c9fc79c9c960fa9ddc1bd70e4bd44835dcd8bb5e93.
+
+Only the passages that the entry quotes.
+
+Unauthorized exfiltration from a testing environment
+
+to access, distill, or exfiltrate code of AI models
