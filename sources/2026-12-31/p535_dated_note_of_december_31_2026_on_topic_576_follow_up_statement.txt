@@ -1,0 +1,9 @@
+Source: For the dated note on topic 576: the US joint statements of December 2 and December 30, 2026 on cryptography (CISA website)
+Addresses: https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography ; https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
+Read: cisa_pqc.html: 2026-12-31 14:38 (Taipei) fetched by script, 57,099 bytes, SHA-256 32969e4a94573a90fe54fb18863e05c2db3c1fb2f8c038cb4098b0df348590fb; cisa_dec2.html: 2026-12-31 14:48 (Taipei) fetched by script, 57,926 bytes, SHA-256 dfade746f226b68ed4821bc3be56451ed42e2964683da30d6e2d287e85f07674.
+
+Only the passages that the entry quotes.
+
+Our assessment has not changed
+
+do not present an immediate and widespread threat

@@ -1,0 +1,54 @@
+{
+  "id": "topic-2026-000694",
+  "url": "https://x.com/elonmusk/status/2138338069463912780",
+  "capturedAt": "2026-12-31T06:56:06Z",
+  "tool": "agiright-snapshot/1.0",
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "embedIframeFound": true
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "656f8e10d4c45cbfe54d58c9e63a505bdf6561052baf6ffde5da0d82ba1f10e6",
+    "width": 640,
+    "height": 900,
+    "bytes": 87849,
+    "format": "png",
+    "truncated": false,
+    "kind": "x-embed"
+  },
+  "record": {
+    "capturedAt": "2026-12-31T06:56:06Z",
+    "url": "https://x.com/elonmusk/status/2138338069463912780",
+    "finalUrl": "https://x.com/elonmusk/status/2138338069463912780",
+    "screenshot": {
+      "sha256": "656f8e10d4c45cbfe54d58c9e63a505bdf6561052baf6ffde5da0d82ba1f10e6",
+      "width": 640,
+      "height": 900,
+      "bytes": 87849,
+      "format": "png",
+      "truncated": false,
+      "kind": "x-embed"
+    },
+    "x": {
+      "statusId": "2138338069463912780",
+      "handle": "elonmusk",
+      "oembedSha256": "a631f125ab7a5d42bad3c158a602e68d8eefc786f3b1787273d8bf11558c2434",
+      "embedRendered": true
+    },
+    "suspectedBlock": false,
+    "note": "syndication HTTP 403",
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "skipped",
+      "note": "our save requests to x.com fail (HTTP 523 observed 2026-10-03); no earlier public Wayback capture of this exact URL was found when checked"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "topic-2026-000692",
+  "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+  "capturedAt": "2026-12-31T06:54:21Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 56739,
+    "sha256": "5ff27d5adc8e3f5e6eb03f6f85c9aa21d5a668336937cca8e35594b25f702690",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "820B0D39BDC20133090F9C4AEB0678A5",
+      "status": 200,
+      "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 3024,
+      "afterScrollHeight": 3024,
+      "wantedHeight": 3024
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "0c5578ea7ac9226604cef2151dfbe5770de16a8f2278c577836af21ee028ab26",
+    "width": 1366,
+    "height": 3024,
+    "bytes": 610779,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 3024,
+    "afterScrollHeight": 3024
+  },
+  "record": {
+    "capturedAt": "2026-12-31T06:54:21Z",
+    "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 56739,
+      "sha256": "5ff27d5adc8e3f5e6eb03f6f85c9aa21d5a668336937cca8e35594b25f702690"
+    },
+    "finalUrl": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+    "httpStatus": 200,
+    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography | CISA",
+    "rendered": {
+      "textChars": 5428,
+      "textSha256": "44b1778f938280785db8d66d6dcfc738b9ba09840fd3f5b441d0c48741be8a37",
+      "htmlSha256": "27a2386bde4ecfd0c70607f311c6437f0f8c71cf029197501a4bdb45563f114d"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "0c5578ea7ac9226604cef2151dfbe5770de16a8f2278c577836af21ee028ab26",
+      "width": 1366,
+      "height": 3024,
+      "bytes": 610779,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "topic-2026-000693",
+  "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+  "capturedAt": "2026-12-31T06:55:42Z",
+  "tool": "agiright-snapshot/1.0",
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "embedIframeFound": true
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "c2940eea95a90e0d3acdee98f0b076735c9206b16ee80228376317aabe8b0a5a",
+    "width": 640,
+    "height": 900,
+    "bytes": 60905,
+    "format": "png",
+    "truncated": false,
+    "kind": "x-embed"
+  },
+  "record": {
+    "capturedAt": "2026-12-31T06:55:42Z",
+    "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+    "finalUrl": "https://x.com/DarioAmodei/status/2138418069097906601",
+    "screenshot": {
+      "sha256": "c2940eea95a90e0d3acdee98f0b076735c9206b16ee80228376317aabe8b0a5a",
+      "width": 640,
+      "height": 900,
+      "bytes": 60905,
+      "format": "png",
+      "truncated": false,
+      "kind": "x-embed"
+    },
+    "x": {
+      "statusId": "2138418069097906601",
+      "handle": "DarioAmodei",
+      "oembedSha256": "d3f5825d7a2ddfbdb8fafc49749a5208515fd97b6311347ae9196a878109d2db",
+      "embedRendered": true
+    },
+    "suspectedBlock": false,
+    "note": "syndication HTTP 403",
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "skipped",
+      "note": "our save requests to x.com fail (HTTP 523 observed 2026-10-03); no earlier public Wayback capture of this exact URL was found when checked"
+    }
+  }
+}

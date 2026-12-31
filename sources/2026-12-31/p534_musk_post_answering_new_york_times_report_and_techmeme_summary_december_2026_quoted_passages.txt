@@ -1,0 +1,7 @@
+Source: Elon Musk (@elonmusk), post on X of December 30, 2026 (US time); Techmeme (@Techmeme), post on X summarizing a New York Times report. The New York Times article was not opened. The post Musk replies to, and the summary by MTS Markets that it quotes, are shown in the embed snapshot under topic-2026-000694.
+Addresses: https://x.com/elonmusk/status/2138338069463912780 ; https://x.com/Techmeme/status/2138300548839596498
+Read: musk_x.txt: 2026-12-31 14:48 (Taipei) saved by hand from the page text read in the connected Chrome browser (time is when the file was written), 1,480 bytes, SHA-256 14c6787ffb23f048b635d9dcb072d7e860c38f0d2a05c5d86eb67ba1be291961; techmeme_nyt.txt: 2026-12-31 14:48 (Taipei) saved by hand from the page text read in the connected Chrome browser (time is when the file was written), 464 bytes, SHA-256 9ac42e730b8fc7080c44937cd3b3eb372f25e672ccb380c2a5fd4d7911983d5c.
+
+Only the passages that the entry quotes.
+
+To be clear, they did not cut us off, I cut them off.

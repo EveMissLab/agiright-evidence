@@ -1,0 +1,9 @@
+Source: Dario Amodei (@DarioAmodei), post on X of December 30, 2026 (US time)
+Addresses: https://x.com/DarioAmodei/status/2138418069097906601
+Read: amodei_x.txt: 2026-12-31 14:48 (Taipei) saved by hand from the page text read in the connected Chrome browser (time is when the file was written), 1,393 bytes, SHA-256 7d4a8bbdc18234ef654bc9a4f536efefaee69ea13f8aade24c0fd4dc26b33a9c.
+
+Only the passages that the entry quotes.
+
+ties the amount of available AI R&D compute to clear security milestones or standards
+
+We Must Pace the Frontier, Part 2
