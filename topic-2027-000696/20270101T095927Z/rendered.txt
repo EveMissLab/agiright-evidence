@@ -1,0 +1,622 @@
+We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience, personalize advertisements, and analyze website traffic. For these reasons, we may share your site usage data with our social media, advertising, and analytics partners. By clicking “Accept,” you agree to our website's cookie use as described in our Cookie Policy and Privacy Policy. You can change your cookie settings at any time by clicking “Preferences.”
+Preferences
+Accept
+Events
+ Email Briefings
+
+Intelligence for the New World Economy
+
+D.C.
+BXL
+LAGOS
+RIYADH
+BEIJING
+SG
+SIGN IN
+5:59 PM
+FRIDAY JANUARY 1, 2027
+Home
+Politics
+Business
+Tech
+Energy
+Gulf
+China
+Africa
+Media
+Healthcare
+CEO Signal
+Semafor World Economy
+Events
+Email Briefings
+Shows
+About
+Speakers Bureau
+Careers
+Privacy
+© 2027 Semafor Inc.
+Home
+Politics
+Business
+Tech
+Energy
+Gulf
+China
+Africa
+Healthcare
+Media
+CEO Signal
+Semafor World Economy
+Exclusive / AI labs hire outside safety auditors under White House accord
+Ashley Gold
+Senior Tech Correspondent
+Jan 1, 2027, 6:19am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Evelyn Hockstein/Reuters
+
+OpenAI, Anthropic, Meta, and other major tech companies have tapped independent firms to monitor their AI safety as part of a non-binding accord they signed with the White House earlier this year, Director of National Intelligence Jay Clayton told Semafor Thursday.
+
+As signatories to the White House Accord on Super Intelligence, the firms have also designated internal assurance teams and created independent board-level committees to monitor internal controls, complying with a Dec. 31 deadline.
+
+Company representatives from Google, SpaceX, Nvidia, and more recently, Amazon and Microsoft, have also signed onto the accord.
+
+Meeting the deadline to appoint these monitors will help bolster the administration’s message that AI companies can police themselves without the kind of regulations that lawmakers have proposed.
+
+The companies will now have to define exactly what makes a “safe” model, and external AI auditing itself has sometimes been criticized for being industry-funded or unable to fully scrutinize AI model behavior.
+
+And come January, the calls for stricter AI regulation, beyond the voluntary White House accord, from newly empowered Democrats (plus many Republicans) are sure to be loud. A congressional hearing is already planned with the CEOs of the major AI companies.
+
+“Signatories have made important strides towards the President’s vision of ensuring that the American public has access to not just the very best, but also the very safest SI models in the world,” Clayton said.
+
+AD
+Top Stories
+US intel issues encryption warning
+The US CYBERCOM. Joshua Roberts/Reuters.
+Oil surges on renewed Iran risks
+Majid Asgaripour/WANA via Reuters.
+OpenAI’s chip guru considers going ‘full vertical’
+Bhawika Chhabra/File Photo/Reuters
+AI reveals wealth divide in healthcare
+US-Gulf ties face key test over chips
+Hamad I Mohammed/Reuters
+Cuba attack will intensify Trump’s war with Democratic Congress
+Norlys Perez/Reuters
+Trump’s goal remains “free Cuba” after “precision” strike
+Photos of what President Donald Trump described as Cuban weapons. @realDonaldTrump/Truth Social
+Trump says he will sign bill curbing Chinese access to US chips
+Marco Bello/Reuters
+The World
+at a Glance
+Updated 9:03pm GMT+8
+Fed signals more rate hikes
+Updated Dec 31, 2026, 6:26am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Kevin Lamarque/File Photo/Reuters
+
+US stocks fell Wednesday after the minutes from the Federal Reserve’s December meeting suggested the central bank would continue raising interest rates in 2027.
+
+“If there was any doubt about the Fed’s hawkish pivot, the December minutes put it to rest,” one analyst said, with the written record showing that most officials were concerned that progress in taming inflation had stagnated.
+
+Next year could see multiple and larger hikes, analysts said, despite persistent turmoil in tech stocks: “When I think… about financial conditions, my first look isn’t to what’s happening in the stock market,” Chairman Kevin Warsh said.
+
+More hikes could increase friction with US President Donald Trump, who this week called the Fed the US’ “most dangerous enemy.”
+
+— Brendan Ruberry
+SpaceX accused of training AI model on Anthropic’s Claude
+Updated Dec 31, 2026, 6:32am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Brendan McDermid/File Photo/Reuters
+
+Anthropic suspended access to its models at SpaceX last month after determining that Elon Musk’s engineers were training their AI on Claude in a practice known as distillation, The New York Times reported.
+
+Musk disputed the reporting and said he had cut off access to Anthropic — SpaceX’s biggest customer — adding that the companies had resolved their differences and access had been restored.
+
+Musk has previously voiced his frustration with SpaceX lagging in AI, reportedly renaming an internal group chat “Sell compute because we can’t compete.”
+
+As a handful of firms jockey to reach the frontier of AI capabilities, Microsoft’s AI chief Mustafa Suleyman said it lagged by design: “The cost of being at the absolute frontier is very high.”
+
+— Brendan Ruberry
+AD
+Russia threatened Starlink satellites, WSJ reports
+Updated Dec 31, 2026, 6:21am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Stringer/Reuters
+
+Russia warned Elon Musk earlier this year that it could begin targeting Starlink satellites because of Ukrainian troops’ use of the technology, The Wall Street Journal reported, intensifying scrutiny of the tech magnate’s outsized role in global affairs.
+
+SpaceX recently acknowledged for the first time that it was responsible for throttling the service near the frontlines this fall, arguing that Kyiv violated a contract under which Washington provides Ukraine with a military-grade version of Starlink.
+
+Democrats have promised to investigate the episode — and Musk’s broader influence in government — when they assume control of Congress, and the heads of major tech firms are set to testify in February. “It’s not acceptable for a private citizen… to be making critical national security decisions,” one lawmaker said.
+
+— Brendan Ruberry
+German grid faces threats ‘every day’
+Updated Dec 31, 2026, 6:32am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Petra Wischgoll/Reuters
+
+Germany’s electrical grid faces cyber or physical threats “every day,” the head of its largest power transmission network warned, as experts cautioned that advanced and widely available AI has turbocharged cybersecurity threats.
+
+Such attacks were only increasing, TenneT Germany’s chief told the Financial Times, as operators race to update legacy systems, often at a high cost: Banks across Europe and Asia are redirecting spending toward hardening their systems.
+
+In one measure of the rising threats to encryption, Bitcoin is heading toward its worst year since 2022. “Cyber incidents will explode as the cost of attacks plummet,” Microsoft’s AI chief warned this week. “The next one will likely be bigger with wider impact.”
+
+— Brendan Ruberry
+AD
+Pentagon warns Chinese military buildup increases risk of Taiwan conflict
+Updated Dec 31, 2026, 6:28am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Taiwanese military exercises. Ann Wang/Reuters
+
+The Pentagon warned that China’s rapid military buildup was increasing the risk of a showdown with the US over Taiwan but said that recent high-level purges of military leadership could inhibit Beijing’s combat readiness.
+
+The annual report noted China’s “growing confidence in military escalation” ahead of what Washington believes is a 2027 deadline set by Chinese leader Xi Jinping for the People’s Liberation Army to be prepared for a possible conflict.
+
+Concerns over confrontation grew in recent weeks as US President Donald Trump described a Chinese invasion of Taiwan as “inevitable” and launched an attack on Cuba. Still, some experts are skeptical: Striking Taiwan “would entail enormous military, political and economic risks” for Beijing, costing the global economy as much as $10 trillion.
+
+— Brendan Ruberry
+11-year-old elevated as Buddhist leader in Mongolia, drawing China rebuke
+Updated Dec 31, 2026, 6:24am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+L.Ganzorig/Reuters
+
+Religious authorities in Mongolia elevated an 11-year-old boy to the third-highest role in Tibetan Buddhism, reopening tensions with Beijing.
+
+The selection was endorsed by the Dalai Lama, whom China regards as a separatist and has tried to isolate internationally. Chinese regulators this month canceled preview screenings of Dune: Part Three after a costume designer drew inspiration for an actor’s robe from the religious leader.
+
+China sees Mongolia’s elevation of a high-ranking figure in Tibetan Buddhism outside China as a challenge; it urged Mongolia to “resist interference.”
+
+Because of China’s regional dominance, Mongolia is “obliged to balance its internal religious dynamics with the Chinese government’s concerns regarding the future trajectory of the religion,” a February paper in Asian Affairs noted.
+
+— Prashant Rao
+Opposition to Washington’s Cuba strikes grows
+Updated Dec 30, 2026, 7:05pm GMT+8
+Post
+Email
+Whatsapp
+Copy link
+The aftermath of a US strike on Havana. Norlys Perez/Reuters
+
+US President Donald Trump said Iran may be the source of “powerful” weapons in Cuba, an apparent justification for strikes on the Caribbean nation that have proved unpopular at home and abroad. Washington’s attack has been broadly rejected domestically: A Washington Post poll showed almost two thirds of Americans opposed the strikes, a larger share than those who disagreed with Trump’s military campaign against Iran. Few analysts say Cuba — which has been weakened significantly by a tightening US trade embargo — posed a significant threat to the US. But while the incoming Democrat-controlled Congress has vowed to rein in Trump, lawmakers have “few levers to quickly stop the president … even after they take over Congress,” the Financial Times said.
+
+— Jeronimo Gonzalez
+Trump hails ‘extremely good’ Cuba talks
+Updated Dec 30, 2026, 7:03pm GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Eric Lee/Reuters
+
+US President Donald Trump said Washington was holding “extremely good” talks with Cuba after carrying out military strikes against the Caribbean country, though analysts voiced skepticism that Havana would make any major concessions. US officials did not give details on who they were negotiating with in Cuba, or on what issues, but experts said the military action would likely drive the island’s leaders to dig in. “Instead, the strike … might have complicated the very negotiations Trump said the attack was meant to advance,” The Wall Street Journal reported. A similar pattern was evident following US strikes against Iran, which a leading expert recently noted in Foreign Affairs drove the Islamic Republic’s leadership to harden its grip on power.
+
+— Prashant Rao
+China moves to reduce its chip reliance on the US
+Updated Dec 30, 2026, 7:09pm GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Jason Lee/Reuters
+
+Chinese tech firms took further steps to reduce their reliance on cutting-edge US semiconductors, as Washington finalized swingeing new curbs. AI firm DeepSeek said this month it trained a new model in part with Huawei chips for the first time, while Moonshot AI said its latest offering supported inference on domestic semiconductors. Those are also getting more capable, with Moore Threads — founded by a former Nvidia China chief — unveiling a new AI chip and a far more ambitious computing cluster than it has so far attempted. Still, Chinese hardware firms have a long way to go to wean themselves off American tech. “It could be some time before the American export-control tiger turns to paper,” The Economist noted.
+
+— Prashant Rao
+China ups US soybean purchases
+Updated Dec 30, 2026, 6:25am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Greg Baker/Pool via Reuters
+
+China reportedly bought more than 700,000 metric tons of US soybeans this week, helping ease fears that Beijing would retaliate against the US over its new chip export rules.
+
+China and the US recently extended their trade truce for six months, and there are signs that Beijing may not want to rock trade further: China’s goal is to develop a “constructive, strategic stability” with the US, a Chinese envoy to the US told NPR.
+
+The commodities purchase comes as President Donald Trump has asserted that Taiwan is part of China — remarks that are creating anxiety in Taipei and are seen by Beijing as “rather unprecedented,” an expert told The New York Times, causing some to predict that China could expand its military exercises.
+
+— Kate McKenna
+Google says some Gemini code stolen
+Updated Dec 30, 2026, 6:26am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Aleksandra Michalska/File Photo/Reuters
+
+Google said Tuesday that hackers stole code from two of its Gemini AI models, marking an extraordinary instance of a leading technology firm suffering a significant cyber breach.
+
+One expert suggested hacks at leading AI labs could be more prevalent than currently known, given that “Google’s excellence ​at security means they might be more likely to ​detect a leak like this.”
+
+Europe’s top AI firm, France’s Mistral, said it suffered a cyberattack last month, as companies and governments around the world race to harden their systems: Asian banks have remained on guard over the holidays in response to suspected cyberattacks, and Wyoming this week became the fourth US state this month to declare a state of emergency following cyberattacks.
+
+— Brendan Ruberry
+Chinese regulators mandate buttons in cars
+Updated Dec 30, 2026, 6:28am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Maxim Shemetov/File Photo/Reuters
+
+Chinese regulators have mandated physical buttons on car dashboards, a move that — given the country’s enormous market and the growing heft of its automakers abroad — is likely to have global impact.
+
+Safety concerns have proliferated over the reliability of touchscreen controls in cars — and whether they distract drivers rather than help them. China’s new rules will come into effect in July.
+
+This year, Beijing also banned hidden door handles on EVs after multiple incidents in which the loss of power left passengers unable to escape vehicles after accidents. The door handle rules, Bloomberg noted, marked a major shift in which China — rather than Europe or the US — led the way in automotive safety regulations.
+
+— Prashant Rao
+UN meeting highlights US isolation over Cuba
+Updated Dec 30, 2026, 6:25am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+US Ambassador to the UN Mike Waltz. Eduardo Munoz/Reuters
+
+The US and Cuba clashed at an emergency meeting of the UN Security Council on Tuesday, with Havana denying it posed a threat to Washington — a claim backed by analysts — while American allies’ calls for restraint grew louder.
+
+Despite the international forum’s waning relevance, the meeting served to illustrate the US’ growing diplomatic isolation: Four of the council’s five permanent members — Russia, China, France, and the UK — condemned or criticized the strikes.
+
+Separately, the UK’s leader said it “can’t support” action against Cuba.
+
+The US said Secretary of State Marco Rubio would speak to Cuban officials Tuesday, but Havana was unlikely to grant the extensive economic concessions reportedly sought by Washington.
+
+Further US strikes on the island were likely, Eurasia Group analysts said.
+
+— Brendan Ruberry
+US university pushes ‘AI-first’ education
+Updated Dec 30, 2026, 6:25am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Megan Jelinger/Reuters
+
+Ohio State University has pivoted to “AI-first” education, embedding the technology in curricula and classrooms in what could be the largest experiment of its kind in the US, even as an explosion in AI-assisted cheating underscores the high stakes of the transformation.
+
+While some professors and students have expressed discomfort with the scale of AI use, others extolled it as a study tool: “It has democratized getting good grades,” one student told The Wall Street Journal.
+
+Administrators justified the moves as a response to the growing demand for AI-related professional skills, though one recruiter suggested AI-native graduates sometimes had inferior interpersonal skills.
+
+A study of 26,000 Chinese students found a different dichotomy: AI use boosted homework grades but reduced exam scores by 20%.
+
+— Brendan Ruberry
+Airlines look to beef up members’ lounges as competition heats up
+Updated Dec 30, 2026, 6:30am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Bing Guan/Reuters
+
+The airport lounge wars are facing a new challenge: maintaining an air of exclusivity while adding even more customers.
+
+Offered in partnership with credit card companies, the perks are critical to airlines’ bottom line: Delta pulled in $8.2 billion from its deal with American Express last year.
+
+But the need to generate more sign-ups and renewals is clashing with the spaces’ selective atmosphere, the Financial Times observed: JD Power, which recently began ranking airport lounges, found that 46% of guests complained the spaces were overcrowded. The solution? Make them bigger: Southwest and Chase announced plans earlier this month to build a 70,000-square-foot lounge in Denver, the largest ever.
+
+— Brendan Ruberry
+Trump vows Cuba regime change
+Updated Dec 29, 2026, 8:07pm GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Cuban President Miguel Díaz-Canel, center. Norlys Perez/Reuters
+
+The Trump administration vowed to see through its plan to oust Cuba’s rulers a day after launching strikes against the island, though analysts questioned whether it would work. Washington has long sought a figurehead to take over in Havana, but has repeatedly failed to find anyone pliant or credible enough to oversee regime change.
+
+Compounding the challenges, the Trump administration remains unpopular in Cuba — the Caribbean country is in the midst of a humanitarian crisis blamed in part on Washington’s economic crackdown — making a transition to democracy yet more difficult. “The longer US pressure on Cuba persists, the closer it gets to economic ruin … and [the] less capable of sustaining an orderly transition to democracy,” an analyst argued.
+
+— Jeronimo Gonzalez
+UN Security Council meets on Cuba
+Updated Dec 29, 2026, 8:08pm GMT+8
+Post
+Email
+Whatsapp
+Copy link
+David ‘Dee’ Delgado/Reuters
+
+A UN Security Council meeting today over US strikes on Cuba points to the intensifying incoherence of geopolitics.
+
+The talks were called by China and Russia, the latter of which labeled the attacks “illegal”; Moscow has for years sought to seize territory from a neighbor and its president is the subject of an international arrest warrant for war crimes.
+
+The meeting comes days before the UN secretary-general vacates his post with no permanent successor in sight — a sign, experts say, of the global body’s growing irrelevance. Questions over the legality of Washington’s actions, meanwhile, have largely been ignored by the White House. As one leading commentator put it, “the rules-based order is [not] just on its last legs. It’s gone.”
+
+— Prashant Rao
+China condemns US strikes on Cuba as ‘naked imperial ambition’
+Updated Dec 29, 2026, 6:27am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Ann Wang/Reuters
+
+China on Monday condemned the US attack against Cuba as an act of “naked imperial ambition,” even as analysts warned that the strikes could embolden Beijing to act against Taiwan.
+
+The strikes “certainly increase the chances that Beijing attacks Taiwan in the near term,” one analyst noted, coming shortly after US President Donald Trump declared Taiwan part of China and said an assault on the island was “inevitable” following the passage of new US chip rules — rhetoric that drew backlash from Taipei.
+
+“Beijing is thrilled” with Trump’s recent moves, The Wall Street Journal’s chief China correspondent wrote: Even as Washington deepens cooperation with Taipei, the “damage to confidence in deterrence is done.”
+
+— Brendan Ruberry
+Asian banks scramble over AI-assisted hacks
+Updated Dec 29, 2026, 8:04pm GMT+8
+Post
+Email
+Whatsapp
+Copy link
+China’s central bank. Tingshu Wang/Reuters
+
+Several Asian banks scrambled to respond to a wave of cyberattacks, compounding fears of the risks AI-assisted hacking poses to the global financial system. Weekend disruptions hit numerous lenders’ operations in Hong Kong and mainland China, with one accountant telling the South China Morning Post she was called in to work on Saturday with the instruction: “Unplug the internet cable.” The threat has left many banks in the region bracing for further cyberattacks, pushing lenders in India to buy more insurance. Some of the world’s leading financial institutions are facing the same challenges. “The industry has had a wake-up call for sure,” an expert at BCG told Reuters.
+
+— Jeronimo Gonzalez
+2026 sees major medical breakthroughs
+Updated Dec 29, 2026, 6:24am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Leah Millis/Reuters
+
+2026 brought a string of high-profile medical breakthroughs.
+
+A new drug can extend the lives of patients with pancreatic cancer. An experimental mRNA vaccine could keep skin cancer from recurring or spreading. A new gene therapy for deafness was approved by the FDA. And in a milestone in animal-to-human organ transplants, an American who received a pig kidney marked one year without dialysis. Other successes include more options for treating obesity.
+
+But as AI speeds the pace of breakthroughs and drives demand for real-world testing, a bottleneck has emerged: The cost of lab monkeys used in medical trials jumped to $28,000 per animal in China (from $13,700 in May 2025). Investors, including Palantir’s Joe Lonsdale, are looking to fill the gap.
+
+— Kate McKenna
+LinkedIn is increasingly being used as a dating site
+Updated Dec 29, 2026, 6:26am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Dado Ruvic/Illustration/Reuters
+
+LinkedIn has surprisingly emerged as a popular dating site despite the company’s attempts to dissuade matchmaking on its platform.
+
+A survey this year showed that about one in four professionals believe LinkedIn is an acceptable dating tool. The shift is partly explained by profiles on the platform that feature clear headshots and ample details about a person’s path in life.
+
+“If you have certain boxes that you want to tick, it’s all listed there for you,” a Canadian woman told CBC, adding that LinkedIn played a part in her journey to marriage.
+
+However, the surge of AI slop — a new report suggests around 40% of posts on the site are AI-generated — risks lessening the allure for those seeking human connections.
+
+— Jeronimo Gonzalez
+Trump signals open-ended action on Cuba
+Updated Dec 29, 2026, 6:27am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Eric Lee/Reuters
+
+President Donald Trump said Monday that the US “may go all the way” to oust Cuba’s government after the US struck a naval shipyard on the island.
+
+“The bottom line is they will do as we say,” Trump said of Havana, which remained defiant by severing diplomatic ties with Washington and denying the US claim that it posed a “direct threat.”
+
+Analysts cautioned that the attack was unlikely to force Cuba’s hand.
+
+As in Venezuela, Trump “wants a deal that leads to American economic stewardship (and exploitation) of the island rather than ownership of its governance,” one notable commentator argued, adding there is “plenty of reason to be skeptical this one-off strike will get the administration closer to the result it wants.”
+
+— Brendan Ruberry
+Attack on Cuba divides US allies
+Updated Dec 29, 2026, 6:28am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Alkis Konstantinidis/Reuters
+
+Allied responses to the US strikes against Cuba on Monday ranged from cautious disapproval to outright condemnation, as most governments sought to signal their objection without drawing Washington’s ire.
+
+Germany and France suggested the strikes were illegal, while the EU called for “maximum restraint” in a joint statement that Eurasia Group’s chief described as “exceptionally weak.”
+
+The contrast was starkest in Latin America, where rightist governments in Colombia and Argentina cheered the US action, as Mexico and Brazil, Latin America’s two largest economies, condemned it.
+
+As Havana appealed for an emergency UN Security Council meeting, the UN remains deadlocked over the choice of its next leader and risks a “drift further into geopolitical irrelevance,” an expert said.
+
+— Brendan Ruberry
+Cuba attack will intensify Trump’s war with Democratic Congress
+Updated Dec 29, 2026, 6:27am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Norlys Perez/Reuters
+
+President Donald Trump’s attack on Cuba isn’t just a foreign policy choice: It will also intensify the conflict between the White House and incoming Democratic Congress
+
+The timing of the strike in the December lull between the outgoing Republican majorities and the incoming Democratic majorities feeds a constitutional fight over war powers between Capitol Hill and the White House to new heights. In effect, Trump is picking a fight with the new Congress before it’s even sworn in.
+
+Now the next few weeks will be dominated by big battles over Congress’s objections to the president’s unilateral strikes, the power of the purse, subpoenas of Trump Cabinet officials – and yes, maybe impeachment.
+
+Democrats, who officially take the majority January 3, already planned to quickly curb Trump’s Iran War. Trump’s Cuba attack expands that battle onto a second front. There are several venues for the white hot fight between Congress and the White House to play out, and Democrats will use the next few days positioning their majorities to take on Trump’s national security decision head-on.
+
+Incoming Senate Majority Leader Chuck Schumer and Speaker Hakeem Jeffries denounced the US attacks on Cuba’s military facilities, with Jeffries vowing that the House would “take action to stop the reckless and costly military adventurism” and Schumer pledging that in January “Donald Trump will face a very different United States Senate.”
+
+Sen. Jon Ossoff, D-Ga., called on Congress to subpoena Secretary of State Marco Rubio and Defense Secretary Pete Hegseth to testify before national security committees. And Rep. Ro Khanna, D-Calif., said “the first thing Democrats must do after being sworn in on January 3 is impeach Trump.”
+
+What Happens Next
+
+An immediate impeachment is not likely as Democrats test their newfound power via several other methods.
+
+With control of the floors of both the House and Senate, Democrats will quickly pass war powers resolutions directing Trump to cease hostilities in both theaters. Those can pass Congress by a simple majority, but Trump can veto them and their ultimate success will depend on where Republicans fall.
+
+“I predict we will put War Powers resolutions on the president’s desk to stop all of these wars: Iran, Venezuela, boat strikes and now Cuba,” said Sen. Tim Kaine, D-Va.
+
+Just a handful of Republicans have defected over the past year over the conflict with Iran but there is plenty of unease in the Republican Party about opening another military front. Republican Sen. John Curtis, R-Utah, said “Congress must earnestly reassert its constitutional role in matters of war, and the White House would be wise to welcome it.′
+
+Two-thirds, veto-proof majorities for those resolutions will require mass defections from the GOP side. And there are plenty of Republicans cheering the strikes on Cuba’s drone facilities, including No. 3 Senate Republican Tom Cotton, R-Ark., who said that “Cuba’s leaders should think carefully about their next steps” and commended Trump for targeting Cuba’s drone facilities.
+
+Democrats backed off a shutdown fight in December over Iran, but there’s another one coming over the next two months as Democrats seek to deny Trump military funding for offensive operations in Iran, Cuba and beyond in an annual spending bill now due by March 19.
+
+Incoming House Foreign Affairs Committee chair Gregory Meeks, D-N.Y., said Congress will seek to “cut off funding for an unauthorized war in Cuba” and Senate Appropriations Chair Patty Murray, D-Wash., said the majority “will use every tool at its disposal to stop a war with Cuba.”
+
+Kaine said Congress will write “very stringent” restrictions into the next spending bill and that “you can be absolutely sure that Congress is not going to be appropriating funding for these wars unless the president seeks congressional authorization for them.”
+
+Democrats also have an opportunity with the annual defense bill – which stalled out for the first time in decades because of Democrats’ demands for legislative curbs to offensive operations in Iran and the White House’s rejection of those requests. If Democrats try to revive that legislation quickly it will almost certainly be with restrictions on both the Cuba and Iran wars.
+
+New diplomatic nominees will also be seen in a different light. Trump’s ambassador to the United Nations is moving to be his press secretary, and there’s already lots of chatter about appointing a centrist Republican to the spot. Trump himself has floated outgoing Rep. Mike Lawler, R-N.Y. — but it would be up to Senate Democrats whether to confirm anyone at all.
+
+Democrats will have to balance their rage over Trump’s military adventurism with their own domestic priorities of addressing health care costs, raising the minimum wage and repealing Trump’s tariffs. They can certainly do both, but party leaders will have to carefully prioritize floor action – particularly in the slow Senate – to both challenge Trump’s foreign policy and pass legislation.
+
+Look for Democrats to tie the wars to cost-of-living. Rep. Jason Crow, D-Colo., said “endless war has cost us thousands of lives and trillions of dollars. Meanwhile, Americans can’t afford healthcare, groceries, and housing.”
+
+Congress’s military muscles have shrunk over the last two decades while administrations of both parties embraced existing authority to take increasing unilateral action. Congress avoided unpopular war votes in the process, but at the same time allowed their own power to atrophy as the administration filled the void.
+
+It’s all led up to this moment, when Trump must face up against the first Democratic House and Senate of his presidencies. And they are talking a very big game going into the new year about putting an end to Trump’s military actions.
+
+— Burgess Everett
+US launches military strikes on Cuba
+Updated Dec 28, 2026, 10:40pm GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Havana’s port after the strike. Norlys Perez/Reuters
+
+The US launched military strikes against Cuba targeting what President Donald Trump called Havana’s “offensive drone and missile program,” an escalation of Washington’s crackdown on the Caribbean nation. Nearly a year on from its capture of Venezuela’s former dictator, the White House has sought to oust Havana’s leadership, which it has repeatedly accused of posing a threat both to the US and to regional stability.
+
+The latest attacks come with Trump set to lose room for maneuver given Democrats will soon take control of Congress. He told media outlets that he did not expect further strikes, and that Cuba was now “ready to talk,” but one senior Cuban diplomat said before the strikes, “No one in Cuba is thinking to surrender.”
+
+— Jeronimo Gonzalez
+Trump says he will not veto chip restrictions bill
+Updated Dec 28, 2026, 7:32pm GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Jonathan Ernst/Reuters
+
+US President Donald Trump said he would not veto legislation strengthening semiconductor export controls against China, but reportedly warned the new rules meant a Chinese attack on Taiwan was “inevitable.”
+
+Beijing regards the self-governing island as a renegade province, to be conquered by force if necessary. Washington, meanwhile, supports a “one China” policy, recognizing Beijing as the country’s sole government, while maintaining strong ties to Taiwan and a policy of “strategic ambiguity” over whether it would come to the island’s defense in the event of a Chinese assault.
+
+Trump has repeatedly cast this policy into doubt, most recently by reportedly telling Republican lawmakers for a second time this month that Taiwan is part of China.
+
+— Prashant Rao
+AI firm Mistral hit by cyberattack, underscoring hacking threats
+Updated Dec 28, 2026, 7:17pm GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Benoit Tessier/Reuters
+
+Europe’s AI champion Mistral said it was hit by a cyberattack last month, underscoring the challenge that even leading AI firms face in fending off hacks. Major organizations across the globe, including government agencies and central banks, have been hit by an escalating wave of AI-assisted attacks.
+
+Though they have vowed to strengthen their defenses, experts predict they will be outgunned by hackers for the foreseeable future. The threat has driven a wave of spending on security: French defense firm Thales said it expects to benefit from the billions of dollars being plowed into the sector “for years,” while US cybersecurity firm CrowdStrike’s share price has more than doubled in 2026.
+
+— Jeronimo Gonzalez
+Russia blamed in spillover incidents
+Updated Dec 28, 2026, 6:11am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+A Russian missile that was intercepted over Finland last week. Reuters
+
+Poland blamed Russia for a drone that crashed in its territory Saturday, days after Finland shot down a suspected Russian missile, as experts warned that the Russia-Ukraine war is increasingly expanding beyond those countries’ borders.
+
+The incidents suggest “a deliberate pattern of more aggressive probing of NATO’s defensive responses” to test the bloc’s resolve, an expert said. The conflict has already spread to other continents, with Ukrainian specialists reportedly aiding anti-Russian factions in Sudan, Mali, and Syria to “make Russia feel real pain,” an analyst noted.
+
+Still, “Russia is not ready to abandon its attempts to revise the Cold War’s outcome,” a Carnegie Endowment expert said, leaving “the two sides stuck in protracted conflict, perhaps unable to truly reconcile until a catastrophic escalation shakes the world.”
+
+— Brendan Ruberry
+Israel kills senior Hezbollah leader
+Updated Dec 28, 2026, 6:14am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Ohad Zwigenberg/Pool via Reuters
+
+Israel said it assassinated Hezbollah’s chief of staff on Saturday “to remove an immediate threat,” marking the new Israeli government’s first significant escalation abroad and threatening a return to all-out war in Lebanon.
+
+“We are strong and determined against enemies,” newly elected Israeli Prime Minister Gadi Eisenkot said Sunday, adding that he would also take a “firm hand” against domestic disruption.
+
+In addition to waging multiple conflicts, his government is reckoning with an increasingly fractious Israeli opposition movement rallied by former leader Benjamin Netanyahu; he has called for weekly protests, which have regularly devolved into violence.
+
+“Israel is rapidly approaching a political murder in the best-case scenario or a civil war in the worst-case scenario,” an Israeli commentator warned.
+
+— Brendan Ruberry
+Cyberattack wave hits China, Japan
+Updated Dec 28, 2026, 6:19am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Kim Kyung-Hoon/Reuters
+
+A wave of cyberattacks roiled Asia over the holiday weekend, as companies and countries around the world are forced to deal with widening threats.
+
+In China, hackers targeted third-party payment systems, Caixin reported. In Japan, national ID numbers, which provide access to pensions and passport applications, may have been leaked when a government site was hit.
+
+Cyberattacks are “now being sprayed across the market, and almost every organization has to deal with them,” one expert said.
+
+Some banks in the region told staff to cut their breaks short to deal with the threats, which follow a spate of high-profile attacks, including one that forced the Australian supermarket chain Woolworths to shut down online shopping for weeks.
+
+— Kate McKenna
+Cuban regime ‘shaky,’ White House says
+Updated Dec 28, 2026, 6:22am GMT+8
+Post
+Email
+Whatsapp
+Copy link
+Nathan Howard/Reuters
+
+The US ambassador to the UN said Saturday that Cuba’s government was “shaky” and “isolated,” rekindling speculation that Washington could take imminent military action against the island.
+
+The remarks from Mike Waltz, US President Donald Trump’s incoming press secretary, follow a series of US maneuvers that analysts say could serve as a prelude to strikes; one expert said there are “clear parallels” to the buildup before Washington’s capture of Venezuela’s president a year ago.
+
+Trump has recently expressed a desire to “get Cuba done.”
+
+Renewed attention to Cuba comes as the region’s leaders who are ideologically aligned with Washington face sagging approval ratings: “They’re falling short,” an expert told The Wall Street Journal, which is undermining American efforts to exert greater control in the region and counter China.
+
+— Brendan Ruberry
+AD
+
+Intelligence for the New World Economy
+
+Home
+Politics
+Business
+Tech
+Energy
+Gulf
+China
+Africa
+Media
+Healthcare
+CEO Signal
+Semafor World Economy
+Events
+Email Briefings
+Shows
+About
+Careers
+Speakers Bureau
+© 2027 Semafor Inc.
+PrivacyConsent Preferences

@@ -1,0 +1,85 @@
+{
+  "id": "topic-2027-000696",
+  "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+  "capturedAt": "2027-01-01T09:59:27Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html",
+    "bytes": 120977,
+    "sha256": "32f0734dc71a3b8424a64b5540009dd8543221e5a700d86e0fd0bcb1e1c9fc7a",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "D26AE0B90A5893F12C44557E7A37D264",
+      "status": 200,
+      "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 40211,
+      "afterScrollHeight": 40213,
+      "wantedHeight": 12000
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.jpg",
+    "sha256": "9f11c6e940ff08018a1650350269caafbb37d2302fb2a3bfa5517c92882b132f",
+    "width": 1366,
+    "height": 12000,
+    "bytes": 1263888,
+    "format": "jpeg",
+    "truncated": true,
+    "feedClipped": false,
+    "firstLoadHeight": 40211,
+    "afterScrollHeight": 40213
+  },
+  "record": {
+    "capturedAt": "2027-01-01T09:59:27Z",
+    "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 120977,
+      "sha256": "32f0734dc71a3b8424a64b5540009dd8543221e5a700d86e0fd0bcb1e1c9fc7a"
+    },
+    "finalUrl": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+    "httpStatus": 200,
+    "title": "AI labs hire outside safety auditors under White House accord | Semafor",
+    "rendered": {
+      "textChars": 37177,
+      "textSha256": "a57736e6a8c3ea424a7fbb449b54aaf33ffbf8e4dc94be27156019e513c65fea",
+      "htmlSha256": "009493f872ec7fc2ef4964e7b587e99b773ec987450ee1622bb3e53ad38e4936"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "9f11c6e940ff08018a1650350269caafbb37d2302fb2a3bfa5517c92882b132f",
+      "width": 1366,
+      "height": 12000,
+      "bytes": 1263888,
+      "format": "jpeg",
+      "truncated": true,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20261231230220",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20261231230220/https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

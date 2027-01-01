@@ -1,0 +1,13 @@
+Source: Office of the Governor of Virginia, Executive Order 27 (2026) and press releases of December 31 and December 10, 2026
+Addresses: https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html ; https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf ; https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html
+Read: va_release.txt: 2027-01-01 17:44 (Taipei) fetched by script, 7,308 bytes, SHA-256 0fc34319bf5056d65c669c6b2184a41893248f652b76ef419c40430aa1c22422; eo27.txt: 2027-01-01 17:43 (Taipei) fetched by script, 7,329 bytes, SHA-256 cdfd52eb7b75ea5fbb3ab72d196b0ac225a4e21131ab23546e104043e4daf49b; va_dec10.txt: 2027-01-01 17:46 (Taipei) fetched by script, 11,723 bytes, SHA-256 427249d8ddb28523039fd52ecb262bb4cb846f2b7f896aeab1c5dd9dd82fb5cf.
+
+Only the passages that the entry quotes are reproduced here; the rest of each source is not copied.
+
+due to the serious and escalating cyber incidents affecting the Commonwealth and its agencies
+
+artificial intelligence materially increasing the speed, scale, and optimization of attacks beyond traditional cybersecurity expectations
+
+bad actors and AI agents working to disrupt essential services
+
+restrict computing power to dangerous AI models when a State of Emergency is declared

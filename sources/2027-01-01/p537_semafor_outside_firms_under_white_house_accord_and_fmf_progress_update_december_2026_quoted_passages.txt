@@ -1,0 +1,7 @@
+Source: Semafor, "AI labs hire outside safety auditors under White House accord" (December 31, 2026 US time); Frontier Model Forum, progress update of December 23, 2026
+Addresses: https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord ; https://www.frontiermodelforum.org/updates/progress-update-fmf-technical-committee-advances-implementation-of-white-house-accord-commitments/
+Read: semafor.txt: 2027-01-01 17:44 (Taipei) fetched by script, 3,118 bytes, SHA-256 bd751ed8dc1fcbccf9fc11411036acd2386947642c39eaf929fb45e0e73ca41a; fmf_dec23.txt: 2027-01-01 17:44 (Taipei) fetched by script, 7,404 bytes, SHA-256 8fa5b92ac7f259f7e88abe5a72237b7abeae5edac58ba5b82908c2246b5b4f7d.
+
+Only the passages that the entry quotes are reproduced here; the rest of each source is not copied.
+
+partnered with an independent external firm or firms to carry out assessments

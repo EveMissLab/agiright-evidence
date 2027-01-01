@@ -1,0 +1,85 @@
+{
+  "id": "topic-2027-000695",
+  "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+  "capturedAt": "2027-01-01T09:58:48Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 213320,
+    "sha256": "2caed25944f7b2dab05b04117b8925401fcb132b258bc270afa8aab807fe195b",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "9FF96875B3E642BD2F8C0D9C71915D2D",
+      "status": 200,
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 1959,
+      "afterScrollHeight": 1959,
+      "wantedHeight": 1959
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "a543e54afcbd4fb6c85ee5831c3946c6f3c5c0957bbe7db3d9b04628bfc69e97",
+    "width": 1366,
+    "height": 1959,
+    "bytes": 293496,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 1959,
+    "afterScrollHeight": 1959
+  },
+  "record": {
+    "capturedAt": "2027-01-01T09:58:48Z",
+    "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 213320,
+      "sha256": "2caed25944f7b2dab05b04117b8925401fcb132b258bc270afa8aab807fe195b"
+    },
+    "finalUrl": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "httpStatus": 200,
+    "title": "Chat titles and location data erroneously shared with our fraud prevention provider | Claude Help Center",
+    "rendered": {
+      "textChars": 4881,
+      "textSha256": "88efd1b38b048e3448096320afdc7ba0c7b3b74947be26e09fc15ef88619dc05",
+      "htmlSha256": "d5bf4aa04f2503031d67df6ac7c03da7f7256b639f0b28a1b31ba5652f70ebfd"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "a543e54afcbd4fb6c85ee5831c3946c6f3c5c0957bbe7db3d9b04628bfc69e97",
+      "width": 1366,
+      "height": 1959,
+      "bytes": 293496,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20270101023729",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20270101023729/https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- Wayback Machine Keep the news in the Wayback Machine. Sign Fight for the Future's letter . Close banner Thank you so much for helping us close out our 2026 fund"
+    }
+  }
+}

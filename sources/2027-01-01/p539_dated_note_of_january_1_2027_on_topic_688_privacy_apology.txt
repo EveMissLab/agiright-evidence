@@ -1,0 +1,5 @@
+Source: For the dated note on topic 688: Anthropic's post on X signed by Rahul Patil and the Claude Help Center article on chat titles. The note quotes no passage.
+Addresses: https://x.com/AnthropicAI/status/2138823724597948788 ; https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider
+Read: patil_x.txt: 2027-01-01 17:46 (Taipei) saved by hand from the page text read in the connected Chrome browser (time is when the file was written), 1,940 bytes, SHA-256 0ea1d768dd816b8a8c10c5d95efd8dcf5c745fe08265c200f37b104c5c236bb2; anth_sift.txt: 2027-01-01 17:44 (Taipei) fetched by script, 3,389 bytes, SHA-256 340696fb90994455d9e10c893b71760fa45b536ecbb6a2a412d262da36572278.
+
+Only the passages that the entry quotes are reproduced here; the rest of each source is not copied.
