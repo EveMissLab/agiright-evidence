@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>法律草案</title>
+    <!-- Bootstrap Core CSS -->
+    <link href="./assets/components/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="./assets/components/validator/css/bootstrapValidator.min.css" rel="stylesheet" type="text/css" />
+    <!-- Fonts -->
+    <link rel="stylesheet" href="./assets/components/fontAwesome/css/font-awesome.min.css" />
+    <!-- alert -->
+    <link href="./assets/css/alert_custom.css" rel="stylesheet" />
+
+    <link href="./assets/css/animate.css" rel="stylesheet" type="text/css" />
+    <link href="./assets/css/style.css" rel="stylesheet" type="text/css" />
+    <!-- IE8 support for HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+           <script src="./assets/js/html5shiv.js"></script>
+           <script src="./assets/js/respond.min.js"></script>
+      <![endif]-->
+    <link rel="stylesheet" href="./assets/css/news.css" type="text/css">
+    <link rel="shortcut icon" href="#" />
+    <style>
+        body {
+            font-size: 14px;
+            line-height: 1.42857143;
+            color: #333;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="header">
+        <iframe width="100%" height="208" id="headIfr" src="http://www.npc.gov.cn/npc/c8176/flcat/index.html" frameborder="0" marginheight="0" scrolling="no"></iframe>
+    </div>
+    <div class="body_bg">
+        <div class="wrapper">
+            <div class="content">
+                <div class="law_bor">
+                    <!-- 公众信息 -->
+                    <div class="law_crumbs"><span class="fr current-date">
+                                      2019年10月10日&nbsp;星期四
+                                    </span> 当前位置：
+                        <a href="http://www.npc.gov.cn/" target="_blank">首页</a>&nbsp;&gt;&nbsp;<span>信息录入</span>
+                    </div>
+                    <div class="row ">
+                        <div class="col-md-8 paddingLZero">
+                            <div class="panel ">
+                                <div class="panel-body ">
+                                    <div class="text-center ">
+                                        <span class="colord9534f" id="casmmc_title">
+                                            </span>
+                                    </div>
+                                    <div class="divider "></div>
+                                    <div id="fcontent" class="fcontent_content">
+                                    </div>
+                                    <div class="paddLeft10">
+                                        <ul>
+                                            <li><span class="dot "></span>温馨提示</li>
+                                        </ul>
+                                        <ul>
+                                            <li>1. 提出意见和建议请遵守相关法律法规；</li>
+                                            <li>2. 请针对法律草案提出意见和建议，您的意见和建议将会被认真研究；</li>
+                                            <li>3. 为方便于联系，并对意见集群进行归纳整理和分析，请尽量如实填写个人信息。</li>
+                                            <li>4. 建议使用IE8以上浏览器、360浏览器极速模式等浏览本系统。</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 paddingRZero">
+                            <!-- form start -->
+                            <div class="panel ">
+                                <div class="panel-body ">
+                                    <div class="text-right form-group ">
+                                        <span class="light-red " style="margin-right: 8px ">*</span><span>标记为必填项</span>
+                                    </div>
+                                    <form class="law-Comment-form marginZ" id="formData">
+                                        <div class="row form-group ">
+                                            <label class="col-sm-3 control-label ">省份</label>
+                                            <div class="col-sm-8 required-field-block ">
+                                                <select class="form-control " id="province" name='sfId'>
+                                                            <option value="" disabled selected hidden>请选择省份</option>
+                                                    </select>
+                                                <div class="required-icon ">
+                                                    <div class="text ">*</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="form-group row ">
+                                            <label class="col-sm-3 control-label ">姓名</label>
+                                            <div class="col-sm-8 required-field-block ">
+                                                <input class="form-control " type="text" name="wmxm" />
+                                                <div class="required-icon isName">
+                                                    <div class="text ">*</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="form-group row " id="yhzy-box">
+                                            <label class="col-sm-3 control-label ">职业</label>
+                                            <div class="col-sm-8 required-field-block ">
+                                                <select class="form-control " id="yhzy" name='zy'>
+                                                    <option value="" disabled selected hidden>请选择</option>
+                                                </select>
+                                                <div class="required-icon ">
+                                                    <div class="text ">*</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="form-group row ">
+                                            <label class="col-sm-3 control-label ">收入</label>
+                                            <div class="col-sm-8 required-field-block ">
+                                                <select class="form-control " id="wmsr" name='wmsr'>
+                                                    <option value="" disabled selected hidden>请选择</option>
+                                                </select>
+                                                <div class="required-icon ">
+                                                    <div class="text ">*</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="form-group row ">
+                                            <label class="col-sm-3 control-label ">电子邮件</label>
+                                            <div class="col-sm-8 ">
+                                                <input class="form-control " type="text" name="yxdz" />
+                                            </div>
+                                        </div>
+                                        <div class="form-group row ">
+                                            <label class="col-sm-3 control-label ">联系电话</label>
+                                            <div class="col-sm-8 ">
+                                                <input class="form-control " type="text" name="lxdh" />
+                                            </div>
+                                        </div>
+                                    </form>
+                                    <div class="row text-center btn-zoom ">
+                                        <button type="button " class="btn btn-danger " disabled="disabled" id="submit">进入</button>
+                                        <button type="button" class="btn btn-danger refill">重新填写</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- form end -->
+                            <!-- download start -->
+                            <div class="panel ">
+                                <div class="panel-body ">
+                                    <div class="text-center "><span class="fontSize14">草案电子文档下载</span></div>
+                                    <div class="divider "></div>
+                                    <div>
+                                        <a href="# " target="_self " id="download"></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- download end -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <iframe width="100% " id="foot" height="108 " id="footerIfr" src="http://www.npc.gov.cn/npc/c191/c12481/c12453/index.shtml" frameborder="0 " marginheight="0 " scrolling="no "></iframe>
+    </div>
+<div style="width:-100px; height:-100px; display:none;"><a href="/ics/cpf/hlink123938"></a></div></body>
+<script src="./assets/js/jquery.min.js"></script>
+<script src="./assets/js/jquery.cookie.min.js"></script>
+<script src="./assets/components/bootstrap/js/bootstrap.min.js "></script>
+<script src="./assets/components/validator/js/bootstrapValidator.min.js "></script>
+<script src="./assets/api/api.js "></script>
+<script src="./assets/api/services.js "></script>
+<script src="./assets/api/user_services.js "></script>
+<script src="./assets/js/alert_custom.js"></script>
+<script src="./assets/js/index.js "></script>
+<script>
+    // 获取是否为代表
+    var valUser = '1';
+    var sDBXM = $.cookie('sDBXM');
+    var sDBID = $.cookie('sDBID');
+    if (sDBXM != null && sDBXM != 'undefined' && sDBID != 'null' && sDBID != undefined && sDBID.length != 0) {
+        $("input[name='wmxm']").val(sDBXM)
+        valUser = '2'
+    }
+    //获取id
+    function GetQueryString(name) {
+        var reg = new RegExp("(^|&)" + name + "=([^&]*)(&|$)");
+        var r = window.location.search.substr(1).match(reg);
+        if (r != null) return unescape(r[2]);
+        return null;
+    }
+    //验证
+    $("#formData").bootstrapValidator({
+        live: 'enabled', //验证时机，enabled是内容有变化就验证（默认），disabled和submitted是提交再验证
+        excluded: [':disabled', ':hidden', ':not(:visible)'], //排除无需验证的控件，比如被禁用的或者被隐藏的
+        feedbackIcons: { //根据验证结果显示的各种图标
+            valid: 'glyphicon glyphicon-ok',
+            invalid: 'glyphicon glyphicon-remove',
+            validating: 'glyphicon glyphicon-refresh'
+        },
+        fields: {
+            sfId: {
+                validators: {
+                    notEmpty: {
+                        message: '请选择省份'
+                    },
+                }
+            },
+            zy: {
+                validators: {
+                    notEmpty: {
+                        message: '请选择职业'
+                    },
+                }
+            },
+            wmsr: {
+                validators: {
+                    notEmpty: {
+                        message: '请选择收入'
+                    },
+                }
+            },
+            wmxm: {
+                validators: {
+                    regexp: {
+                        message: '姓名必须为中文',
+                        regexp: /^[\u4e00-\u9fa5]+$/
+                    },
+                    stringLength: {
+                        message: '姓名不能超过50个字',
+                        max: 50
+                    }
+                }
+            },
+            yxdz: {
+                validators: {
+                    regexp: {
+                        message: '请输入正确的邮箱地址',
+                        regexp: /^([a-zA-Z0-9]+[_|\_|\.]?)*[a-zA-Z0-9]+@([a-zA-Z0-9]+[_|\_|\.]?)*[a-zA-Z0-9]+\.[a-zA-Z]{2,3}$/
+                    },
+                    stringLength: {
+                        min: 1,
+                        max: 32,
+                        message: '字符长度必须在1位到32位之间'
+                    }
+                }
+            },
+            lxdh: {
+                validators: {
+                    regexp: {
+                        message: '请输入正确的联系电话',
+                        regexp: /^[0-9]*$/
+                    },
+                    stringLength: {
+                        min: 1,
+                        max: 16,
+                        message: '联系电话必须在6位到16位之间'
+                    }
+                }
+            },
+        }
+    });
+
+    $().ready(function() {
+        var id = GetQueryString("lid");
+        var kzxxlb = [];
+        var bbbsId = '';
+
+        $('.current-date').text(getCurrentDate());
+        // 表单内容
+        if (id) {
+            userService.GetXxzsId(id).then(function(response) {
+                bbbsId = response.bbbs;
+                if (response.wmxmsfbt == 1) {
+                    $(".isName").show();
+                    $('#formData').bootstrapValidator('addField', 'wmxm', {
+                        validators: {
+                            notEmpty: {
+                                message: '请输入姓名'
+                            },
+                        }
+                    });
+                } else {
+                    $(".isName").hide();
+                }
+                if (response.zyfw != null && response.zyfw.trim() != "") {
+                    var arrSelect = response.zyfw.split(',');
+                    $.each(arrSelect, function(index, item) {
+                        $('#yhzy').append("<option value=" + item + ">" + item + "</option>")
+                    });
+                } else {
+                    $('#yhzy-box').css("display", "none");
+                }
+                kzxxlb = response.kzxxlb;
+                if (response.srfw != null && response.srfw.trim() != "") {
+                    var arrSrfw = response.srfw.split(',');
+                    $.each(arrSrfw, function(index, item) {
+                        $('#wmsr').append(" <option value = " + item + ">" +
+                            item +
+                            " </option>")
+                    });
+                } else {
+                    $('#wmsr').parents('.form-group').hide();
+                }
+
+                $.each(kzxxlb, function(index, item) {
+                    if (item.kzzdsfbt == '0') {
+                        var strSelect = "<option value =''>请选择</option>";
+                        var arrSelectA = item.kzzdDm.split(',');
+                        $.each(arrSelectA, function(index, item2) {
+                            strSelect = strSelect + " <option value = " + item2 +
+                                " > " +
+                                item2 + " </option>"
+                        });
+                        $('#formData').append(
+                            "<div class ='row form-group'> <label class ='col-sm-3 control-label'> " +
+                            item.kzzdMc +
+                            "</label> <div class = 'col-sm-8 required-field-block'> <select class = 'form-control'  name=" +
+                            item.kzzdMc + "> " +
+                            strSelect + " </select>");
+
+                    } else {
+                        var strSelect = "<option value='' disabled selected hidden>请选择</option>";
+                        var arrSelectA = item.kzzdDm.split(',')
+                        $.each(arrSelectA, function(index, item2) {
+                            strSelect = strSelect + " <option value = " + item2 +
+                                " > " +
+                                item2 + " </option>"
+                        })
+                        $('#formData').append(
+                            "<div class = 'row form-group'> <label class ='col-sm-3 control-label'> " +
+                            item.kzzdMc +
+                            "</label> <div class = 'col-sm-8 required-field-block'> <select class = 'form-control' name=" +
+                            item.kzzdMc + "> " +
+                            strSelect +
+                            "</select> <div class = 'required-icon'><div class = 'text'> * </div> </div>"
+                        )
+                        $('#formData').bootstrapValidator('addField', item.kzzdMc, {
+                            validators: {
+                                notEmpty: {
+                                    message: '请选择'+item.kzzdMc,
+                                }
+                            }
+                        });
+                    }
+                })
+            }, function(error) {
+                console.log("错误");
+            });
+        }
+
+        // 文件说明 
+        // userService.GetFlcasmId(id).then(function(response) {
+        //         $('#fcontent').html(response.casmnr);
+        //         $('#casmmc_fead').html(response.casmmc);
+        //         $('#flName').html(response.casmmc);
+        //         $('#casmmc_title').html(response.casmmc);
+        //     },
+        //     function(error) {
+        //         console.log("错误")
+        //     });
+        // 提示语 
+        if (id) {
+            userService.GetFlcaTsy(id, valUser).then(function(response) {
+                    $('#casmmc_title').html(response.flxxmc);
+                    $('#fcontent').html(response.tsy);
+                },
+                function(error) {
+                    console.log("错误");
+                });
+        }
+        // 省份 
+        userService.GetProvinceInfo().then(function(response) {
+                $.each(response, function(index, item) {
+                    $('#province').append(" <option value = " + item.valId + ">" +
+                        item.valName +
+                        " </option>")
+                });
+            },
+            function(error) {
+                console.log("错误");
+
+            });
+        //电子文档下载 
+        if (id) {
+            userService.GetIdFjxx(id).then(function(response) {
+                fileName = response.fileName;
+                $('#download').text(response.fileName);
+                $('#download').attr(
+                    'href', './flca/' + response.busiId + '/attachment.pdf');
+                $("#submit").attr("disabled", false);
+            }, function(error) {
+                errorClick('暂无草案电子文档');
+                setTimeout(function() {
+                    hideAlrt()
+                }, 3000);
+                $("#submit").attr("disabled", true);
+                console.log("错误")
+            });
+        }
+        // 提交
+        $('#submit').click(function() {
+            $("#formData").bootstrapValidator('validate');
+            if ($("#formData").data('bootstrapValidator').isValid()) {
+                var t = $('#formData').serializeArray();
+                var dataForm = formData(t);
+                var newArrData = [];
+                $.each(kzxxlb, function(index, item) {
+                    for (var key in dataForm) {
+                        if (item.kzzdMc == key) {
+                            var newObj = {
+                                kzzdMc: key,
+                                kzzdDm: dataForm[key]
+                            }
+                            newArrData.push(newObj)
+                            delete dataForm[key]
+                        }
+                    }
+                });
+                dataForm['kzxxlb'] = newArrData;
+                $.cookie('userData', null, {
+                    path: '/'
+                });
+                $.cookie('userData', JSON.stringify(dataForm));
+                window.location.href = "./comment.html?lid=" + bbbsId
+            }
+        });
+        // 重填
+        $('.refill').click(function() {
+            $('#formData').data('bootstrapValidator').resetForm(true);
+        })
+    });
+</script>
+
+</html>

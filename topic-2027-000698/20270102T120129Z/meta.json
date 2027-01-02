@@ -1,0 +1,81 @@
+{
+  "id": "topic-2027-000698",
+  "url": "http://www.npc.gov.cn/flcaw/userIndex.html?lid=ff808181a22bcb4901a2c618964b5329",
+  "capturedAt": "2027-01-02T12:01:29Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html",
+    "bytes": 21398,
+    "sha256": "b17092dcb43b907a6f89048e144b64e9d39f3f86650f4428b5bd4294b508c7d8",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": "net::ERR_BLOCKED_BY_CLIENT",
+    "document": null,
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "a24cca4eaaaa01c2bde82e985e7a5ec84cdd39d82989fd1978b770adcb05a5aa",
+    "width": 1366,
+    "height": 900,
+    "bytes": 5626,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2027-01-02T12:01:29Z",
+    "url": "http://www.npc.gov.cn/flcaw/userIndex.html?lid=ff808181a22bcb4901a2c618964b5329",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html",
+      "bytes": 21398,
+      "sha256": "b17092dcb43b907a6f89048e144b64e9d39f3f86650f4428b5bd4294b508c7d8"
+    },
+    "finalUrl": "chrome-error://chromewebdata/",
+    "httpStatus": 200,
+    "title": null,
+    "rendered": {
+      "textChars": 0,
+      "textSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "htmlSha256": "a7fe83ec64bb23eb28090598db3d166ed98e52e39d1afbbfd74c579553f93e4e"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "a24cca4eaaaa01c2bde82e985e7a5ec84cdd39d82989fd1978b770adcb05a5aa",
+      "width": 1366,
+      "height": 900,
+      "bytes": 5626,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "navError": "net::ERR_BLOCKED_BY_CLIENT",
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20270101010714",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20270101010714/http://www.npc.gov.cn/flcaw/userIndex.html?lid=ff808181a22bcb4901a2c618964b5329"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

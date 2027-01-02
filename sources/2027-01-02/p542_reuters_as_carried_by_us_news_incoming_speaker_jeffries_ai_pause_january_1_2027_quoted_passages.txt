@@ -1,0 +1,7 @@
+Source: Reuters, "Incoming US House Speaker Jeffries Urges AI Pause, FT Reports" (January 1, 2027), as carried by U.S. News & World Report
+Addresses: https://www.usnews.com/news/politics/articles/2027-01-01/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports
+Read: jeffries_usnews.txt: 2027-01-02 19:49 (Taipei) fetched by script, 6,074 bytes, SHA-256 0a8b2c090795cea22c6ccf0e343d87545530fde56c30129fe678b54c6d93ee90.
+
+Only the passages that the entry quotes are reproduced here; the rest of each source is not copied.
+
+We need to slow down the development of these advanced models and pause them

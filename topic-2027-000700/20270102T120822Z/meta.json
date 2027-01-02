@@ -1,0 +1,73 @@
+{
+  "id": "topic-2027-000700",
+  "url": "https://www.usnews.com/news/politics/articles/2027-01-01/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports",
+  "capturedAt": "2027-01-02T12:08:22Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "error": "The operation was aborted due to timeout"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": "net::ERR_HTTP2_PROTOCOL_ERROR",
+    "document": null,
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 900,
+      "afterScrollHeight": 900,
+      "wantedHeight": 900
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "c63de2b044eee08e6aafcae04ff0e13230baebb807261a1c7365ec62d9db16f2",
+    "width": 1366,
+    "height": 900,
+    "bytes": 34164,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 900,
+    "afterScrollHeight": 900
+  },
+  "record": {
+    "capturedAt": "2027-01-02T12:08:22Z",
+    "url": "https://www.usnews.com/news/politics/articles/2027-01-01/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports",
+    "raw": {
+      "error": "The operation was aborted due to timeout"
+    },
+    "title": "www.usnews.com",
+    "finalUrl": "chrome-error://chromewebdata/",
+    "rendered": {
+      "textChars": 295,
+      "textSha256": "3429e8265e1f976a6013b3dc3e85df3b2a50d21d14ff5d1484aab36122719d4f",
+      "htmlSha256": "933bcbf30e6053c14519c79785b67dad4964b0d82a0d22d073089fbe15359fd5"
+    },
+    "suspectedBlock": false,
+    "screenshot": {
+      "sha256": "c63de2b044eee08e6aafcae04ff0e13230baebb807261a1c7365ec62d9db16f2",
+      "width": 1366,
+      "height": 900,
+      "bytes": 34164,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "navError": "net::ERR_HTTP2_PROTOCOL_ERROR",
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "timestamp": "20270102120622",
+      "statuscode": "200",
+      "mimetype": "text/html",
+      "url": "https://web.archive.org/web/20270102120622/https://www.usnews.com/news/politics/articles/2027-01-01/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports"
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

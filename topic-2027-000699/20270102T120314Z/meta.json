@@ -1,0 +1,82 @@
+{
+  "id": "topic-2027-000699",
+  "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+  "capturedAt": "2027-01-02T12:03:14Z",
+  "tool": "agiright-snapshot/1.0",
+  "raw": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 46883,
+    "sha256": "8e0ca85d2773945469d0ca218a716689cf6427a83d59fa1dde2ddc3c251278d0",
+    "file": "raw.html"
+  },
+  "browser": {
+    "version": "Edg/159.0.4402.78",
+    "ok": true,
+    "error": null,
+    "navError": null,
+    "document": {
+      "frameId": "30E762ADB968D39193EE36D4F21613AF",
+      "status": 403,
+      "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+      "mime": "text/html"
+    },
+    "skipped": null,
+    "blockedAdNetworks": true,
+    "autoplay": "user-gesture-required",
+    "layout": {
+      "firstLoadHeight": 1021,
+      "afterScrollHeight": 1021,
+      "wantedHeight": 1021
+    }
+  },
+  "screenshot": {
+    "file": "screenshot.png",
+    "sha256": "9b29f0882a62e74b2fef8d287901373ce6321bb60b83f40fcd2503f3fb398bc8",
+    "width": 1366,
+    "height": 1021,
+    "bytes": 57181,
+    "format": "png",
+    "truncated": false,
+    "feedClipped": false,
+    "firstLoadHeight": 1021,
+    "afterScrollHeight": 1021
+  },
+  "record": {
+    "capturedAt": "2027-01-02T12:03:14Z",
+    "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+    "raw": {
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 46883,
+      "sha256": "8e0ca85d2773945469d0ca218a716689cf6427a83d59fa1dde2ddc3c251278d0"
+    },
+    "finalUrl": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101",
+    "httpStatus": 403,
+    "title": "Attention Required! | Cloudflare",
+    "rendered": {
+      "textChars": 683,
+      "textSha256": "252cbded54095e3be4185f10c4e624ecca0237f7952cd8b45ff157f78685b17e",
+      "htmlSha256": "885f2e66517462a159b08f2e26e8496f6ed924314aa1561730e3beb01dfd6cea"
+    },
+    "suspectedBlock": true,
+    "screenshot": {
+      "sha256": "9b29f0882a62e74b2fef8d287901373ce6321bb60b83f40fcd2503f3fb398bc8",
+      "width": 1366,
+      "height": 1021,
+      "bytes": 57181,
+      "format": "png",
+      "truncated": false,
+      "feedClipped": false
+    },
+    "tool": "agiright-snapshot/1.0 (Edg/159.0.4402.78)",
+    "earliestPublicSnapshot": {
+      "none": true
+    },
+    "archive": {
+      "service": "wayback",
+      "status": "failed",
+      "note": "HTTP 429 -- 429 Too Many Requests Too many requests Your request is being blocked because our system has flagged it as suspected abusive bot traffic that is degrading the p"
+    }
+  }
+}

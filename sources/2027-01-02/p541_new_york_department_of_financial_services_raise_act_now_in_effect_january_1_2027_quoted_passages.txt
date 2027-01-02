@@ -1,0 +1,9 @@
+Source: New York Department of Financial Services, press release of January 1, 2027, on the RAISE Act taking effect
+Addresses: https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101
+Read: dfs_release.txt: 2027-01-02 19:56 (Taipei) saved by hand from the page text read in the connected Chrome browser (time is when the file was written), 2,831 bytes, SHA-256 a5a1c0617e9086b2254895550865c3f5ba6f9a6a942ea0dd65768ccaf90ac303.
+
+Only the passages that the entry quotes are reproduced here; the rest of each source is not copied.
+
+Governor Hochul Holds AI Developers Accountable As New York’s Nation-Leading Raise Act Now In Effect
+
+If you build the most powerful technology on the planet, you have the responsibility to keep people safe, and report out when something goes dangerously wrong

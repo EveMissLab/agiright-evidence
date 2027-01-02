@@ -1,0 +1,13 @@
+Source: National People's Congress of China, draft law comment system: the list of drafts open for comment and the PDF of the draft Artificial Intelligence Law (comment period December 31, 2026 to January 29, 2027)
+Addresses: http://www.npc.gov.cn/flcaw/userIndex.html?lid=ff808181a22bcb4901a2c618964b5329 ; http://www.npc.gov.cn/flcaw/flca/ff808181a22bcb4901a2c618964b5329/attachment.pdf
+Read: ai_law_joined.txt: 2027-01-02 19:56 (Taipei) fetched by script, 28,779 bytes, SHA-256 3a37d041f459bf0854b8d78c36a9b9d1c31b1cd6bba33d44d1faa7381f3cab70; npc_open_drafts.txt: 2027-01-02 19:51 (Taipei) fetched by script, 1,749 bytes, SHA-256 fbf846f3d78ccd174946c2e1fca09b967c5cdf6ad1fe70c9f65b83aa99c914b8.
+
+ai_law_joined.txt is the text of the draft PDF (386,972 bytes, SHA-256 daac28e1ea2bdb5aceb949357bdb8448bf8ac26dc26e62fb756360cb9a52a3c9), converted with pdftotext with its line breaks joined.
+
+Only the passages that the entry quotes are reproduced here; the rest of each source is not copied.
+
+关键人工智能
+
+确保人工智能始终处于人类控制之下
+
+关闭或者销毁人工智能
